@@ -1,0 +1,59 @@
+{
+  "script_sha256": "1a8a4406bb4c96c939b6ba8d299daadaf790f0ab78fc20c4af3416d003ce679c",
+  "audio_sha256": "eeb682dd5d8644bbaf3b9eae646b62fd289e254200fc68fc3b75c1695fc37486",
+  "reviewed_at": "2026-12-03T21:41:54.345548+00:00",
+  "approved": true,
+  "reporting_verified": true,
+  "story_edit_verified": true,
+  "voices_reviewed": true,
+  "music_rights_verified": true,
+  "music_timing_reviewed": true,
+  "speech_verified": true,
+  "archival_verified": true,
+  "findings": {
+    "story": "A documented request for an answer leads into a named contract, a changed reading of the survey calendar, genuine official source tape, supported formal hiring, the first payroll and the unknown later outcome of the opening job seeker. Removed staged prompts, unsupported cost judgment and repeated conclusions. The added payroll reporting supplies depth and actual runtime, rather than padding.",
+    "research": "The reference study ran from 20:03:38 to 21:15:26 UTC (71 minutes 48 seconds), centered on Andy Mills’s first-person production account and complete Daily conversations. Methods were transcript reading, publisher-audio transcription and timing/signal analysis; no subjective listening claim.",
+    "voices": "Chris is the fixed host; Roger is this date’s guest. Provider IDs are checked and Matilda is permanently banned. Contextual requests direct both speakers on their first appearances; original archive never enters synthesis. Alignment and performance timing reviewed. Actual naturalness and timbral taste cannot be certified through ASR.",
+    "music": "Nine phrase-anchored passages from three original Envato cues, with deliberate dry passages and broad lifts through real thought gaps. No loop or approximate anchor. Archive and translation have no added score. Source offsets avoid the uncorroborated reflection-tail ASR detection. Prompt/story selection and technical content screening do not amount to subjective listening.",
+    "rights": "Envato’s commercial AI terms permit generated music within the episode; raw music is private. The short official Rau recording is a continuous attributed news quotation, not an impersonation or new interview. No NYT audio or theme is used.",
+    "reporting": "Sources and dated claims checked. La Tribuna-derived dialogue remains 186 words including callbacks, with one 14-word translated quotation. Rau’s original and English translation total 22 quoted words, plus a one-word technical echo. The subsidy grant-payment calendar conflict is omitted; ordinary wage rules are bounded to contract periods up to a month. No current employment outcome is asserted for Sabrina or Albert.",
+    "technical": "Actual encoded runtime: 939.174059 seconds; 44.1 kHz stereo, 160 kbps MP3. Two-pass master measured −16.03 LUFS and −1.50 dBTP. Script, audio and provenance hashes match; no clipping or music-planning warnings. Sixteen production/UI safeguards and eight mixer planner checks pass. Full mixed-file speech screening found no material missing clause or altered figure; Local app playback of the actual Release asset, chapter seeking and all 95 rendered transcript turns are verified; deployed-app verification follows publication.",
+    "speech": "The full mixed-file independent ASR and normalized differences were reviewed without a script prompt. No material omitted clause, altered key figure/date, spoken tag or context-tail farewell was found. Two nonsubstantive repeated acknowledgments and uncertain name spellings are documented; they do not establish a material error. This is ASR/signal evidence, not subjective listening or pronunciation certification.",
+    "archive": "The source/proof hashes match, and the actual mixed archival window correlates 0.998 with the verified original at zero lag. The introduction and English translation are intact."
+  },
+  "next_episode_actions": [
+    "Use an actual guest voice ID different from Roger on the next production date; never render Matilda under any name.",
+    "Estimate duration from a substantive measured performance early; sufficient reporting must support 15–20 minutes without padding or stretching.",
+    "Build each story around a concrete reported question and allow evidence to change the next question; do not copy today’s outline or cue count.",
+    "Treat future user listening feedback as evidence for voice, music and pacing changes; never claim ASR or waveform metrics establish naturalness or taste.",
+    "Read this review and the story guide before the next run; retain source/quotation budgets and check current operative rules."
+  ],
+  "review_scope": "Editorial/source review, provider/cast/alignment checks, complete independent mixed-file transcription, signal measurements and planned cue/level review. Browser playback is verified separately during publication. No claim of human subjective listening.",
+  "date": "2026-12-03",
+  "episode_id": "2026-12-03-the-wait-for-work-r2",
+  "guest": "Roger",
+  "guest_voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+  "revision": 2,
+  "publication_stage": "prepared",
+  "audio_hosting_verification": {
+    "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-03-r3/today-in-chile-2026-12-03-v3.mp3",
+    "tag": "today-in-chile-2026-12-03-r3",
+    "asset_id": 829187053,
+    "bytes": 18786282,
+    "digest": "sha256:eeb682dd5d8644bbaf3b9eae646b62fd289e254200fc68fc3b75c1695fc37486",
+    "range_status": 206,
+    "content_type": "application/octet-stream"
+  },
+  "browser_preview_verification": {
+    "origin": "http://127.0.0.1:8767/#listen",
+    "actual_remote_audio_duration": 939.174059,
+    "played": true,
+    "media_ready_state": 4,
+    "media_error": null,
+    "chapter_seek_seconds": 590.827,
+    "transcript_turns": 95,
+    "first_transcript_start": 4.0,
+    "last_transcript_start": 924.2940416666671,
+    "scope": "Native browser playback, seek and rendered transcript/UI checks. Not a subjective listening claim."
+  }
+}

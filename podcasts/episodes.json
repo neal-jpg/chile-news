@@ -2,390 +2,537 @@
   "show": "Today in Chile",
   "episodes": [
     {
-      "id": "2026-12-03-the-wait-for-work",
+      "id": "2026-12-03-the-wait-for-work-r2",
       "title": "The Wait for Work",
       "date": "2026-12-03",
+      "revision": 2,
       "language": "en",
-      "duration_seconds": 922.610045,
-      "audio": "podcasts/2026-12-03-the-wait-for-work.mp3",
-      "description": "Chile's unemployment has reached ten percent. Chris and Matilda follow the government's jobs promise through a real public-works project, asking when help will arrive and what it can leave behind.",
+      "duration_seconds": 939.174059,
+      "audio": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-03-r3/today-in-chile-2026-12-03-v3.mp3",
+      "description": "Chris and today's guest, Roger, follow Chile's jobs promise through a rural water-system contract, an operating hiring subsidy, and the employer's decision to start paying wages.",
       "host": "Chris",
-      "guest": "Matilda",
+      "host_voice_id": "iP95p4xoKVk53GoZ742B",
+      "guest": "Roger",
+      "guest_voice_id": "CwhRBWXzGAHq8TQ4Fs17",
       "chapters": [
         {
-          "title": "The promise",
-          "start": 3.8
+          "title": "The promise and the person",
+          "segment_id": "full-en-001",
+          "start": 0,
+          "end": 125.16000000000001
         },
         {
-          "title": "The search for an answer",
-          "start": 43.92000000000001
+          "title": "From tender to a job",
+          "segment_id": "full-en-016",
+          "start": 125.16000000000001,
+          "end": 405.757
         },
         {
-          "title": "What ten percent means",
-          "start": 135.39000000000001
+          "title": "What granted means",
+          "segment_id": "full-en-044",
+          "start": 405.757,
+          "end": 590.8270208333336
         },
         {
-          "title": "Follow one contract",
-          "start": 237.72
+          "title": "The first payroll",
+          "segment_id": "insert-cash-01",
+          "start": 590.8270208333336,
+          "end": 703.0270208333336
         },
         {
-          "title": "The government’s other routes",
-          "start": 418.3500208333333
+          "title": "After the support ends",
+          "segment_id": "full-en-067",
+          "start": 703.0270208333336,
+          "end": 807.460041666667
         },
         {
-          "title": "The economy the plan is waiting for",
-          "start": 566.2600208333333
+          "title": "The policy bind",
+          "segment_id": "full-en-077",
+          "start": 807.460041666667,
+          "end": 865.600041666667
         },
         {
-          "title": "Where the promise lands",
-          "start": 834.0300208333333
+          "title": "A definite reply",
+          "segment_id": "full-en-085",
+          "start": 865.600041666667,
+          "end": 939.1740416666671
         }
       ],
       "transcript": [
         {
           "speaker": "Chris",
-          "text": "Ten percent. That's Chile's unemployment rate. And this week, President José Antonio Kast's government set out the next steps in a plan aiming to create more than a hundred thousand jobs. Today, we're following one of those promises from a government announcement to an actual construction project. Can it put people to work soon enough? And what happens when that work ends? Matilda is here to help us make sense of it. I'm Chris. This is Today in Chile. It's Thursday, December third.",
-          "start": 3.8
+          "text": "I'm Chris. This is Today in Chile.",
+          "start": 4.0
         },
         {
           "speaker": "Chris",
-          "text": "Matilda, welcome.",
-          "start": 33.52
+          "text": "Chile's latest unemployment rate is ten percent. President José Antonio Kast's government has a plan aiming to create more than a hundred thousand jobs. This week, it gave an update. There are contracts, construction timetables, and hiring subsidies. But how much of that can somebody looking for work actually use? Roger joins me to follow the promise, from a construction contract to the first wages an employer has to pay.",
+          "start": 8.48
         },
         {
-          "speaker": "Matilda",
+          "speaker": "Chris",
+          "text": "Thursday, December third.",
+          "start": 36.760000000000005
+        },
+        {
+          "speaker": "Chris",
+          "text": "Roger, welcome. Good to have you here.",
+          "start": 42.00000000000001
+        },
+        {
+          "speaker": "Roger",
+          "text": "Hi, Chris. Thanks for having me. Good to be here.",
+          "start": 44.46000000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "You found someone asking for something much smaller than a hundred thousand jobs.",
+          "start": 47.66000000000001
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. Sabrina Zambrano. La Tribuna spoke with her at a November job fair in Los Ángeles, in Chile's Biobío region. She'd studied industrial engineering, and had been looking since August: in her field, and stocking shelves. She'd travelled from Purén to hand over her résumé.",
+          "start": 52.110000000000014
+        },
+        {
+          "speaker": "Chris",
+          "text": "What was she asking for?",
+          "start": 70.47000000000001
+        },
+        {
+          "speaker": "Roger",
+          "text": "About those online applications, she told the paper, in translation: ‘Fifteen days go by. There's no contact, not even to say: you weren't selected.’",
+          "start": 72.11000000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "Even if it's a rejection.",
+          "start": 83.42000000000002
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. She wanted to know when a vacancy was filled so she could keep looking elsewhere.",
+          "start": 85.04000000000002
+        },
+        {
+          "speaker": "Chris",
+          "text": "And now we have this ten-percent number. How big a group are we talking about?",
+          "start": 90.50000000000001
+        },
+        {
+          "speaker": "Roger",
+          "text": "One in ten people in the labor force: people working, or looking for work and available to take it. That's different from one in ten residents. And the survey covers August through October. It was released last Friday, but the period it describes ends in October.",
+          "start": 95.02000000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "Is this mostly more people starting to look?",
+          "start": 111.27000000000001
+        },
+        {
+          "speaker": "Roger",
+          "text": "That's part of it. The labor force grew compared with a year earlier. But employment fell as well. So there were more people in the market for work and fewer people employed.",
+          "start": 114.03000000000002
+        },
+        {
+          "speaker": "Chris",
+          "text": "All right. Let's take that government promise somewhere specific. Where does it lead?",
+          "start": 125.16000000000001
+        },
+        {
+          "speaker": "Roger",
+          "text": "To a rural drinking-water system called Los Perales. It's in Alto del Carmen, in the Atacama region, in northern Chile. The Public Works Ministry lists maintenance there among the works already awarded under Chile Despega, the government's jobs plan.",
+          "start": 130.07000000000002
+        },
+        {
+          "speaker": "Chris",
+          "text": "Why start with water-system maintenance?",
+          "start": 145.33
+        },
+        {
+          "speaker": "Roger",
+          "text": "Because useful work doesn't have to be spectacular. Maintaining a system people rely on is a public purpose in its own right. The employment idea is to bring work like that forward while private hiring is weak. You get the work done, and people get paid to do it.",
+          "start": 147.95000000000002
+        },
+        {
+          "speaker": "Chris",
+          "text": "You said this one has been awarded. Does that mean a crew is there now?",
+          "start": 163.47000000000003
+        },
+        {
+          "speaker": "Roger",
+          "text": "No. Awarded means a contractor has been selected. The award by itself doesn't tell us when a crew arrives, or whether that contractor is advertising new positions.",
+          "start": 167.52000000000004
+        },
+        {
+          "speaker": "Chris",
+          "text": "So what can we actually see in the record?",
+          "start": 178.32000000000005
+        },
+        {
+          "speaker": "Roger",
+          "text": "We can see this moving through procurement. The Los Perales tender was published in October, and bidding closed later that month. By Tuesday's update, the ministry was naming it as awarded. That's a real sequence. Companies have had to consider the job and submit bids; the state has had to choose one. And notice who is applying at that stage: a company. The tender is a competition for a construction contract. It isn't the place where an individual worker submits a résumé. So preparation can be advancing while a job seeker still has very little to go on.",
+          "start": 180.96000000000004
+        },
+        {
+          "speaker": "Chris",
+          "text": "This was already being prepared before the unemployment figure came out.",
+          "start": 215.94400000000002
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes, before last week's release. The wider plan launched in September. So you shouldn't picture the government seeing ten percent on Friday and inventing a water project on Tuesday.",
+          "start": 220.084
+        },
+        {
+          "speaker": "Chris",
+          "text": "Then what was new on Tuesday?",
+          "start": 234.084
+        },
+        {
+          "speaker": "Roger",
+          "text": "The next timetable. The ministry expects site handovers to begin in mid-December, so contractors can get their teams in and start work. And it projects that all the works in its part of the plan will be underway during the first three months of next year.",
+          "start": 236.284
+        },
+        {
+          "speaker": "Chris",
+          "text": "Mid-December. That's soon. Is that a date a job seeker could plan around?",
+          "start": 251.744
+        },
+        {
+          "speaker": "Roger",
+          "text": "For this particular project, we still need the contractor's actual hiring information. A national handover timetable can't tell a person what vacancy to apply for, or what day they'd start. It tells us what stage to check next.",
+          "start": 256.904
+        },
+        {
+          "speaker": "Chris",
+          "text": "Hang on. The survey ends in October. These works are supposed to start later. So that figure can't tell us whether these particular starts have worked.",
+          "start": 271.064
+        },
+        {
+          "speaker": "Roger",
+          "text": "Right. For those works, that would be asking the data to show an effect before the work has happened. Other government measures were already operating, so this isn't a free pass for the whole plan. But we do have to get the sequence right.",
+          "start": 280.267
+        },
+        {
+          "speaker": "Chris",
+          "text": "Which is fair to the government. It doesn't make the wait any shorter for someone who needs work.",
+          "start": 294.98699999999997
+        },
+        {
+          "speaker": "Roger",
+          "text": "No. And a project moving ahead still leaves a question: who gets the work? The Public Works Ministry projects about twenty-three thousand jobs across its component. That's a projection for a group of projects. To understand what reaches people who are looking, you have to get inside the contractor's hiring decisions.",
+          "start": 299.847
+        },
+        {
+          "speaker": "Chris",
+          "text": "What might we find there?",
+          "start": 318.80699999999996
+        },
+        {
+          "speaker": "Roger",
+          "text": "The same newspaper interviewed Albert Ceballos, a construction professional unemployed since late August. He described scarce vacancies and firms bringing established teams from elsewhere. He wasn't speaking about Los Perales.",
+          "start": 320.37699999999995
+        },
+        {
+          "speaker": "Chris",
+          "text": "So even an experienced construction worker can have trouble getting onto a crew.",
+          "start": 334.727
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. If a contractor already has a team, getting a new project doesn't automatically open a position to someone outside it. It may keep that team employed. That matters too. We just shouldn't count every person on a publicly funded site as somebody newly rescued from unemployment.",
+          "start": 339.24699999999996
+        },
+        {
+          "speaker": "Chris",
+          "text": "But the contract ends. What can a few months of work really change for somebody?",
+          "start": 357.037
+        },
+        {
+          "speaker": "Roger",
+          "text": "A stretch of paid work can change quite a lot. It can be the difference between continuing to search without income and having wages coming in while deciding what to do next. And if the maintenance is needed and well carried out, its benefit doesn't disappear when the contract ends. The public gets something too. The difficult part is the next contract, or the next employer. You can value the immediate work and still ask how people keep earning after it.",
+          "start": 361.977
+        },
+        {
+          "speaker": "Chris",
+          "text": "Okay. So where is the government trying to make that handoff happen?",
+          "start": 390.037
+        },
+        {
+          "speaker": "Roger",
+          "text": "With private employers, in part by helping them cover the cost of a hire. And here the government is reporting something beyond a construction forecast.",
+          "start": 393.837
+        },
+        {
+          "speaker": "Chris",
+          "text": "This is Labor Minister Tomás Rau, in the ministry's video from Tuesday's update, talking about hiring subsidies.",
+          "start": 405.757
+        },
+        {
+          "speaker": "Tomás Rau — archival recording, December 1",
+          "text": "más de ciento setenta mil postulantes y casi cincuenta mil ya concedidos",
+          "start": 412.827
+        },
+        {
+          "speaker": "Roger",
+          "text": "Over one hundred seventy thousand applications; nearly fifty thousand granted.",
+          "start": 417.847
+        },
+        {
+          "speaker": "Chris",
+          "text": "What does he mean by granted?",
+          "start": 423.168
+        },
+        {
+          "speaker": "Roger",
+          "text": "It's a subsidy to an employer for an eligible hire. Under the program's rules, the employment has already begun, and the contract has to be registered with the labor authorities.",
+          "start": 425.6570208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "They've already hired someone?",
+          "start": 436.31702083333334
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. Employment already begun, with a registered contract: that's what the rules require. The minister is reporting the government's total; we haven't independently checked each grant. But this scheme isn't just a company saying it might hire in the future.",
+          "start": 438.23702083333336
+        },
+        {
+          "speaker": "Chris",
+          "text": "Would every one of those hires bring somebody out of unemployment?",
+          "start": 455.99702083333335
+        },
+        {
+          "speaker": "Roger",
+          "text": "Not necessarily. The rules look for no employer pension contributions in the previous month. Someone doing informal work could meet that condition. Moving into a formal job could give them employment protections they didn't have through that work before.",
+          "start": 459.47702083333337
+        },
+        {
+          "speaker": "Chris",
+          "text": "But they'd already count as working in the unemployment survey?",
+          "start": 474.3970208333334
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. Informal work still counts as employment. So a better job can be real progress in someone's life without reducing the unemployment rate. We don't know how much of this program fits that description. It's a reason to look at the work people get, as well as the headline.",
+          "start": 477.7070208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "And among people who were out of work, how do we know which hires the subsidy actually made possible?",
+          "start": 494.0070208333334
+        },
+        {
+          "speaker": "Roger",
+          "text": "That's the harder comparison. Think about two employers who both qualify. One had enough work and was going to hire this month anyway. The other was hesitating because of the cost, and the support gets that person through the door. Both can appear in an approval total, but the policy's effect is different. It may also bring a planned hire forward, which can matter during a difficult period. To work out how much extra employment you've bought, you need more than a tally of approvals. You need some way to compare with what would likely have happened without the support.",
+          "start": 499.7470208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "But bringing a hire forward could still help right now.",
+          "start": 532.9070208333334
+        },
+        {
+          "speaker": "Roger",
+          "text": "Absolutely. Timing is part of the point. We can recognize that while asking what happens to the job after the help ends.",
+          "start": 536.4770208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "Who actually gets the subsidy money?",
+          "start": 544.4370208333335
+        },
+        {
+          "speaker": "Roger",
+          "text": "The employer. It helps with the cost of the hire; the worker's wages still come from their employer. So the lever is the employer's budget. You're trying to make taking someone on affordable at the moment the business might otherwise hold back.",
+          "start": 546.8770208333335
+        },
+        {
+          "speaker": "Chris",
+          "text": "How long does the government help pay for a hire?",
+          "start": 560.9070208333335
+        },
+        {
+          "speaker": "Roger",
+          "text": "Up to four months.",
+          "start": 563.6070208333335
+        },
+        {
+          "speaker": "Chris",
+          "text": "And when that money runs out, does the job end?",
+          "start": 565.8170208333336
+        },
+        {
+          "speaker": "Roger",
+          "text": "The end of the subsidy isn't itself the end of the employment relationship. It's the end of this contribution to its cost. The employer has to keep finding the money to pay the worker. And during the supported period, the program requires the relationship to remain in place and pension contributions to be paid. If the employment ends, the benefit ends too.",
+          "start": 568.8570208333335
+        },
+        {
+          "speaker": "Chris",
+          "text": "When does the company get that money? Is it there to cover the first payday?",
+          "start": 590.8270208333336
+        },
+        {
+          "speaker": "Roger",
+          "text": "Hiring comes first. The published calendar has separate stages for starting employment, awarding the grant, and beginning payment. An employer may have wages due while the subsidy is still being processed.",
+          "start": 595.0270208333336
+        },
+        {
+          "speaker": "Chris",
+          "text": "Can it tell the worker to wait for the government?",
+          "start": 607.0270208333336
+        },
+        {
+          "speaker": "Roger",
+          "text": "For ordinary wages, the obligation is to pay on the schedule in the employment contract. That could be weekly, every two weeks, or monthly; the agreed periods can't exceed a month. Chile's labor authority says there's no general grace period after the agreed payday. The subsidy's administrative timetable doesn't replace that obligation.",
+          "start": 609.5770208333336
+        },
+        {
+          "speaker": "Chris",
+          "text": "So to make use of the help, you may need money of your own.",
+          "start": 630.1970208333336
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. That can matter even when there's enough work. Suppose a business has an order it can fill with another employee, but its customer will pay later. It may also need to pay for materials before it can complete the order. The new worker is earning wages now. A subsidy can lower the eventual cost of taking that person on, without putting cash in the till on the day the wages fall due. The employer needs a way to cover that gap: cash already available, payment from the customer, or financing it can actually obtain. That's a different decision from whether the hire will be profitable over several months.",
+          "start": 634.0170208333336
+        },
+        {
+          "speaker": "Chris",
+          "text": "And once the subsidy does arrive, how much of the wage is the employer still carrying?",
+          "start": 671.6570208333336
+        },
+        {
+          "speaker": "Roger",
+          "text": "The benefit is tied to the minimum wage: up to half of that amount for a man hired, and up to sixty percent for a woman. It isn't half of any salary, whatever the worker earns. If the worker earns more than the minimum, the contribution covers a smaller share of that wage. So the employer is making a commitment from the start: to meet paydays while the claim is processed, and to cover the part of the employment cost the benefit doesn't pay.",
+          "start": 676.9070208333336
+        },
+        {
+          "speaker": "Chris",
+          "text": "And after four months, the employer loses this contribution altogether.",
+          "start": 703.0270208333336
+        },
+        {
+          "speaker": "Roger",
+          "text": "Exactly. A subsidy can make a hire easier to try, or bring it forward. But if the business still doesn't have enough work when the support ends, you've reached the same difficulty again. The lasting part needs a reason for the employer to need that person.",
+          "start": 707.7470208333336
+        },
+        {
+          "speaker": "Chris",
+          "text": "Customers. Orders.",
+          "start": 723.5660416666669
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. Or work the business has already done and hasn't been paid for. That's another part of Chile Despega: paying obligations to suppliers in the health system, to get cash moving back into firms.",
+          "start": 725.6260416666669
+        },
+        {
+          "speaker": "Chris",
+          "text": "Money they're already owed.",
+          "start": 738.0060416666669
+        },
+        {
+          "speaker": "Roger",
+          "text": "Right. If a company is waiting to be paid, its problem may be cash rather than a lack of useful work. Settling that bill can help it pay wages or suppliers. That's a different route from subsidizing a new hire. Both can help a business act, but you need to know which problem you're trying to fix.",
+          "start": 740.0060416666669
+        },
+        {
+          "speaker": "Chris",
+          "text": "Is there enough business out there for these measures to build on?",
+          "start": 758.3360416666669
+        },
+        {
+          "speaker": "Roger",
+          "text": "The latest activity report gives us a difficult starting point. The Central Bank's monthly indicator showed October activity down one point seven percent from a year earlier. Weakness extended beyond mining. So employers aren't making these decisions against a picture of strong, broad expansion.",
+          "start": 761.4560416666669
+        },
+        {
+          "speaker": "Chris",
+          "text": "Does that mean even a well-designed jobs program is pushing against the economy?",
+          "start": 782.896041666667
+        },
+        {
+          "speaker": "Roger",
+          "text": "In that sense, yes. It can get work started or ease a cost while the wider economy is weak. That's one reason to do it. But the weakness also makes it harder for a firm to say, I'll take on another person and keep them once the help is gone. The same conditions that make support urgent can make the handoff harder.",
+          "start": 787.726041666667
+        },
+        {
+          "speaker": "Chris",
+          "text": "Could the Central Bank make borrowing cheaper? Help businesses finance the work, help people spend.",
+          "start": 807.460041666667
+        },
+        {
+          "speaker": "Roger",
+          "text": "Cheaper credit can help with both. And this is the bank's decision: it's autonomous from the government. For an American listener, think of the Fed's role in setting the policy interest rate, although their mandates aren't identical.",
+          "start": 813.520041666667
+        },
+        {
+          "speaker": "Chris",
+          "text": "What's holding it back?",
+          "start": 826.240041666667
+        },
+        {
+          "speaker": "Roger",
+          "text": "Inflation is still a concern. Consumer prices in October were four and a half percent higher than a year earlier, above the bank's target. At its last decision, in October, the bank held its rate and warned about inflation risks even as activity was weak.",
+          "start": 827.8100416666671
+        },
+        {
+          "speaker": "Chris",
+          "text": "So the very thing that might encourage spending could make the prices problem harder.",
+          "start": 844.0100416666671
+        },
+        {
+          "speaker": "Roger",
+          "text": "It can. And high prices matter to people searching for work too. A lower interest rate isn't a switch that produces orders and jobs without other consequences. The bank has to judge that balance. The government, meanwhile, is trying more targeted routes into employment.",
+          "start": 849.0500416666671
+        },
+        {
+          "speaker": "Chris",
+          "text": "Let's go back to Los Perales. What's the next thing that would tell us this promise is reaching workers?",
+          "start": 865.600041666667
+        },
+        {
+          "speaker": "Roger",
+          "text": "The contractor's actual start and hiring information. A vacancy would answer questions an award list can't: who's hiring, what work is available, and when it begins. Then you can follow the people who get that work. Were they newly hired? Did the project keep an existing crew employed? What happened when the contract ended? Those are different outcomes. You won't learn them all from an announcement.",
+          "start": 871.620041666667
+        },
+        {
+          "speaker": "Chris",
+          "text": "And Sabrina? Do we know whether anyone got back to her?",
+          "start": 896.154041666667
+        },
+        {
+          "speaker": "Roger",
+          "text": "We don't know. The reporting we have is from November. We haven't established what happened to her afterward.",
+          "start": 899.5940416666671
+        },
+        {
+          "speaker": "Chris",
+          "text": "She went all that way to put her résumé into somebody's hands.",
+          "start": 905.884041666667
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. And what she'd asked for was a definite reply. If the vacancy was filled, let her know, so she could move on.",
+          "start": 909.6040416666671
+        },
+        {
+          "speaker": "Chris",
+          "text": "Roger, thank you.",
+          "start": 921.3240416666671
+        },
+        {
+          "speaker": "Roger",
           "text": "Thanks, Chris.",
-          "start": 35.39
+          "start": 923.0340416666671
         },
         {
           "speaker": "Chris",
-          "text": "Any good news?",
-          "start": 36.480000000000004
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Some. With a timetable attached.",
-          "start": 37.730000000000004
-        },
-        {
-          "speaker": "Chris",
-          "text": "Before we get to the government numbers, show me what the search has been like.",
-          "start": 40.290000000000006
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Last month, the newspaper La Tribuna spoke with Sabrina Zambrano. She'd studied industrial engineering and had been looking since August, applying for everything from stocking shelves to work in her profession. She travelled from Purén to a job fair in Los Ángeles on November eighteenth, wanting to hand over her résumé in person after searching online. She described applications going unanswered. Her request was to be told when a position was filled, even if she hadn't got it.",
-          "start": 43.92000000000001
-        },
-        {
-          "speaker": "Chris",
-          "text": "Just an answer, so she can decide what to do next.",
-          "start": 74.74000000000001
-        },
-        {
-          "speaker": "Chris",
-          "text": "I want to put that experience beside Tuesday's government update. What's the most concrete thing in the plan?",
-          "start": 77.94000000000001
-        },
-        {
-          "speaker": "Matilda",
-          "text": "The Public Works Ministry put numbers on its part of the plan: roughly four hundred million US dollars, two hundred and forty-one contracts, and about twenty-three thousand jobs projected. But what makes this worth following is the list of actual works. One is maintenance on the Los Perales rural drinking-water system, in Alto del Carmen, in the Atacama region.",
-          "start": 84.09000000000002
-        },
-        {
-          "speaker": "Chris",
-          "text": "A water system. That's quite a distance from a big national jobs announcement.",
-          "start": 107.26000000000002
-        },
-        {
-          "speaker": "Matilda",
-          "text": "It is the kind of thing that can disappear inside one. This isn't only about a grand new highway. The list also includes maintenance on the airfield at La Junta, in Aysén. These are different places, different kinds of work. Once you look at them individually, the promise becomes much more specific. Somebody has to do something, somewhere, by a particular time.",
-          "start": 112.51000000000002
-        },
-        {
-          "speaker": "Chris",
-          "text": "Before we follow that water-system contract, explain the emergency it's supposed to answer. What does ten-percent unemployment actually mean?",
-          "start": 135.39000000000001
-        },
-        {
-          "speaker": "Matilda",
-          "text": "One in ten people in the labor force is unemployed. The labor force means people working, plus those looking and available to work. It doesn't mean one in ten residents of Chile. And this is a survey covering August through October, released last week. It's our latest national reading, rather than a count of everyone who woke up without a job this morning.",
-          "start": 144.10000000000002
-        },
-        {
-          "speaker": "Chris",
-          "text": "Could that number be rising because more people feel optimistic enough to start looking?",
-          "start": 165.52
-        },
-        {
-          "speaker": "Matilda",
-          "text": "That can happen. But here, the labor force grew while the number of people employed fell, compared with a year earlier. So we have more people in the search and fewer people in work. That's why it's difficult to brush this off as a good-news story about people coming back into the labor market.",
-          "start": 170.48000000000002
-        },
-        {
-          "speaker": "Chris",
-          "text": "And the people counted as employed aren't necessarily doing well either.",
-          "start": 188.99
-        },
-        {
-          "speaker": "Matilda",
-          "text": "No. The same release puts informal employment at twenty-seven percent of people who are working. That's a different measure. Informality includes, for example, dependent workers without health or pension access through their job. Those people are employed. But having some paid work and having a position you can build a household budget around are different things.",
-          "start": 193.60000000000002
-        },
-        {
-          "speaker": "Chris",
-          "text": "So even if this plan produces jobs, there's another question underneath: what sort of work is it offering?",
-          "start": 216.33
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Yes. How many hours? For how long? With what protections? And can the person who needs the work actually get to it? A national jobs total can't tell us that. But a particular project gives us somewhere to begin.",
-          "start": 223.49
-        },
-        {
-          "speaker": "Chris",
-          "text": "Then let's go back to Los Perales. The ministry lists that water-system work among contracts that have been awarded. What has actually happened when a contract is awarded?",
-          "start": 237.72
-        },
-        {
-          "speaker": "Matilda",
-          "text": "A contractor has been selected for the work. That is a meaningful step. But it doesn't, on its own, tell us that a crew has started, that a local person has been hired, or that anyone has received a first salary. Those are later events. We shouldn't erase the step that happened. We also shouldn't let it stand in for the steps this update hasn't demonstrated.",
-          "start": 249.92
-        },
-        {
-          "speaker": "Chris",
-          "text": "And this is where your timetable comes in. When does the government expect the work to start?",
-          "start": 273.0
-        },
-        {
-          "speaker": "Matilda",
-          "text": "For the program as a whole, the ministry expects site handovers from mid-December, with all the works under execution in the first quarter of next year. It doesn't give us a separate hiring date for Los Perales in that update. So mid-December is a date to check for movement on the program. It is not a promise of a paycheck that week.",
-          "start": 278.31
-        },
-        {
-          "speaker": "Chris",
-          "text": "I can see how that gets lost. You hear jobs, then December. And you put the two together.",
-          "start": 299.0270208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Of course. If you need work, you're listening for the part that changes your own situation. A site handover sounds remote. A start date sounds useful. But the difference matters. You might be able to show progress in an administrative report while somebody looking for a job still has no idea where to apply.",
-          "start": 304.8500208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "Let me make the government's case here. You can't put a crew on a site just because the unemployment figures are bad. Someone has to prepare the job.",
-          "start": 325.0900208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Absolutely. You need a real scope of work, a contractor who can deliver it, materials, equipment, and a safe way to do it. Rushing past those requirements could waste money or leave a worse result. And bringing forward useful maintenance is a reasonable thing to consider when private employers are holding back. You get work done, and people can earn while doing it.",
-          "start": 334.1200208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "So why be skeptical? A water system gets maintained. People get paid. It sounds fairly straightforward.",
-          "start": 357.1800208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Because the project needs a particular workforce. It could hire someone who's out of work. Or it could use a crew already employed by the contractor. You'd have a useful project either way. But the effect on unemployment would be different. And even when somebody does get a new job, the contract ends. A temporary job can help enormously. It can't, by itself, tell us what happens after that.",
-          "start": 363.9000208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "Is that concern about existing crews something people looking for work actually encounter?",
-          "start": 388.2900208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "In the same La Tribuna report, Albert Ceballos, a construction professional, described being out of work since late August. He said firms often already had teams and brought them from elsewhere. He was describing his search in Los Ángeles. It illustrates the obstacle; it doesn't establish how the Los Perales contractor will hire.",
-          "start": 393.3800208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "So what is the government's plan for people who don't find a place on one of these projects?",
-          "start": 413.5500208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "There are other routes in the wider plan. Public works are only one part. And on Tuesday, Labor Minister Tomás Rau reported actual progress on hiring subsidies: more than a hundred and seventy thousand applications, with nearly fifty thousand subsidies granted. That's a substantial administrative step. We shouldn't talk as though the government has only announced things and nothing has moved.",
-          "start": 418.3500208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "Nearly fifty thousand granted. What can we conclude from that?",
-          "start": 443.0200208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "That the program is reaching the approval stage at scale, according to the minister. We can't turn that figure into fifty thousand additional, lasting jobs. His statement doesn't establish that. A grant, an actual hire, and an increase in employment caused by the subsidy are different results. The next question is what the support changes for an employer who is deciding whether to take someone on.",
-          "start": 447.3600208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "Walk me through that decision. What could a subsidy make possible?",
-          "start": 471.1600208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "It could lower the cost enough for a business to hire sooner than it otherwise would. But some support could go toward hiring that would have happened anyway. And a position that works while the support is there may be harder to sustain afterward. That's why the length of the benefit isn't the same as the length of the employment gain.",
-          "start": 475.0300208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "What about a business that has work, but is struggling to pay its own bills?",
-          "start": 493.2400208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "The plan has a cash-flow component too. At its launch, the government set out funding to clear obligations to health-system suppliers, alongside stronger financing support for businesses. Think about what an unpaid invoice can mean: the work is done, but the money isn't available to pay staff or order materials. Releasing that cash could help a firm keep operating. Preserving an existing job and creating a new one are both useful, but they answer different questions.",
-          "start": 497.5300208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "Then this is also a bet that there will be businesses ready to hire when the public support runs out.",
-          "start": 527.9300208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Yes. The plan is trying to reach people through several channels: direct work, help with hiring, and support for firms under pressure. The hope is that these measures give the private economy time to strengthen. But an employer still needs customers. Paying a bill or helping with a wage can ease a constraint. It can't guarantee that orders will keep coming in.",
-          "start": 533.5600208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "Then the big risk is that we're asking these projects to do too much because the rest of the economy is weak. How weak is it?",
-          "start": 556.8200208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "The latest monthly activity estimate, the Imacec, showed October down one point seven percent from a year earlier. Think of it as an early reading of production across the economy, before the fuller quarterly accounts. Mining was a big part of the weakness, but activity outside mining also fell. So this isn't a problem we can put entirely inside the copper sector and ignore everywhere else.",
-          "start": 566.2600208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "What does that change for a business deciding whether to hire?",
-          "start": 592.0500208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Think about the decision, rather than a particular company. Hiring someone is a recurring commitment. You want to know there will be enough orders next month, and the month after. If customers seem hesitant, you may wait. One business waiting can be sensible. A lot of businesses waiting means a job seeker keeps finding doors that might open later. A forecast of recovery doesn't pay the wage while an employer waits to believe it.",
-          "start": 595.5000208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "Then why not make it cheaper for those businesses to borrow? Why doesn't the Central Bank cut interest rates and help get things moving?",
-          "start": 622.5900208333334
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Because weak activity isn't the only problem. Consumer prices in October were four and a half percent higher than a year earlier. And at its last policy meeting, in October, the Central Bank held its rate while warning that inflation risks had increased. It was looking at a difficult combination: less momentum in the economy and more pressure on prices.",
-          "start": 630.0700208333334
-        },
-        {
-          "speaker": "Chris",
-          "text": "For somebody out of work, that can sound almost impossible. There's less happening in the economy, and life still costs more.",
-          "start": 652.8200208333334
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Those pressures can exist together. More expensive fuel, for example, can raise a business's costs even when its sales are weak. The Central Bank's October statement pointed to a more adverse energy outlook and other supply pressures. Cutting rates doesn't produce more fuel. And if it adds spending before supply can respond, it can make the price problem harder.",
-          "start": 660.6800208333334
-        },
-        {
-          "speaker": "Chris",
-          "text": "But keeping rates up has a cost too.",
-          "start": 683.0400208333334
-        },
-        {
-          "speaker": "Matilda",
-          "text": "It does. Financing can remain difficult, and weaker spending can make hiring less attractive. The bank has to weigh those risks against the damage from persistent inflation. Its target is three-percent inflation over a two-year horizon. That doesn't tell us exactly what it should do at the next meeting. It explains why a bad jobs number isn't an automatic instruction to cut.",
-          "start": 686.0300208333334
-        },
-        {
-          "speaker": "Chris",
-          "text": "For Americans, that's the familiar argument around the Fed. And in Chile, the president can't simply tell the Central Bank to lower rates.",
-          "start": 709.0800208333334
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Correct. Chile's Central Bank is autonomous. The government has its spending and employment measures; the bank makes its monetary-policy decisions. They're affecting the same economy with different responsibilities. The next rate decision is scheduled for December fifteenth. We'll learn what the bank decides then, rather than treating today's political pressure as the outcome.",
-          "start": 717.4900208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "So private employers may still be cautious. Cheaper credit isn't guaranteed. That makes the public-works bet feel more necessary, and also more exposed.",
-          "start": 739.8900208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "That's the tension. You can make a strong case for acting now without pretending the government controls everything needed for success. But limited control doesn't remove responsibility for the things it does control: choosing sensible projects, moving them through the process, paying on time, and showing what actually happened. Those are useful things to demand even when the wider outlook is uncertain.",
-          "start": 750.3200208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "And there's one more assumption in this bet: that when growth does come back, enough jobs will come with it. Is that a safe assumption?",
-          "start": 775.0600208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Not automatically. Economist David Bravo made that argument in a Cooperativa interview this week. He said growth alone would struggle to resolve structural unemployment, and emphasized helping small firms adapt. He also said social reforms shouldn't simply be reversed. So this isn't just a choice between waiting for growth and tearing everything up. It's a question of why growth might fail to reach people who want work.",
-          "start": 783.0600208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "What might stand between a growing economy and a person getting hired?",
-          "start": 809.4500208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "The opening could be somewhere they can't realistically travel to. It could require a skill they haven't had a chance to learn. The hours might not fit with caring for a child or another family member. There isn't one explanation for every person looking for work. And a vacancy isn't much use to someone who can't actually take the job.",
-          "start": 813.3400208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "Which brings us back to that water system in Atacama. At the start, I wanted to know when the work would begin. Now I also want to know who can get it, and what comes after.",
-          "start": 834.0300208333333
-        },
-        {
-          "speaker": "Matilda",
-          "text": "And the water-system maintenance could leave a lasting benefit after the crew has gone. That is part of its value. But the jobs on it may be temporary. The larger bet is that workers can move from this period of support into an economy with more opportunities. We can't read the success of that bet from a contract award.",
-          "start": 844.8300208333333
-        },
-        {
-          "speaker": "Chris",
-          "text": "So what would make you more confident, in the next few weeks?",
-          "start": 864.5000208333332
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Evidence of the work getting underway, and clear information about hiring. If a date slips, an explanation and a new date. That won't settle the whole argument about recovery. It will tell us whether the first steps people are being asked to rely on are actually happening.",
-          "start": 868.1600208333332
-        },
-        {
-          "speaker": "Chris",
-          "text": "I'm thinking of Sabrina, asking for a reply to her applications. There's the national promise. And then there's knowing where you stand.",
-          "start": 884.6270416666665
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Yes. A plan matters when it gives people something they can use: an opening they can apply for, work they can do, income they can count on. That's what all these announcements eventually have to become.",
-          "start": 893.3900416666665
-        },
-        {
-          "speaker": "Chris",
-          "text": "Matilda, thank you.",
-          "start": 906.6400416666665
-        },
-        {
-          "speaker": "Matilda",
-          "text": "Thank you, Chris.",
-          "start": 908.5300416666665
-        },
-        {
-          "speaker": "Chris",
-          "text": "Reporting links and the transcript are in the Listen tab. I'm Chris. Thanks for spending part of your day with Today in Chile.",
-          "start": 909.8100416666665
+          "text": "The reporting and documents behind this episode are linked in the notes. I'm Chris. Thanks for listening to Today in Chile.",
+          "start": 924.2940416666671
         }
       ],
       "sources": [
@@ -414,14 +561,6 @@
           "url": "https://www.mop.gob.cl/plan-chile-despega-mop-proyecta-que-el-100-de-las-obras-estara-en-ejecucion-el-primer-trimestre-de-2027-y-generara-cerca-de-23-mil-empleos/"
         },
         {
-          "title": "Cooperativa interview with David Bravo, November 30",
-          "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/david-bravo-advierte-que-cada-punto-de-crecimiento-economico-genera/2026-11-30/091935.html"
-        },
-        {
-          "title": "Banco Central FAQ: GDP and Imacec",
-          "url": "https://www.bcentral.cl/es/preguntas-frecuentes"
-        },
-        {
           "title": "Banco Central: monetary framework",
           "url": "https://www.bcentral.cl/es/areas/politica-monetaria"
         },
@@ -446,11 +585,27 @@
           "url": "https://www.mintrab.gob.cl/ministro-tomas-rau-participo-en-balance-del-plan-chile-despega/"
         },
         {
-          "title": "Envato AI Music — commercial license terms",
+          "title": "Mercado Público: Los Perales water-system maintenance tender 1502-7-O126",
+          "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=axHUBUoBg2A9TitEq2j63Q%3D%3D"
+        },
+        {
+          "title": "SENCE: current hiring-subsidy operational requirements and payment calendar",
+          "url": "https://www.subsidioalempleo.cl/SUBCONTRATACION2026/index.html"
+        },
+        {
+          "title": "Governing program decree: current activation-labor line b-ter requirements",
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1026549&idVersion=2026-11-02"
+        },
+        {
+          "title": "Dirección del Trabajo: ORD.6038, wage-payment periodicity and no grace period",
+          "url": "https://www.dt.gob.cl/legislacion/1624/w3-article-108136.html"
+        },
+        {
+          "title": "Music license terms",
           "url": "https://help.elements.envato.com/hc/en-us/articles/50430113456793-Envato-AI-Product-Terms/"
         }
       ],
-      "credits": "Chris and Matilda, performed with ElevenLabs v4. Original scripted conversation based on the reporting linked in the show notes. Measured Dialogue — generated with Envato AI Music for Today in Chile, December 3, 2026. Edited excerpts, fades and level changes. Used under Envato’s commercial AI product license."
+      "credits": "Chris, host, and Roger, guest: ElevenLabs synthetic voices. The brief Spanish passage is an authentic December 1 recording of Labor Minister Tomás Rau, published by the Labor Ministry, followed by an English translation. Original scripted conversation based on linked reporting; published job-seeker interviews are attributed to La Tribuna. No new interview with those sources is implied. Original Envato AI music: Measured Dialogue, Silent Decision Flow, and Unspoken Horizons. Licensed for use within this episode under Envato’s commercial AI product terms."
     }
   ]
 }
