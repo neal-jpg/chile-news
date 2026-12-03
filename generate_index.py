@@ -146,7 +146,7 @@ def build_archive(entries):
     </ul>
   </main>
 
-  <footer>Chile Morning &middot; Updated daily</footer>
+  <footer>Chile Morning &middot; Briefing archive</footer>
 </body>
 </html>
 """
