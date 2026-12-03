@@ -10,7 +10,7 @@ lists every edition newest-first. The dated digest_*.html files are never
 modified — they remain the permanent, canonical archive.
 
 Run this after creating a digest, publishing a podcast, or updating the player.
-Publication is manual; this generator does not schedule production.
+Scheduling is managed by Codex; this generator does not schedule production.
 """
 
 import glob

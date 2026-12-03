@@ -7,6 +7,8 @@ from pathlib import Path
 import re
 from urllib.parse import urlsplit
 
+from podcasts.production.audio_hosting import release_asset_parts
+
 
 HERE = Path(__file__).resolve().parent
 
@@ -30,17 +32,39 @@ def _local_asset(value):
     return _text(value)
 
 
+def _audio_asset(value):
+    value = str(value)
+    if urlsplit(value).scheme:
+        if release_asset_parts(value) is None:
+            raise ValueError("External podcast audio must be an MP3 Release asset from neal-jpg/chile-news")
+        return _text(value), True
+    return _local_asset(value), False
+
+
+def _refresh_schedule_notice(content):
+    """Update live app chrome; the dated briefing text remains an untouched input."""
+    policy = HERE / "podcasts" / "production-policy.json"
+    clock = json.loads(policy.read_text(encoding="utf-8")).get("daily_start_local", "07:00") if policy.exists() else "07:00"
+    hour, minute = (int(part) for part in clock.split(":"))
+    if not 0 <= hour <= 23 or not 0 <= minute <= 59:
+        raise ValueError("Podcast production time must be a valid local HH:MM")
+    start = f"{hour % 12 or 12}:{minute:02d} {'AM' if hour < 12 else 'PM'}"
+    notice = f"Daily podcast production starts at {start} · Santiago."
+    old = "One-off restored edition · Daily automation is not enabled."
+    return re.sub(r"<footer\b[^>]*>.*?</footer>", lambda match: match[0].replace(old, notice), content, flags=re.S)
+
+
 def _episode(episode):
     identifier = str(episode["id"])
     if not re.fullmatch(r"[A-Za-z0-9-]+", identifier):
         raise ValueError("Podcast episode ID must use letters, numbers and hyphens")
     day = date.fromisoformat(episode["date"])
     title = _text(episode["title"])
-    audio = _local_asset(episode["audio"])
+    audio, remote_audio = _audio_asset(episode["audio"])
     duration = float(episode.get("duration_seconds", 0))
     if duration <= 0:
         raise ValueError("Published podcast episodes need their measured duration")
-    if not (HERE / episode["audio"]).is_file():
+    if not remote_audio and not (HERE / episode["audio"]).is_file():
         raise ValueError("Podcast audio is missing: " + episode["audio"])
     host = _text(episode.get("host", "Chris"))
     guest = _text(episode.get("guest", ""))
@@ -107,6 +131,7 @@ def _episode(episode):
 
 def add_listen(content):
     """Keep application chrome current while the editorial archive stays immutable."""
+    content = _refresh_schedule_notice(content)
     manifest = HERE / "podcasts" / "episodes.json"
     episodes = json.loads(manifest.read_text(encoding="utf-8")).get("episodes", []) if manifest.exists() else []
     episodes = sorted(episodes, key=lambda item: item["date"], reverse=True)

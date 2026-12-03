@@ -1,0 +1,135 @@
+{
+  "show": "Today in Chile",
+  "language": "en",
+  "timezone": "America/Santiago",
+  "daily_start_local": "07:00",
+  "host": {
+    "name": "Chris",
+    "voice_id": "iP95p4xoKVk53GoZ742B"
+  },
+  "retired_voices": [
+    {
+      "name": "Matilda",
+      "aliases": [
+        "Mathilda"
+      ],
+      "voice_id": "XrExE9yKIg1WjnnlVkGX",
+      "reason": "Permanently rejected by the user on December 3, 2026. Never select or render this voice again. Historical records are not permission to reuse it."
+    }
+  ],
+  "guest_pool": [
+    {
+      "name": "Roger",
+      "voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+      "active": true,
+      "approved_for_daily": true,
+      "direction": "Laid-back, conversational American; current replacement guest."
+    },
+    {
+      "name": "River",
+      "voice_id": "SAz9YHcvj6GT2YYXdXww",
+      "active": true,
+      "approved_for_daily": true,
+      "direction": "Relaxed, neutral conversational American."
+    },
+    {
+      "name": "Sarah",
+      "voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "active": true,
+      "approved_for_daily": true,
+      "direction": "Mature, confident American; keep the delivery conversational."
+    },
+    {
+      "name": "Eric",
+      "voice_id": "cjVigY5qzO86Huf0OWal",
+      "active": true,
+      "approved_for_daily": true,
+      "direction": "Smooth conversational tenor."
+    },
+    {
+      "name": "George",
+      "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "active": true,
+      "approved_for_daily": true,
+      "direction": "Warm British storyteller; a distinct guest perspective."
+    }
+  ],
+  "guest_policy": "Use an approved, active guest voice ID different from the previous production date, not just a renamed character using the same voice. Chris cannot double as the guest. Returning guests may appear after other guests; never reuse a retired voice. Audition the actual performance and reject unnatural delivery before committing to a full episode.",
+  "runtime_seconds": {
+    "minimum": 900,
+    "maximum": 1200
+  },
+  "dialogue": {
+    "model_id": "eleven_v4",
+    "language_code": "en",
+    "stability": 0.4,
+    "request_character_limit": 2000,
+    "core_character_target": 1400
+  },
+  "editorial": [
+    "Build one reported story with human stakes, discoveries, complications and a meaningful ending; do not turn the episode into a news list or a lecture.",
+    "Use Chris as the recurring host and a distinct guest voice appropriate to the day's story. Never invent professional credentials or imply a published interview was conducted by this show.",
+    "Do not include a spoken synthetic-voice disclaimer. Preserve accurate production credits and source attribution in the notes.",
+    "Plan music and pauses around the story. Use several earned cues where they help, without a fixed cue count or a required dry percentage. Do not use music to hide weak writing or dictate unsupported emotion.",
+    "Reject cheerful, sentimental, ominous, stiff or unnatural material when it does not suit the story. Render and review again rather than silently lowering the standard.",
+    "Use only music with verified rights for the published episode. Envato session access may expire; use a previously licensed and suitable palette only when its rights and quality are verified. Never publish raw music assets as standalone tracks.",
+    "Verify factual claims, pronunciation of consequential names, figures and dates, actual rendered duration, transcript timing, audio playback and the deployed Listen view before declaring success."
+  ],
+  "publication": {
+    "one_episode_per_date": true,
+    "same_day_revision_requires_explicit_flag": true,
+    "review_receipt_required": true,
+    "publish_only_after_review": true,
+    "preserve_dated_news_editions": true,
+    "preserve_bookmark_and_playback_storage_keys": true
+  },
+  "learning": {
+    "directory": "podcasts/production/reviews",
+    "instructions": "Record the day's reporting, story, voice, music and technical findings, plus concrete actions for the next episode. Read recent reviews and user feedback before the next run. Improve the editorial process and production parameters; do not make unrelated application-code changes as an automatic nightly experiment."
+  },
+  "runtime_auth": "Use the official ElevenLabs CLI with its existing secure sign-in. Resolve the executable from --cli, ELEVENLABS_CLI, or PATH. Never read, export, print or commit credentials, cookies or Keychain secrets.",
+  "excluded_from_default_pool": [
+    {
+      "name": "Jessica",
+      "voice_id": "cgSgspJ2msm6clMCkdW9",
+      "reason": "Bright/playful character; future audition only, not a default guest."
+    }
+  ],
+  "archival_audio": {
+    "enabled": true,
+    "synthesize_source_speakers": false,
+    "requirements": [
+      "Use a genuine continuous excerpt, not an impersonation or a generated quotation.",
+      "Identify the source speaker and original event/date; never imply a new interview.",
+      "Require local audio hash, immutable provenance JSON/hash, primary HTTP source URL, original-language transcript and linked source IDs.",
+      "Keep archival recordings out of every synthesis request, including performance context.",
+      "Review quotation length, context and rights before publication; keep raw source media outside the public repository."
+    ],
+    "review_receipt_flag": "archival_verified"
+  },
+  "audio_hosting": {
+    "default": "github_releases",
+    "repository": "neal-jpg/chile-news",
+    "trusted_audio_prefix": "https://github.com/neal-jpg/chile-news/releases/download/",
+    "required_for_new_daily_episodes": true,
+    "local_audio": "Legacy entries remain supported; only explicit same-day legacy revision fallback may copy MP3 into Pages.",
+    "verification": [
+      "GitHub Release asset is published and uploaded.",
+      "GitHub-computed asset SHA256 and size match the reviewed local MP3.",
+      "Public HTTPS download returns matching bytes with HTTP206Range support."
+    ],
+    "limits_verified": "2026-12-03",
+    "limits": {
+      "assets_per_release": 1000,
+      "each_asset_bytes_strictly_less_than": 2147483648,
+      "total_release_size_limit": "No limit specified by GitHub Docs.",
+      "release_bandwidth_limit": "No limit specified by GitHub Docs."
+    },
+    "sources": [
+      "https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases",
+      "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "https://docs.github.com/en/rest/releases/assets",
+      "https://github.blog/changelog/2025-06-03-releases-now-expose-digests-for-release-assets/"
+    ]
+  }
+}
