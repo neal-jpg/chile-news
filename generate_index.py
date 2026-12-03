@@ -4,19 +4,21 @@
 The site is served via GitHub Pages, which loads index.html at the bare root URL.
 So that a single bookmarked link (https://neal-jpg.github.io/chile-news/) always
 opens straight onto the newest briefing, this script copies the latest
-digest_YYMMDD.html verbatim into index.html, injecting a small "Browse the
-archive" link near the top. The full back-catalogue lives on archive.html, which
+digest_YYMMDD.html into index.html, injecting a small "Browse the archive" link
+near the top and the current Listen player. The full back-catalogue lives on archive.html, which
 lists every edition newest-first. The dated digest_*.html files are never
 modified — they remain the permanent, canonical archive.
 
-Run this after creating each morning's digest (the daily workflow does this
-automatically).
+Run this after creating a digest, publishing a podcast, or updating the player.
+Publication is manual; this generator does not schedule production.
 """
 
 import glob
 import os
 import re
 import html
+
+from podcast_ui import add_listen
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 
@@ -55,13 +57,14 @@ ARCHIVE_BAR = (
 
 
 def build_index(latest_file):
-    """index.html = a verbatim copy of the latest digest + an archive link."""
+    """Build the latest briefing with an archive link and current Listen library."""
     with open(os.path.join(HERE, latest_file), encoding="utf-8") as fh:
         content = fh.read()
     if "</header>" in content:
         content = content.replace("</header>", "</header>" + ARCHIVE_BAR, 1)
     else:  # no masthead to anchor to — drop the link in after <body>
         content = content.replace("<body>", "<body>" + ARCHIVE_BAR, 1)
+    content = add_listen(content)
     out = os.path.join(HERE, "index.html")
     with open(out, "w", encoding="utf-8") as fh:
         fh.write(content)
