@@ -17,7 +17,7 @@
     "music": "Nine phrase-anchored passages from three original Envato cues, with deliberate dry passages and broad lifts through real thought gaps. No loop or approximate anchor. Archive and translation have no added score. Source offsets avoid the uncorroborated reflection-tail ASR detection. Prompt/story selection and technical content screening do not amount to subjective listening.",
     "rights": "Envato’s commercial AI terms permit generated music within the episode; raw music is private. The short official Rau recording is a continuous attributed news quotation, not an impersonation or new interview. No NYT audio or theme is used.",
     "reporting": "Sources and dated claims checked. La Tribuna-derived dialogue remains 186 words including callbacks, with one 14-word translated quotation. Rau’s original and English translation total 22 quoted words, plus a one-word technical echo. The subsidy grant-payment calendar conflict is omitted; ordinary wage rules are bounded to contract periods up to a month. No current employment outcome is asserted for Sabrina or Albert.",
-    "technical": "Actual encoded runtime: 939.174059 seconds; 44.1 kHz stereo, 160 kbps MP3. Two-pass master measured −16.03 LUFS and −1.50 dBTP. Script, audio and provenance hashes match; no clipping or music-planning warnings. Sixteen production/UI safeguards and eight mixer planner checks pass. Full mixed-file speech screening found no material missing clause or altered figure; Local app playback of the actual Release asset, chapter seeking and all 95 rendered transcript turns are verified; deployed-app verification follows publication.",
+    "technical": "Actual encoded runtime: 939.174059 seconds; 44.1 kHz stereo, 160 kbps MP3. Two-pass master measured −16.03 LUFS and −1.50 dBTP. Script, audio and provenance hashes match, with no clipping or music-planning warnings. Sixteen production/UI safeguards and eight mixer planner checks pass. Full mixed-file speech screening found no material missing clause or altered figure. The uploaded asset passed full GitHub SHA256/size and public HTTP 206 checks. The deployed HTML matches the reviewed index exactly, and live browser playback and chapter seeking passed.",
     "speech": "The full mixed-file independent ASR and normalized differences were reviewed without a script prompt. No material omitted clause, altered key figure/date, spoken tag or context-tail farewell was found. Two nonsubstantive repeated acknowledgments and uncertain name spellings are documented; they do not establish a material error. This is ASR/signal evidence, not subjective listening or pronunciation certification.",
     "archive": "The source/proof hashes match, and the actual mixed archival window correlates 0.998 with the verified original at zero lag. The introduction and English translation are intact."
   },
@@ -34,7 +34,7 @@
   "guest": "Roger",
   "guest_voice_id": "CwhRBWXzGAHq8TQ4Fs17",
   "revision": 2,
-  "publication_stage": "prepared",
+  "publication_stage": "verified_live",
   "audio_hosting_verification": {
     "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-03-r3/today-in-chile-2026-12-03-v3.mp3",
     "tag": "today-in-chile-2026-12-03-r3",
@@ -55,5 +55,41 @@
     "first_transcript_start": 4.0,
     "last_transcript_start": 924.2940416666671,
     "scope": "Native browser playback, seek and rendered transcript/UI checks. Not a subjective listening claim."
+  },
+  "published_commit": "1ba3de947ed2fecf32575884f4b7e44f14c6437e",
+  "deployment_run": 47210199972,
+  "live_url": "https://neal-jpg.github.io/chile-news/#listen",
+  "publication_verified_at": "2026-12-03T21:49:24.291123+00:00",
+  "live_verification": {
+    "verified_at": "2026-12-03T21:47:33.661222+00:00",
+    "url": "https://neal-jpg.github.io/chile-news/#listen",
+    "status": 200,
+    "html_sha256": "2963dce565740071ba6ad9aa9610f1cd35f1f20357f4593302a511237bd37022",
+    "matches_reviewed_index": true,
+    "publication_commit": "1ba3de947ed2fecf32575884f4b7e44f14c6437e",
+    "deployment_run": 47210199972,
+    "episode_id": "2026-12-03-the-wait-for-work-r2",
+    "duration_seconds": 939.174059,
+    "browser_guest": "Roger",
+    "browser_played": true,
+    "browser_duration_seconds": 939.174059,
+    "browser_ready_state": 4,
+    "browser_error": null,
+    "browser_chapter_seek_seconds": 590.901267,
+    "left_paused_at_seconds": 0
+  },
+  "daily_schedule_verification": {
+    "production_start": "07:00",
+    "evening_review": "21:00",
+    "timezone": "America/Santiago",
+    "status": "ACTIVE",
+    "verified_via_native_controls": true,
+    "next_date_cast_preflight": {
+      "date": "2026-12-04",
+      "name": "Eric",
+      "voice_id": "cjVigY5qzO86Huf0OWal",
+      "different_from_current": true,
+      "note": "Reevaluate against current policy and feedback when that run begins."
+    }
   }
 }
