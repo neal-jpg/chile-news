@@ -111,6 +111,9 @@ python3 podcasts/production/produce.py verify-release-audio --audio /path/episod
   --audio-url https://github.com/neal-jpg/chile-news/releases/download/TAG/episode.mp3
 ```
 
+Use the full 40-character commit SHA for `--target` after pushing that commit.
+GitHub rejected an abbreviated SHA during the December 3 publication.
+
 On a retry, inspect the existing tag and asset first; do not create duplicate
 Releases or overwrite a verified historical asset. Upload and verify the media
 **before** publishing an app manifest that points to it. The publication helper

@@ -91,5 +91,89 @@
       "different_from_current": true,
       "note": "Reevaluate against current policy and feedback when that run begins."
     }
-  }
+  },
+  "evening_reviews": [
+    {
+      "automation_id": "today-in-chile-evening-review",
+      "trigger_at_utc": "2026-12-04T00:02:28.140Z",
+      "recorded_at_utc": "2026-12-04T12:52:16.490872+00:00",
+      "reviewed_episode_date": "2026-12-03",
+      "execution_timing": "The review continued into the following Santiago morning. Verification timestamps are recorded as observed; the cause of the elapsed time is not established.",
+      "new_user_feedback": "None observed since publication in the recent chat read. No listener metrics are available.",
+      "availability": {
+        "checked_at": "2026-12-04T09:04:27.309889+00:00",
+        "episode_date": "2026-12-03",
+        "episode_id": "2026-12-03-the-wait-for-work-r2",
+        "html_status": 200,
+        "html_sha256": "2963dce565740071ba6ad9aa9610f1cd35f1f20357f4593302a511237bd37022",
+        "html_matches_reviewed_index": true,
+        "transcript_turns": 95,
+        "source_links": 17,
+        "source_links_present": true,
+        "midpoint_and_tail_range_checks": [
+          {
+            "start": 9393141,
+            "end": 9397236,
+            "status": 206,
+            "bytes_match": true
+          },
+          {
+            "start": 18782186,
+            "end": 18786281,
+            "status": 206,
+            "bytes_match": true
+          }
+        ],
+        "method": "Current published HTML and actual public byte ranges; no fresh native-browser or subjective listening claim."
+      },
+      "release_recheck": {
+        "bytes": 18786282,
+        "sha256": "eeb682dd5d8644bbaf3b9eae646b62fd289e254200fc68fc3b75c1695fc37486",
+        "public_range_status": 206
+      },
+      "source_recheck": [
+        {
+          "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/11/27/la-tasa-de-desocupaci%C3%B3n-nacional-fue-10-0-en-el-trimestre-agosto-octubre-de-2026",
+          "result": "The dated ten-percent August–October figure and annual employment/labor-force directions remain supported."
+        },
+        {
+          "url": "https://www.mop.gob.cl/plan-chile-despega-mop-proyecta-que-el-100-de-las-obras-estara-en-ejecucion-el-primer-trimestre-de-2027-y-generara-cerca-de-23-mil-empleos/",
+          "result": "The named awarded project and prospective handover/execution timetable remain supported; these are not measured net hires."
+        },
+        {
+          "url": "https://www.subsidioalempleo.cl/SUBCONTRATACION2026/index.html",
+          "result": "Registered employment already begun, partial minimum-wage support and up-to-four-month duration remain supported. No payment-date promise is added."
+        }
+      ],
+      "worked": [
+        "The contract calendar changes the interpretation of the unemployment headline instead of merely supplying another statistic.",
+        "The actual ministerial source clip is distinct from the scripted conversation; attribution, source integrity and the gap in added score remain documented.",
+        "The first-payroll mechanism connects the hiring decision to wages and cash flow, while the business example is explicitly hypothetical."
+      ],
+      "new_findings": [
+        {
+          "observation": "The policy cue and closing cue both restart reflection source at 68 seconds. The 58.02-second policy passage is reused after only 9.974 seconds without score. Each cue individually passes non-looping validation.",
+          "implication": "Compare neighboring source windows as an editorial sequence. A motif return may be valid, but the record should distinguish an intentional return from an accidental restart.",
+          "limit": "This is source/timeline evidence, not a claim that the repetition sounds poor. No published recut is justified without further evidence."
+        },
+        {
+          "observation": "The host later asks who receives the subsidy after an earlier answer has already identified an employer subsidy.",
+          "implication": "In the next script, test whether a clarification advances understanding or resets something already established.",
+          "limit": "Editorial hypothesis; not a factual correction."
+        }
+      ],
+      "improvements_applied": [
+        "Added joint source-window review to the story guide, without a cue quota or automatic rejection.",
+        "Documented the complete commit SHA needed for Release publication, based on the actual rejected abbreviated hash.",
+        "Updated the native evening task to check execution time first and use a compact catch-up review when delayed; the daily 21:00 schedule remains active."
+      ],
+      "next_run_actions": [
+        "Review source windows together, including close repetitions across separate cues.",
+        "Measure a representative early performance before a full render. A bounded sample CLI stage is a tooling proposal, not an implemented feature in this review.",
+        "Continue to separate ASR/signal checks from subjective voice and music judgments; no new listening feedback was received."
+      ],
+      "scope": "No new episode, voice/music generation, paid credits, raw media publication or app/news changes. Existing production approval and immutable script/audio hashes are retained.",
+      "notification_basis": "At 2026-12-04T11:27:12Z the public episode library still contained only the December 3 episode; no claim is made about the unseen state or cause of the morning producer."
+    }
+  ]
 }

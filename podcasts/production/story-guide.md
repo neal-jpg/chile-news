@@ -18,7 +18,7 @@ Allow a clear developing answer to run. Intervene when comprehension or conseque
 
 ## Compose the movement
 
-Plan several developed musical passages around the story’s turns. Related beds can carry an explanation through multiple exchanges, move time forward, or let a changed assumption settle. Choose each entry, development, clear breath and exit deliberately. An exit can reveal a line more effectively than a swell. Preserve meaningful silence and the performance’s existing breaths.
+Plan several developed musical passages around the story’s turns. Related beds can carry an explanation through multiple exchanges, move time forward, or let a changed assumption settle. Choose each entry, development, clear breath and exit deliberately. An exit can reveal a line more effectively than a swell. Preserve meaningful silence and the performance’s existing breaths. Compare neighboring source windows together: distinct cues can still restart the same minute of a recording. Make a close motif return intentional and record its story purpose; choose a different passage when the restart adds no meaning. A non-looping cue is not proof of fresh musical development.
 
 Audition tone in the actual scene. Neutral need not be lifeless; motion need not sound happy or threatening. Reject and redo unsuitable music or unnatural delivery. Cue counts, dry percentages, answer lengths and pause durations are observations, never creative quotas. Reach 15–20 minutes through sufficient reporting and performance, without padding or time stretching.
 
