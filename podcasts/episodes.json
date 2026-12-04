@@ -2,6 +2,476 @@
   "show": "Today in Chile",
   "episodes": [
     {
+      "id": "2026-12-04-the-price-of-the-gate",
+      "title": "The Price of the Gate",
+      "date": "2026-12-04",
+      "revision": 1,
+      "language": "en",
+      "duration_seconds": 1055.560045,
+      "audio": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-04/today-in-chile-2026-12-04.mp3",
+      "description": "Chris and Eric follow a reported phone delivery into Operation Alcatraz, then test Chile's prison-expansion plans against the immediate question of who controls decisions inside.",
+      "host": "Chris",
+      "host_voice_id": "iP95p4xoKVk53GoZ742B",
+      "guest": "Eric",
+      "guest_voice_id": "cjVigY5qzO86Huf0OWal",
+      "chapters": [
+        {
+          "title": "A price for access",
+          "segment_id": "dec4-en-001",
+          "start": 0,
+          "end": 117.535
+        },
+        {
+          "title": "What a seizure proves",
+          "segment_id": "dec4-en-011",
+          "start": 117.535,
+          "end": 325.757
+        },
+        {
+          "title": "The person in custody",
+          "segment_id": "dec4-en-025",
+          "start": 325.757,
+          "end": 445.965
+        },
+        {
+          "title": "Before the judge",
+          "segment_id": "dec4-en-034",
+          "start": 445.965,
+          "end": 632.0280208333335
+        },
+        {
+          "title": "Places and time",
+          "segment_id": "dec4-en-046",
+          "start": 632.0280208333335,
+          "end": 767.4880208333334
+        },
+        {
+          "title": "Who enforces isolation",
+          "segment_id": "dec4-en-054",
+          "start": 767.4880208333334,
+          "end": 919.7620416666666
+        },
+        {
+          "title": "What happens inside",
+          "segment_id": "dec4-en-062",
+          "start": 919.7620416666666,
+          "end": 1055.5600416666664
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Chris",
+          "text": "I'm Chris. This is Today in Chile.",
+          "start": 3.0
+        },
+        {
+          "speaker": "Chris",
+          "text": "A phone, a prison officer, and a price for getting through the gate. After yesterday's corruption raids, Chile faces a question about who controls life inside its prisons. It's Friday, December fourth. Eric joins me.",
+          "start": 7.021
+        },
+        {
+          "speaker": "Chris",
+          "text": "Eric, good morning. It's good to have you here.",
+          "start": 23.061
+        },
+        {
+          "speaker": "Eric",
+          "text": "Morning, Chris. Thanks. Good to be here with you.",
+          "start": 25.641
+        },
+        {
+          "speaker": "Chris",
+          "text": "Tell me about that phone.",
+          "start": 28.820999999999998
+        },
+        {
+          "speaker": "Eric",
+          "text": "Mega's investigation, published Thursday, describes surveillance of two Colina Two prison officers. Investigators followed them to San Miguel, where they collected a Samsung phone. According to the report, a prisoner paid a hundred thousand pesos for delivery, allegedly using the officers' prison access.",
+          "start": 30.660999999999998
+        },
+        {
+          "speaker": "Chris",
+          "text": "So the person who is supposed to stop something at the entrance is the person being paid to bring it in.",
+          "start": 49.590999999999994
+        },
+        {
+          "speaker": "Eric",
+          "text": "That's the allegation. And it changes the question you'd ask about security. You can make a barrier stronger. But someone still decides what crosses it. If that decision can be purchased, the equipment and the rule can both remain in place while the purpose of the control is defeated. You have to examine the decision, and who can check it.",
+          "start": 55.71099999999999
+        },
+        {
+          "speaker": "Chris",
+          "text": "What turned that into yesterday's operation?",
+          "start": 76.03099999999999
+        },
+        {
+          "speaker": "Eric",
+          "text": "Prosecutors in western Santiago say their investigation began in twenty twenty-five, into a network they allege had operated since twenty twenty-three. Thursday's raids involved the investigative police, the PDI, and Gendarmería's criminal investigation department. Dozens of people were arrested, including serving prison officers. Searches extended across five regions. The alleged business included drugs and phones, but also payments for moving prisoners between modules. Prosecutors say confiscated phones were put back on sale. These are allegations under investigation, not findings of guilt.",
+          "start": 79.02099999999999
+        },
+        {
+          "speaker": "Chris",
+          "text": "A confiscation is supposed to mean the system worked.",
+          "start": 117.535
+        },
+        {
+          "speaker": "Eric",
+          "text": "Yes. Think about what you'd want to know afterward. Where did the object go? Who received it? Is there a record another person can reconcile? A count of seizures answers one question: what was taken away at a particular moment. It doesn't, by itself, answer what happened next. That's a different test of control.",
+          "start": 121.195
+        },
+        {
+          "speaker": "Chris",
+          "text": "And moving somebody between modules: why would that be something worth paying for?",
+          "start": 140.195
+        },
+        {
+          "speaker": "Eric",
+          "text": "Because the state is making a decision about where a person has to live. In a prison, that isn't a casual change of address. It determines the people around you, the rules you're living under, and the officials responsible for your custody. I'm explaining the significance of that power, not saying we know each person's reason for an alleged payment. That needs evidence, transaction by transaction.",
+          "start": 145.08499999999998
+        },
+        {
+          "speaker": "Chris",
+          "text": "Do we have something concrete about how those decisions were allegedly being manipulated?",
+          "start": 167.599
+        },
+        {
+          "speaker": "Eric",
+          "text": "La Tercera published a separate investigation today based on police reports and witness accounts about the classification office at Colina Two. Investigators allege its chief turned placements into a business. The reporting describes alleged invented infractions used to send prisoners into preventive isolation, followed by payments for a desired move or return. It also describes what investigators call ghost movements: the records continued to place somebody in isolation after the person had actually been reassigned. That's the investigative account, still to be tested, rather than a finding that the office chief committed those acts.",
+          "start": 172.51899999999998
+        },
+        {
+          "speaker": "Chris",
+          "text": "So even the record telling you where somebody is could be part of the alleged deception.",
+          "start": 208.38899999999998
+        },
+        {
+          "speaker": "Eric",
+          "text": "Yes. You would need to compare the record with where the person actually was, and establish who made or maintained it. A database can give an answer immediately. That speed doesn't tell you whether the answer is reliable. This allegation makes the verification behind the record consequential.",
+          "start": 213.48899999999998
+        },
+        {
+          "speaker": "Chris",
+          "text": "What evidence have investigators described beyond the fact that people were talking to each other?",
+          "start": 230.66299999999998
+        },
+        {
+          "speaker": "Eric",
+          "text": "The prosecution says its financial analysis covered more than eighteen thousand transfers, and estimates more than three point nine billion pesos linked to the alleged scheme. That's the investigators' account, not a judicial finding that all that money was criminal profit. A large total doesn't establish every recipient's criminal responsibility. It gives investigators a trail to connect with other evidence.",
+          "start": 235.783
+        },
+        {
+          "speaker": "Chris",
+          "text": "The connection matters more than the impressive total.",
+          "start": 259.113
+        },
+        {
+          "speaker": "Eric",
+          "text": "Exactly. Imagine the questions an investigator has to answer, without assuming the answer: what was a payment for? Does its timing match a delivery or a decision? Who actually controlled the account? What do the other records support, and what do they contradict? The money is a way into those questions. It can't replace them.",
+          "start": 262.113
+        },
+        {
+          "speaker": "Chris",
+          "text": "Do the investigators mean that the entire amount in those accounts was unexplained wealth?",
+          "start": 282.233
+        },
+        {
+          "speaker": "Eric",
+          "text": "In a BioBio interview Thursday, the PDI's metropolitan money-laundering brigade chief, Luis Navarrete, described analysis of about two hundred bank accounts, including alleged third-party accounts. His explanation concerned discrepancies between lawful income and financial movements or assets. That is why I would avoid calling the whole figure a proven personal profit. And searches in several regions don't establish that a prison in every one of those regions was infiltrated. Some searched properties were linked to alleged account providers. You have to follow what the evidence connects, rather than turn the map of searches into a map of compromised prisons.",
+          "start": 287.223
+        },
+        {
+          "speaker": "Chris",
+          "text": "There's another part of this reporting that's much harder to hear. Allegations about what happened to prisoners who wouldn't cooperate.",
+          "start": 325.757
+        },
+        {
+          "speaker": "Eric",
+          "text": "Mega reports an unnamed prisoner's statement about April ninth. He said he was taken to an empty cell, restrained, and beaten. The report describes a medical diagnosis including a nasal fracture. This is his account as reported, not a judicial finding of responsibility. We have not interviewed him.",
+          "start": 333.337
+        },
+        {
+          "speaker": "Chris",
+          "text": "That changes the stakes of checking an officer's decision.",
+          "start": 353.877
+        },
+        {
+          "speaker": "Eric",
+          "text": "It does. A person in custody can't simply leave the institution they're reporting. That dependency is why the route for a complaint matters so much. Who receives it? Can the person give an account safely? Can records and medical evidence be preserved? Those are questions for the investigation and the prison administration. We don't have the person's current situation or an answer about what protection was provided.",
+          "start": 357.307
+        },
+        {
+          "speaker": "Chris",
+          "text": "And being a prisoner doesn't make that protection optional.",
+          "start": 380.861
+        },
+        {
+          "speaker": "Eric",
+          "text": "Chile's prison regulations expressly prohibit torture and cruel, inhuman or degrading treatment. They require the administration to protect prisoners' life, integrity and health. They also say custody doesn't erase all the rights a free citizen has. That is part of the existing rulebook. So asking whether someone was protected isn't asking the government to invent a new responsibility after these raids.",
+          "start": 384.26099999999997
+        },
+        {
+          "speaker": "Chris",
+          "text": "Do the reported records give any sense of how ordinary prison work could be folded into this?",
+          "start": 408.051
+        },
+        {
+          "speaker": "Eric",
+          "text": "El Mercurio's Thursday-night report, published by Emol, describes case-file material about objects thrown into prison grounds and officials allegedly failing to detect them. It includes allegations supplied by a former guard who was himself under investigation and seeking to contribute information to his own case. That context matters when evaluating his account. A witness's incentive doesn't settle whether a claim is true. It makes corroboration essential.",
+          "start": 413.39099999999996
+        },
+        {
+          "speaker": "Chris",
+          "text": "An omission meaning: doing nothing can be the service being sold.",
+          "start": 441.48499999999996
+        },
+        {
+          "speaker": "Eric",
+          "text": "Right. That's the mechanism to test. Looking for a hidden package is one task. Establishing why a particular check didn't happen is another. You need to know who was assigned, what the normal process required, and what the person actually did. Otherwise, a failure might be described as corruption before it's proved, or as an innocent mistake without anyone properly examining it.",
+          "start": 445.965
+        },
+        {
+          "speaker": "Chris",
+          "text": "We've been talking about what investigators say. Where does the court come into this today?",
+          "start": 469.335
+        },
+        {
+          "speaker": "Eric",
+          "text": "La Tercera reported Friday morning that the detention-control hearing was due to resume at nine, at Santiago's Justice Center. The Colina guarantee court had ordered the hearing there, and prosecutors requested transfers so detainees held in other regions could appear in person. That is the position in the morning reporting we're using. We have not verified a later ruling and won't turn a scheduled appearance into an outcome.",
+          "start": 474.255
+        },
+        {
+          "speaker": "Chris",
+          "text": "For somebody who follows American news, what does detention control tell us? Are we at a trial?",
+          "start": 497.5640208333333
+        },
+        {
+          "speaker": "Eric",
+          "text": "No. This is an early judicial stage. Chile's criminal procedure separates the prosecutor's investigation from the court's decisions. A formalization is the prosecutor telling a person, before a guarantee judge, what offenses they're being investigated for. It isn't a verdict. And pretrial imprisonment is a separate question, subject to legal requirements; an arrest doesn't automatically settle it. The code also requires the presumption of innocence until a final conviction.",
+          "start": 503.6740208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "So if the next headline says somebody remains detained, we still need to read what the judge actually decided.",
+          "start": 532.6140208333334
+        },
+        {
+          "speaker": "Eric",
+          "text": "Yes. Was it a ruling about the arrest, an extension, or a precautionary measure? For whom? On what grounds? The defendants are individuals, even when the prosecution describes an organization. A useful court update should make those differences clearer. We shouldn't use the seriousness of the allegations to skip the process that tests them.",
+          "start": 539.3140208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "There's also a detail in what you said earlier: Gendarmería helped investigate this. How should we understand that alongside the allegations against its officers?",
+          "start": 562.6480208333334
+        },
+        {
+          "speaker": "Eric",
+          "text": "It gives us reason to be precise about the institution. Its investigators participating in a case is evidence of an investigative capacity. Allegations against some of its personnel raise a question about the controls around them. Both can be true. Treating every employee as part of a criminal network would outrun the evidence. Treating a successful raid as proof that the underlying vulnerability is fixed would also outrun it.",
+          "start": 572.5380208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "Has the government committed to changing those internal rules?",
+          "start": 596.9780208333334
+        },
+        {
+          "speaker": "Eric",
+          "text": "Arrau said Thursday that the government would introduce a new organic law for Gendarmería in the coming weeks. In Emol's report of his remarks, he described a wider set of legal changes and said changing the institution's culture and management would take years. That's a proposal and an assessment by the minister. We don't have an enacted law or a measured result to report from that announcement. The useful follow-up is what the bill actually assigns, requires and allows somebody else to inspect.",
+          "start": 599.9380208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "What would show the vulnerability was being fixed?",
+          "start": 629.0080208333335
+        },
+        {
+          "speaker": "Eric",
+          "text": "I'd start with decisions you can trace: assignments to sensitive posts, custody of seized property, reasons for transfers, and what happens when an irregularity is reported. Those are things to request and examine. A reform announcement might change the rules for all of them. But the practical question is whether a decision leaves a record, whether someone independent of that decision checks it, and whether a problem brings a response before it becomes an enormous criminal case.",
+          "start": 632.0280208333335
+        },
+        {
+          "speaker": "Chris",
+          "text": "That sounds like work that has to happen inside the prisons already operating. Meanwhile, the government is also promising to build more.",
+          "start": 658.9280208333334
+        },
+        {
+          "speaker": "Eric",
+          "text": "And the shortage of space is real. The National Human Rights Institute's report on overcrowding, using Gendarmería figures at the end of twenty twenty-five, puts system occupancy at about a hundred and forty-seven percent of capacity. That is a dated national measure, not today's count at Colina Two. The institute warns that even an individual prison's average can conceal big differences between its modules and cells. You have to look inside the average to understand actual conditions.",
+          "start": 666.7680208333335
+        },
+        {
+          "speaker": "Chris",
+          "text": "So spreading people out could be a meaningful improvement.",
+          "start": 695.7780208333335
+        },
+        {
+          "speaker": "Eric",
+          "text": "It could. If you reduce crowding, you can create room to separate people and make the institution more manageable. That's a plausible benefit, not a result we've measured from a particular building. The complication is that a new space inherits an operating system: people, assignments, records and decisions. Increasing the number of places doesn't tell you whether those decisions are trustworthy. You need to judge the building and its operation together.",
+          "start": 699.1780208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "What is the government saying about how quickly that extra space can arrive?",
+          "start": 725.2180208333334
+        },
+        {
+          "speaker": "Eric",
+          "text": "Security Minister Martín Arrau addressed that in an interview on Twenty Four Hours this morning. He put the prison population at sixty-seven thousand, against capacity for forty-two thousand, and discussed twenty thousand additional places. Those are the minister's figures and plans, not our independent count of completed beds. He said the expansion could take a decade or more. He also described modular facilities beside existing prisons, outside cities, as a faster route, including moving well-behaved prisoners out of more complex establishments.",
+          "start": 729.3280208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "A decade is a very long time compared with what we're talking about happening at a gate today.",
+          "start": 761.9480208333334
+        },
+        {
+          "speaker": "Eric",
+          "text": "It is. That's the mismatch a listener should keep in view. A construction program has a calendar. A person in custody needs a functioning system now. So do the staff doing their jobs. You can take the case for additional places seriously and still ask what changes this week in a prison that's already full. One promise doesn't answer for the other, and the long timetable makes the immediate questions more urgent.",
+          "start": 767.4880208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "The national prosecutor spoke this morning too. Does his answer address that immediate question?",
+          "start": 794.3680208333334
+        },
+        {
+          "speaker": "Eric",
+          "text": "Ángel Valencia, speaking to Tele Thirteen Radio, argued for more prison capacity and for a different penitentiary regime that could isolate dangerous organized-crime figures more effectively. In the account published by T Thirteen, he pointed to Italy's experience. This is his argument for change. It doesn't establish that Chile has adopted an Italian regime, or that a proposed isolation policy would solve this investigation's alleged failures.",
+          "start": 799.8580208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "I can see the logic of stopping a criminal leader communicating orders. But if someone with official access is helping, can isolation hold?",
+          "start": 826.9320208333334
+        },
+        {
+          "speaker": "Eric",
+          "text": "Only if the people and processes enforcing the restriction hold too. Think through the chain. A rule can limit an authorized conversation. Someone has to determine who is authorized, enforce the limit, record an exception and respond when the rule is broken. Restricting a prisoner's communications changes one part of that chain. It doesn't remove the need to supervise the official who implements it. This is why capacity, classification and integrity are connected questions. You could have more room to separate people and a stricter written regime, yet still need to demonstrate that staff access can't become an alternative route around it. And you would need evidence of what the restrictions accomplish, alongside scrutiny of their effects on the people subjected to them. A stronger restriction is a policy choice to evaluate. The existence of a restriction does not measure the state's control.",
+          "start": 835.4520208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "What would you look for to distinguish an effective restriction from a harsher rule on paper?",
+          "start": 886.6360208333333
+        },
+        {
+          "speaker": "Eric",
+          "text": "Whether prohibited orders and transactions actually become harder to carry out; whether breaches are detected and investigated; and whether the oversight can identify abuse. Those are proposed tests, not results we have in hand. You also need to know exactly who a measure applies to and how it is reviewed. Otherwise, the word isolation can carry more certainty than the details support.",
+          "start": 891.8960208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "And the existing regulations already put limits on how security can be enforced.",
+          "start": 915.0360208333333
+        },
+        {
+          "speaker": "Eric",
+          "text": "They do. The prison rules describe special-security measures aimed at protecting people and the institution. They require humane treatment and provide for review. So the question about any new regime includes what would change from the present one, who would authorize it, and what safeguards would operate. Valencia's reference to another country's model starts that discussion; it doesn't supply the Chilean legal design.",
+          "start": 919.7620416666666
+        },
+        {
+          "speaker": "Chris",
+          "text": "We started with a relatively small transaction. Now we're talking about the design of a prison system. What stops that discussion becoming so big that the original case disappears?",
+          "start": 944.1260416666667
+        },
+        {
+          "speaker": "Eric",
+          "text": "Following both at the scale where a claim can be checked. In court, that's each person's alleged conduct and the evidence supporting it. In administration, it's the particular decision and the person responsible for reviewing it. In construction, it's places actually brought into use with the staff and services needed to operate them. These aren't interchangeable signs of progress. You can learn that a building opened without learning that corruption fell. You can learn that officers were arrested without learning whether the allegations will be proved. Holding those distinctions doesn't make the story less serious. It makes it possible to see what the response has achieved.",
+          "start": 955.3260416666667
+        },
+        {
+          "speaker": "Chris",
+          "text": "So the next court decision will answer a specific question. It won't settle who controls every prison.",
+          "start": 992.6860416666667
+        },
+        {
+          "speaker": "Eric",
+          "text": "Right. We'll need the court's actual rulings, with the reasons and the people they concern. We'll need the prosecution's allegations tested. And we'll need the institutions responsible for custody to show how they are checking their own power. Those are separate developments to follow. At this cutoff, we don't have a verified final hearing outcome to give you.",
+          "start": 999.3500416666667
+        },
+        {
+          "speaker": "Chris",
+          "text": "That phone at the start was supposed to meet a boundary.",
+          "start": 1019.2500416666667
+        },
+        {
+          "speaker": "Eric",
+          "text": "And the allegation is that access had a price. The question the raid leaves behind is whether the state can make its rules dependable for people living and working inside. More places may help. What happens in those places still has to be accounted for.",
+          "start": 1022.3100416666666
+        },
+        {
+          "speaker": "Chris",
+          "text": "Eric, thank you.",
+          "start": 1040.3500416666666
+        },
+        {
+          "speaker": "Eric",
+          "text": "Thank you, Chris.",
+          "start": 1041.9600416666665
+        },
+        {
+          "speaker": "Chris",
+          "text": "The reporting and documents are linked in the episode notes. I'm Chris. Thanks for listening to Today in Chile.",
+          "start": 1043.2000416666665
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fiscalía de Chile: Operación Alcatraz, official account, December 3, 2026",
+          "url": "https://www.ministeriopublico.cl/actualidad/noticias/nacionales/operacion-alcatraz-fiscalia-occidente-pdi-y-gendarmeria-desarticulan"
+        },
+        {
+          "title": "Mega Investiga: surveillance, intercepted calls and prisoner statement in Alcatraz, December 3, 2026",
+          "url": "https://www.meganoticias.cl/nacional/537909-operacion-alcatraz-red-gendarmes-colina-2-trafico-drogas-torturas-mega-investiga-03-12-2026.html"
+        },
+        {
+          "title": "T13: direct Tele13 Radio interview with national prosecutor Ángel Valencia, December 4, 2026",
+          "url": "https://www.t13.cl/amp/noticia/nacional/fiscal-nacional-operacion-alcatraz-hemos-insistido-necesidad-penitenciario-4-12-2026"
+        },
+        {
+          "title": "La Tercera: requested transfers and Friday detention-control hearing, December 4, 2026",
+          "url": "https://www.latercera.com/nacional/noticia/operacion-alcatraz-fiscalia-pide-traslados-desde-regiones-para-control-de-detencion-presencial-de-los-49-imputados/"
+        },
+        {
+          "title": "24Horas: direct interview with Security Minister Martín Arrau, December 4, 2026",
+          "url": "https://www.24horas.cl/amp/actualidad/nacional/arrau-crisis-penitenciaria-operacion-alcatraz"
+        },
+        {
+          "title": "Biblioteca del Congreso Nacional: Decree 518, prison regulations, current consolidated text",
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=123280"
+        },
+        {
+          "title": "Instituto Nacional de Derechos Humanos: 2025 prison-overcrowding report",
+          "url": "https://bibliotecadigital.indh.cl/items/48d8a195-31e0-4b93-acc4-fd4f98fea849"
+        },
+        {
+          "title": "Biblioteca del Congreso Nacional: Criminal Procedure Code, Law 19696, current consolidated text",
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=176595"
+        },
+        {
+          "title": "El Mercurio / Emol: independently accessed investigative records and interceptions, December 3, 2026",
+          "url": "https://www.emol.com/noticias/Nacional/2026/12/03/1219043/declaraciones-testigos-operacion-alcatraz.html"
+        },
+        {
+          "title": "Emol: ministerial announcement of proposed Gendarmería organic law, December 3, 2026",
+          "url": "https://www.emol.com/noticias/Nacional/2026/12/03/1218973/arrau-gendarmeria-operacion-alcatraz.html"
+        },
+        {
+          "title": "La Tercera: original court-file investigation into classification and ghost movements at Colina Two, December 4, 2026",
+          "url": "https://www.latercera.com/nacional/noticia/cabo-monroy-el-jefe-de-la-oficina-de-clasificacion-que-controlaba-el-negocio-de-los-traslados-y-movimientos-fantasma-en-colina-2/"
+        },
+        {
+          "title": "BioBio: direct interview with PDI money-laundering brigade chief Luis Navarrete, December 3, 2026",
+          "url": "https://www.biobiochile.cl/biobiotv/programas/expreso-bio-bio/2026/12/03/violencia-extrema-contra-reos-pdi-revela-como-operaba-red-de-gendarmes-en-colina-2.shtml"
+        },
+        {
+          "title": "Music license terms",
+          "url": "https://help.elements.envato.com/hc/en-us/articles/50430113456793-Envato-AI-Product-Terms/"
+        }
+      ],
+      "credits": "Chris, host, and Eric, guest: ElevenLabs synthetic voices. An original scripted conversation based on linked reporting and official documents. Published interviews and prisoner testimony are attributed in narration; no new interview by this show is implied. Original Envato music: Measured Dialogue, Silent Decision Flow and Unspoken Horizons. Used within this episode; raw music is not distributed."
+    },
+    {
       "id": "2026-12-03-the-wait-for-work-r2",
       "title": "The Wait for Work",
       "date": "2026-12-03",

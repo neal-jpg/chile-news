@@ -1,0 +1,70 @@
+{
+  "approved": true,
+  "findings": {
+    "reporting": "Twelve original or primary sources support the phone delivery, alleged classification manipulation, bank trail, reported prisoner account, court stage, rules and capacity proposals. Final source pass found no required spoken correction. Court coverage is explicitly limited to verified morning reporting; no later ruling, conviction, defense position or prisoner protection outcome is invented. Source-derived narration and callbacks remain within individual budgets; no direct quotation or source audio is used.",
+    "story": "A reported phone delivery opens a question about access. Seizure, placement and records make the alleged mechanism concrete; the prisoner account supplies the human stakes. The court section distinguishes investigation from guilt. Genuine investigative progress and the case for more space receive fair treatment before the story tests the enforcement chain and returns to the gate. Chris responds to the prior answer; one sustained mechanism answer is allowed to develop.",
+    "voices": "Chris remains host. Eric uses a different actual guest voice ID from the previous production date; the permanently retired voice is excluded. The opening bounded performance passed independent text, signal and pace checks at 163.5 words per minute. Context-only speech is excluded from the kept episode. Provider alignment, full mixed speech and signal checks are required before approval. ASR cannot certify vocal naturalness or timbral taste.",
+    "music": "The original neutral Envato palette is reused within this episode under current commercial AI terms. Raw assets stay private. Cue entries, development, exits and meaningful gaps are authored against the story; distinct source windows are reviewed together. An additional middle passage gives investigative progress weight instead of leaving all scoring concentrated late. Final resolved source fit, broad gain rides and master checks are required before approval. Technical screening does not certify subjective musical taste.",
+    "research": "The prior 71-minute-48-second reference study centered on Andy Mills’s first-person production account. Applied lessons include a concrete top, reporting rather than invented emotion, questions that change with the evidence, sustained explanatory passages, and purposeful score exits. No NYT theme, recording, script wording or host imitation is used.",
+    "revision": "The first full mixed-file screen exposed two recurrent ASR intelligibility concerns, including a contracted negative. The unpublished mix was withheld. Replaced the host line with a shorter responsive statement and made the negative explicit with does not, then regenerated only four changed contextual payloads, reusing the rest. This is a clarity edit, not a claim that ASR proved an actual semantic error.",
+    "timing": "The automation trigger was recorded at 14:25:08Z, later than the configured 07:00 Santiago start. Production continued into the afternoon; no cause is asserted for scheduler or tool latency. The previous reference-study hour was already complete and was not repeated as a daily requirement.",
+    "boundary_repair": "The raw-source audit established that a provider segment ended exactly where the final word decision began. The same boundary misplaced the preceding guest word after an authored pause. Recut the two adjacent turns from the complete original recording and corrected their caption word times, keeping neighboring context out. This was an actual audio-boundary repair, with no further synthesis or time stretching.",
+    "technical": "Actual encoded runtime: 1,055.560045 seconds (17:35.56), 44.1 kHz stereo, 160 kbps MP3. Receipt matches script, audio, cast and transcript order. Eight word-anchored music passages have no loops, overlapping source windows, file-fit or planner warnings. Native full-file decode measured −16.5 LUFS, 2.7 LU range and −1.7 dBFS true peak, with no overload or decode errors. Captions and measured chapters are present.",
+    "speech": "The complete previous mix of this exact script received independent unprompted ASR and a second transcript comparison. After the paired crop repair, all71input hashes were verified:69unchanged and only026/027recut. Current mixed-file checks recognize both complete repaired turns, the2.32second meaningful pause, explicit negation and no neighboring context. Full final native decode/signal checks pass. This combined review is not a third full-file transcription or subjective listening; proper-name pronunciation and taste remain outside ASR certification."
+  },
+  "next_episode_actions": [
+    "Rotate to an actual guest voice ID different from Eric, retaining Chris and the permanent retirement rule.",
+    "When ASR suggests a lost turn-ending word, compare the uncut contextual source with provider boundaries before regenerating. Audit both adjacent turns and preserve complete words before authored gaps.",
+    "Reduce repeated evidence caveats by stating a clear boundary once and returning to it only when the legal or factual meaning changes.",
+    "Consider a short verified original source recording when it contributes a new human or explanatory dimension; never invent interviews or use a synthetic source imitation.",
+    "Review the whole cue sequence and source windows together, including the distribution through the middle; use listener feedback for judgments of naturalness and musical taste.",
+    "Keep the early measured performance sample and substantive duration estimate; avoid padding or stretching."
+  ],
+  "review_scope": "Source and story review, secure-provider cast/alignment checks, independent unprompted ASR and signal/timeline checks. No claim of human subjective listening.",
+  "script_sha256": "0943c3393b3c56e705e421b08cba2231e5c0b6b5504d1c622a652ccc29d50a32",
+  "audio_sha256": "ffe8944cdb7e978454ff7bc7089c3fe5f178198fbf0f5eb6b49641f5068eebcd",
+  "reviewed_at": "2026-12-04T18:21:32.359966+00:00",
+  "reporting_verified": true,
+  "story_edit_verified": true,
+  "voices_reviewed": true,
+  "music_rights_verified": true,
+  "music_timing_reviewed": true,
+  "speech_verified": true,
+  "daily_schedule_verification": {
+    "automation_id": "today-in-chile-daily-episode",
+    "status": "ACTIVE",
+    "configured_start": "07:00",
+    "timezone": "America/Santiago",
+    "verified_at": "2026-12-04T18:21:32.360059+00:00",
+    "method": "Native automation view and matching saved configuration; no schedule change."
+  },
+  "audio_review_evidence": {
+    "current_audio_sha256": "ffe8944cdb7e978454ff7bc7089c3fe5f178198fbf0f5eb6b49641f5068eebcd",
+    "current_script_sha256": "0943c3393b3c56e705e421b08cba2231e5c0b6b5504d1c622a652ccc29d50a32",
+    "full_script_turns": 71,
+    "unchanged_reviewed_speech_inputs": 69,
+    "recut_turns": [
+      "dec4-en-026",
+      "dec4-en-027"
+    ],
+    "final_native_decode_passed": true,
+    "measured_pause_after_reported_harm_seconds": 2.32,
+    "current_explicit_negation_passed": true,
+    "scope": "Prior complete current-script mixed ASR, input hash continuity, current repair/negation checks, and full final native decode."
+  },
+  "date": "2026-12-04",
+  "episode_id": "2026-12-04-the-price-of-the-gate",
+  "guest": "Eric",
+  "guest_voice_id": "cjVigY5qzO86Huf0OWal",
+  "revision": 1,
+  "publication_stage": "prepared",
+  "audio_hosting_verification": {
+    "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-04/today-in-chile-2026-12-04.mp3",
+    "tag": "today-in-chile-2026-12-04",
+    "asset_id": 833404979,
+    "bytes": 21113965,
+    "digest": "sha256:ffe8944cdb7e978454ff7bc7089c3fe5f178198fbf0f5eb6b49641f5068eebcd",
+    "range_status": 206,
+    "content_type": "application/octet-stream"
+  }
+}
