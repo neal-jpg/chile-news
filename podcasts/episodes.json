@@ -2,6 +2,474 @@
   "show": "Today in Chile",
   "episodes": [
     {
+      "id": "2026-12-05-the-water-still-flows",
+      "title": "The Water Still Flows",
+      "date": "2026-12-05",
+      "revision": 1,
+      "language": "en",
+      "duration_seconds": 1011.620045,
+      "audio": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-05/today-in-chile-2026-12-05.mp3",
+      "description": "Chris and George follow Santiago's water-supply story through the reported choices, technical limits and public decisions shaping what happens next. Reporting through Friday, December 4, 2026.",
+      "host": "Chris",
+      "host_voice_id": "iP95p4xoKVk53GoZ742B",
+      "guest": "George",
+      "guest_voice_id": "JBFqnCBsd6RMkjVDRZzb",
+      "chapters": [
+        {
+          "title": "Six plants stopped",
+          "segment_id": "dec5-en-001",
+          "start": 0,
+          "end": 79.951
+        },
+        {
+          "title": "What the plants can treat",
+          "segment_id": "dec5-en-009",
+          "start": 79.951,
+          "end": 203.205
+        },
+        {
+          "title": "The alternative supply",
+          "segment_id": "dec5-en-017",
+          "start": 203.205,
+          "end": 399.64900000000006
+        },
+        {
+          "title": "No certain finish date",
+          "segment_id": "dec5-en-029",
+          "start": 399.64900000000006,
+          "end": 606.1520208333334
+        },
+        {
+          "title": "A warning and a plan",
+          "segment_id": "dec5-en-043",
+          "start": 606.1520208333334,
+          "end": 838.9520208333332
+        },
+        {
+          "title": "Demand changes the calendar",
+          "segment_id": "dec5-en-057",
+          "start": 838.9520208333332,
+          "end": 936.6420208333332
+        },
+        {
+          "title": "Before the next meeting",
+          "segment_id": "dec5-en-063",
+          "start": 936.6420208333332,
+          "end": 1011.6200416666663
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Chris",
+          "text": "I'm Chris. This is Today in Chile.",
+          "start": 3.0
+        },
+        {
+          "speaker": "Chris",
+          "text": "Six water-treatment plants stopped. The supply to homes continued. After discharges from the Los Bronces mine, those two facts have been sitting together in eastern Santiago since Tuesday. It's Saturday, December fifth. George joins me.",
+          "start": 6.861
+        },
+        {
+          "speaker": "Chris",
+          "text": "George, good morning. It's good to have you with us.",
+          "start": 23.701
+        },
+        {
+          "speaker": "George",
+          "text": "Good morning, Chris. Thank you for having me.",
+          "start": 26.561
+        },
+        {
+          "speaker": "Chris",
+          "text": "When you say six plants stopped, what did the water company actually decide to do?",
+          "start": 29.341
+        },
+        {
+          "speaker": "George",
+          "text": "On Tuesday, Aguas Andinas announced it was keeping six of the eight drinking-water plants operated by its subsidiary Aguas Cordillera stopped as a precaution. They normally take water from the Mapocho basin for sectors of Lo Barnechea, Vitacura and Las Condes. The company had detected new problems in the river's water quality, which it linked to Los Bronces. It chose to keep that water out of those plants.",
+          "start": 34.701
+        },
+        {
+          "speaker": "Chris",
+          "text": "These aren't six of the eight plants for all of Santiago.",
+          "start": 61.111000000000004
+        },
+        {
+          "speaker": "George",
+          "text": "No. They're plants belonging to that subsidiary. And the count does not tell us how much water each plant could produce. Six out of eight sounds like three quarters of a supply disappearing. We cannot make that calculation from a plant count.",
+          "start": 64.711
+        },
+        {
+          "speaker": "Chris",
+          "text": "What was coming down the river that the plants couldn't handle?",
+          "start": 79.951
+        },
+        {
+          "speaker": "George",
+          "text": "The environmental regulator traces this to two episodes at Anglo American's Los Bronces mine. On November twenty-fifth, an electrical failure stopped pumps containing acidic solution used to extract copper. The regulator says it overflowed into the San Francisco River, a Mapocho tributary, for about three hours.",
+          "start": 83.181
+        },
+        {
+          "speaker": "Chris",
+          "text": "Three hours sounds like something that happened and then ended.",
+          "start": 103.035
+        },
+        {
+          "speaker": "George",
+          "text": "From November twenty-seventh, though, the company discharged treated solution from its neutralization plant into that river. On December first, inspectors observed about a hundred and fifty liters a second. This had become an ongoing discharge as well as an earlier accident.",
+          "start": 106.695
+        },
+        {
+          "speaker": "Chris",
+          "text": "And that's treated water. Why couldn't a drinking-water plant take it?",
+          "start": 123.455
+        },
+        {
+          "speaker": "George",
+          "text": "Because neutralizing the solution did not resolve the manganese problem. A utility letter obtained by La Tercera put dissolved manganese in the Mapocho at just over seven milligrams per liter. San Enrique's treatment capability was between zero point seven and one point two. What was arriving exceeded what that plant could process. Treatment at the mine and treatment to produce drinking water are different operations. The measurement in that letter was river water, before drinking-water treatment. It was not a measurement from somebody's kitchen tap. That distinction explains why a bad result upstream could lead to a protective shutdown, rather than establish that the same water had been delivered to homes. This is why the operator has left the intake closed.",
+          "start": 127.825
+        },
+        {
+          "speaker": "Chris",
+          "text": "What does the drinking-water treatment have to do to the manganese?",
+          "start": 172.705
+        },
+        {
+          "speaker": "George",
+          "text": "Pablo Pastén, a researcher at the Center for Sustainable Urban Development and an academic at the Catholic University, explained the process to La Tercera. The plants add oxidants to turn dissolved manganese into solid particles. Those particles can then be removed through filtration and sedimentation. But the plant has to be able to handle the incoming concentration. Turning it on doesn't enlarge that capability.",
+          "start": 176.26500000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "Then how do you stop taking that river water without turning off the water to those neighborhoods?",
+          "start": 203.205
+        },
+        {
+          "speaker": "George",
+          "text": "Aguas Andinas reinforced the other routes into the system. In its Thursday update, reported by Twenty Four Hours, the company said the affected sectors were being supplied sixty percent from the Maipo River and forty percent from underground sources. Water could be moved through the interconnection with the Maipo system, and wells could provide another source. That's how the supply continued while the usual Mapocho intake stayed out of use.",
+          "start": 208.425
+        },
+        {
+          "speaker": "Chris",
+          "text": "So it wasn't a case of trying to push the troublesome water through faster.",
+          "start": 235.04500000000002
+        },
+        {
+          "speaker": "George",
+          "text": "It was a change of source. And that's a substantial piece of protection to have available. The ability to obtain water somewhere else lets the operator reject an unsuitable intake. Without that alternative, the same treatment problem would leave far fewer choices. Here, the company could take plants out of service and still report a normal service to customers.",
+          "start": 239.205
+        },
+        {
+          "speaker": "Chris",
+          "text": "Was that access to other sources already there, or have they had to build it this week?",
+          "start": 261.415
+        },
+        {
+          "speaker": "George",
+          "text": "It predates this emergency. Aguas Cordillera's integrated report for twenty twenty-five describes a system drawing on the Maipo and Mapocho, with underground water complementing river supply as flows declined. Its existing-plant table includes Padre Hurtado, in La Reina, taking Maipo water. So the alternative sources aren't an arrangement invented after the spill. The utility already had a network drawing water from different places, and it has reinforced those alternatives during this incident.",
+          "start": 266.57500000000005
+        },
+        {
+          "speaker": "Chris",
+          "text": "Something developed for a system facing lower river flows is useful when a river has water that the plants cannot use.",
+          "start": 299.04900000000004
+        },
+        {
+          "speaker": "George",
+          "text": "That's the value of having more than one source available. This time the immediate obstacle is treatment, rather than simply the amount flowing past. The same household service can be maintained by changing the balance among sources. But that flexibility depends on the existing pipes, plants and wells. You can't obtain an alternative source merely by announcing that the normal intake has closed.",
+          "start": 306.199
+        },
+        {
+          "speaker": "Chris",
+          "text": "What have the authorities said about the water people are actually receiving?",
+          "start": 330.779
+        },
+        {
+          "speaker": "George",
+          "text": "On Friday morning, environmental superintendent Emanuel Ibarra told ADN Radio that water reaching homes was potable and meeting quality requirements. Later, Lo Barnechea published its account of a meeting with the utility and regulators. Water-services superintendent Jorge Rivas confirmed that alternative sources could sustain supply over the coming days. His agency, the SISS, supervises the water utility. The SMA, which is investigating the mine, is the separate environmental regulator.",
+          "start": 335.079
+        },
+        {
+          "speaker": "Chris",
+          "text": "The coming days. That sounds more limited than saying everything has returned to normal.",
+          "start": 369.119
+        },
+        {
+          "speaker": "George",
+          "text": "Because the normal route hasn't returned. At that Friday meeting, Aguas Andinas director Eugenio Rodríguez Mingo said the six plants would restart when the Mapocho again met the conditions needed to resume intake. The restart condition concerns the river, not simply whether the broken equipment at the mine has been repaired. The drinking-water plants need suitable water arriving at their own intakes.",
+          "start": 374.48900000000003
+        },
+        {
+          "speaker": "Chris",
+          "text": "Has Anglo American said it has fixed the equipment?",
+          "start": 399.64900000000006
+        },
+        {
+          "speaker": "George",
+          "text": "In a company statement dated Friday and distributed by Mediabanco, Anglo American said it had stabilized the pumping system. It also said it was prioritizing a gradual, sustained reduction in the discharge of neutralized water, recording the daily flow and reporting it to the environmental regulator. And it said it had intensified water-quality monitoring, with twenty sampling points across the San Francisco and Mapocho. Those are the measures the company reported after meeting authorities.",
+          "start": 402.64900000000006
+        },
+        {
+          "speaker": "Chris",
+          "text": "A gradual reduction still leaves the question of when it stops.",
+          "start": 433.3190000000001
+        },
+        {
+          "speaker": "George",
+          "text": "That was precisely the question Camila Merino, Vitacura's mayor, brought out of the meeting. In the municipality's own Friday account, she said Anglo American expected a solution in the next few days but wouldn't commit to a definite date. She asked for certainty about when the problem would be resolved. The company's progress report and the mayor's unsatisfied request for a deadline describe the same unfinished situation.",
+          "start": 437.6190000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "What could she do with a definite date that she can't do with next few days?",
+          "start": 463.9190000000001
+        },
+        {
+          "speaker": "George",
+          "text": "Put the water company's operating plan alongside a time it actually has to cover. If the river is usable again before demand rises, one set of arrangements may be enough. If it isn't, the utility and municipalities have to prepare for a longer period on the alternatives. A forecast from the mine would help them plan, but it wouldn't itself authorize those drinking-water plants to reopen. They still need the river conditions Rodríguez described.",
+          "start": 468.5590000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "And what is the environmental regulator making the mine do in the meantime?",
+          "start": 496.4430000000001
+        },
+        {
+          "speaker": "George",
+          "text": "The SMA ordered immediate discharge reduction by sending treated solution elsewhere within the mine, including reservoirs and tailings facilities. It requires daily volume reports, accredited daily tests at the neutralization plant, and daily sampling at five points on the San Francisco. The regulator says the environmental authorization makes river discharge the last operating option.",
+          "start": 500.72300000000007
+        },
+        {
+          "speaker": "Chris",
+          "text": "The order requires five river sites, while the company reports twenty points in its broader program.",
+          "start": 525.363
+        },
+        {
+          "speaker": "George",
+          "text": "Right. One is the regulator's requirement; the other is what the company reports doing. Either way, sampling can describe the problem while operations determine how much is still discharged.",
+          "start": 531.913
+        },
+        {
+          "speaker": "Chris",
+          "text": "Why was there so much water at the mine to begin with?",
+          "start": 544.133
+        },
+        {
+          "speaker": "George",
+          "text": "Anglo American's December first statement attributed the accumulation to extraordinary snowmelt and El Niño. It described snow accumulation as twelve meters, compared with a normal six. In a separate Cooperativa interview Thursday, Ibarra questioned whether preventive measures had been adequate for snowmelt that could be anticipated months earlier. The scale of the inflow and the adequacy of preparations are both part of the investigation. The company also said its environmental permission contemplated emergency releases of neutralized water.",
+          "start": 547.393
+        },
+        {
+          "speaker": "Chris",
+          "text": "The weather can explain the pressure on a system without answering whether it was prepared for it.",
+          "start": 581.8620208333334
+        },
+        {
+          "speaker": "George",
+          "text": "Exactly. The city and the mine have each had water to redirect. A backup on one side does not automatically solve the other side's problem. The city has used its alternative supply while the mine works on pumping and discharge. Those are simultaneous responses at different points in the same chain.",
+          "start": 587.3920208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "The mayors also complained about how they were told. What happened there?",
+          "start": 606.1520208333334
+        },
+        {
+          "speaker": "George",
+          "text": "Lo Barnechea's Friday statement records Felipe Alessandri criticizing the warning as late and inadequate. Las Condes mayor Catalina San Martín asked for clear improvement schedules and ongoing information for municipal teams. In his ADN interview, Ibarra described a separate reporting issue: he said the November twenty-fifth incident was reported on time, but the November twenty-seventh incident was reported two days later, against a twenty-four-hour notification requirement. Compliance is under investigation.",
+          "start": 610.5520208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "So there are two different recipients here: the authority that investigates, and the local governments answering residents.",
+          "start": 643.5420208333334
+        },
+        {
+          "speaker": "George",
+          "text": "Yes, and a warning has a practical use for both. The regulator can inspect and require action. A municipality needs to know what the utility can sustain, what changes it might have to communicate, and when another update is coming. These mayors aren't operating the mine or the treatment plants. They're asking those operators and the responsible agencies for a plan they can relay and prepare around.",
+          "start": 650.0420208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "Have those requests reached beyond the municipal meeting?",
+          "start": 674.9820208333333
+        },
+        {
+          "speaker": "George",
+          "text": "They have. On Friday, Santiago's regional government formally asked five agencies to investigate the causes, legal compliance and possible effects on water quality, ecosystems and health. Governor Claudio Orrego also asked them to consider agriculture and regional water security. That's a request to establish what happened and what consequences there may be. It is not a finding that all those harms occurred.",
+          "start": 678.1820208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "Agriculture brings us farther downstream than these drinking-water intakes.",
+          "start": 705.5920208333333
+        },
+        {
+          "speaker": "George",
+          "text": "And it brings a different question. In Thursday's Cooperativa interview, Ibarra said the water authority and regional health officials were sampling downstream. Initial acidity and conductivity results were within acceptable ranges. But the more detailed metals results were still pending then. That Thursday assessment concerned the downstream investigation. It didn't mean the Mapocho-linked drinking-water plants could restart, and it didn't settle every environmental effect.",
+          "start": 710.1120208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "You can have protected drinking water in the network and still have an environmental investigation in the river.",
+          "start": 739.6320208333333
+        },
+        {
+          "speaker": "George",
+          "text": "Yes. The alternate sources protect a particular service by avoiding a particular intake. They don't remove the discharge upstream. That's why the regional government's Friday request goes beyond the water coming out of taps. The continuing service is a meaningful success of the backup arrangements. It can't answer what happened to water that remained in the river or what must change at the mine.",
+          "start": 745.3020208333332
+        },
+        {
+          "speaker": "Chris",
+          "text": "Do we know how much spare capacity those backup arrangements actually have?",
+          "start": 769.8420208333332
+        },
+        {
+          "speaker": "George",
+          "text": "We don't have a verified capacity figure to give you. Constanza Schonhaut, the deputy representing District Eleven, put that question to the agencies in a formal request on December second. She asked about the Maipo interconnection's capacity, contingency plans if the event continued, and how the public would be informed. She also requested the composition and volume of the discharges, laboratory results and notification timing. Those are specific questions in the request, rather than a published assessment of how much spare capacity exists.",
+          "start": 774.3020208333332
+        },
+        {
+          "speaker": "Chris",
+          "text": "Because sixty percent and forty percent describe where the water is coming from. They don't tell you how much more the system can produce.",
+          "start": 808.1420208333333
+        },
+        {
+          "speaker": "George",
+          "text": "If you know the current mix, you know how today's demand is being covered. To judge a larger demand, you'd need the amount those sources can reliably deliver, the network's ability to move it and the pattern of use. The reported decisions show why it matters: the normal intake is unavailable, the alternatives are doing its work, and the mine has not supplied a certain finish date.",
+          "start": 815.9520208333332
+        },
+        {
+          "speaker": "Chris",
+          "text": "What changes the amount of water those alternatives will have to provide?",
+          "start": 838.9520208333332
+        },
+        {
+          "speaker": "George",
+          "text": "The season. In Friday's ADN interview, Ibarra said the water-services regulator's information showed consumption in these three communes usually rising around the second week of December, with hotter weather, irrigation and swimming pools. His warning was conditional: if the discharge continued for a long time, higher demand could create an availability problem. He wasn't announcing that water was about to be cut off that morning.",
+          "start": 842.8320208333332
+        },
+        {
+          "speaker": "Chris",
+          "text": "That's next week. Did Friday's meeting set a point when they would have to reconsider the plan?",
+          "start": 870.9520208333332
+        },
+        {
+          "speaker": "George",
+          "text": "It did. Alessandri told Cooperativa afterward that they would meet again on December twentieth if the situation hadn't been resolved. He said consumption rises by about thirty percent over Christmas and New Year, and they might then have to consider measures. He also said they still didn't have an exact date for the discharge to end. The twentieth is a planned reassessment if the problem persists. It's not an announced outage date.",
+          "start": 875.9720208333332
+        },
+        {
+          "speaker": "Chris",
+          "text": "And it isn't a guarantee that demand waits until the twentieth to rise.",
+          "start": 902.1920208333332
+        },
+        {
+          "speaker": "George",
+          "text": "No. The superintendent's seasonal warning begins earlier. The mayor's date is a point for those institutions to come back together before the holidays. Merino's municipal statement says preventive measures would need to be evaluated and communicated ahead of time if the emergency coincided with high temperatures or greater consumption. There is a practical task between now and then: preparing whatever the operators and municipalities might need to do if the usual source remains unavailable.",
+          "start": 906.5920208333332
+        },
+        {
+          "speaker": "Chris",
+          "text": "So the mine needs to reduce its discharge while the city is heading into higher demand.",
+          "start": 936.6420208333332
+        },
+        {
+          "speaker": "George",
+          "text": "And the supply has held through the first part of that problem. The utility could keep six plants stopped, reinforce other sources and continue serving the affected neighborhoods. The mine's reported progress on pumping offers a possible route toward reducing the pressure. The work ahead is to get suitable water back to the intakes before those alternatives have to cover the larger demand. Friday's meeting left the municipalities preparing for the possibility that it takes longer.",
+          "start": 942.0020208333332
+        },
+        {
+          "speaker": "Chris",
+          "text": "On the twentieth, if the problem persists, the mayors are coming back to the table.",
+          "start": 970.5900416666665
+        },
+        {
+          "speaker": "George",
+          "text": "With Christmas and New Year demand ahead. The reopening condition is suitable water in the Mapocho. The company has reported progress on pumping, but has given no certain finish date. Until the operator can use that river again, the alternative sources have to keep carrying the load.",
+          "start": 975.7400416666665
+        },
+        {
+          "speaker": "Chris",
+          "text": "George, thank you.",
+          "start": 995.8000416666664
+        },
+        {
+          "speaker": "George",
+          "text": "Thank you, Chris.",
+          "start": 997.5400416666664
+        },
+        {
+          "speaker": "Chris",
+          "text": "The reports and official documents are linked in the episode notes. I'm Chris. Thanks for listening to Today in Chile.",
+          "start": 998.8200416666664
+        }
+      ],
+      "sources": [
+        {
+          "title": "SMA: urgent and transitional measures at Los Bronces, December 2, 2026",
+          "url": "https://portal.sma.gob.cl/index.php/sma-dicta-medidas-urgentes-a-anglo-american-por-contingencia-en-los-bronces-y-cita-a-declarar-a-representantes-de-la-empresa/"
+        },
+        {
+          "title": "Aguas Andinas December 1 statement, carried by El Mostrador: six Aguas Cordillera plants stopped",
+          "url": "https://www.elmostrador.cl/noticias/2026/12/01/aguas-andinas-comunica-paralizacion-de-plantas-de-produccion-de-agua-potable-en-cuenca-del-mapocho/"
+        },
+        {
+          "title": "24Horas: Aguas Andinas supply-source update, December 3, 2026",
+          "url": "https://www.24horas.cl/actualidad/nacional/aguas-andinas-ratifica-calidad-agua-potable-pese-paralizacion-plantas-manganeso"
+        },
+        {
+          "title": "La Tercera: utility letter, treatment limits and original interview with Pablo Pastén, December 3, 2026",
+          "url": "https://www.latercera.com/nacional/noticia/aguas-andinas-asegura-continuidad-del-servicio-en-sector-oriente-y-alcaldes-evaluan-acciones-legales-por-contaminacion-del-rio-mapocho/"
+        },
+        {
+          "title": "ADN Hoy: original interview with environmental superintendent Emanuel Ibarra, December 4, 2026",
+          "url": "https://www.adnradio.cl/2026/12/04/contaminacion-del-rio-mapocho-super-de-medio-ambiente-advierte-eventual-riesgo-de-desabastecimiento-de-agua-en-santiago/"
+        },
+        {
+          "title": "Municipality of Lo Barnechea: Friday meeting, utility and SISS statements, December 4, 2026",
+          "url": "https://lobarnechea.cl/Noticias/alcaldes-piden-a-anglo-american-un-plazo-para-resolver-la-contingencia-en-el-mapocho-y-exigen-alertas-oportunas/"
+        },
+        {
+          "title": "Anglo American: December 4 company response, distributed by Mediabanco",
+          "url": "https://www.mediabanco.com/anglo-american-actualizo-ante-autoridades-situacion-de-contingencia-en-los-bronces/"
+        },
+        {
+          "title": "Municipality of Vitacura: mayor seeks definite end date, December 4, 2026",
+          "url": "https://vitacura.cl/noticias/vitacura-solicita-certezas-sobre-los-plazos-para-resolver-la-contingencia-en-el-rio-mapocho/"
+        },
+        {
+          "title": "Cooperativa: original interview with Emanuel Ibarra about preparation and downstream tests, December 3, 2026",
+          "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/superintendente-no-hay-un-problema-inminente-de-corte-de-agua-pero-podria-llegar/2026-12-03/075525.html"
+        },
+        {
+          "title": "Government of Santiago: formal request to five agencies, December 4, 2026",
+          "url": "https://www.gobiernosantiago.cl/2026/12/04/gobierno-de-santiago-oficia-a-cinco-organismos-fiscalizadores-para-investigar-contingencia-en-los-bronces/"
+        },
+        {
+          "title": "Chamber of Deputies: December 2 request for agency information on Los Bronces",
+          "url": "https://www.camara.cl/verdoc.aspx?DESTINOID=301015&prmID=344087&prmTIPO=OFICIO"
+        },
+        {
+          "title": "Cooperativa: original interview with Lo Barnechea mayor after Friday meeting, December 4, 2026",
+          "url": "https://www.cooperativa.cl/noticias/site/artic/20261204/pags-amp/20261204131303.html"
+        },
+        {
+          "title": "Aguas Cordillera 2025 integrated report, page 17: existing surface and underground sources",
+          "url": "https://www.aguasandinasinversionistas.cl/documents/208629/208897/Reporte_Integrado_2025_Aguas_Cordillera.pdf/3fd03502-5256-8420-213d-16a774460f2b?download=true&t=1774638876647#page=17"
+        },
+        {
+          "title": "Anglo American: December 1 public declaration and attributed snowmelt explanation",
+          "url": "https://chile.angloamerican.com/es-es/medios/noticias/pr-2026/2026-12-01"
+        },
+        {
+          "title": "Music license terms",
+          "url": "https://help.elements.envato.com/hc/en-us/articles/50430113456793-Envato-AI-Product-Terms/"
+        }
+      ],
+      "credits": "Chris, host, and George, guest: ElevenLabs synthetic voices. An original scripted conversation based on linked reporting and official documents. Published interviews and company statements are attributed; no new interview by this show is implied. Original Envato music: Measured Dialogue, Silent Decision Flow and Unspoken Horizons. Used within this episode; raw music is not distributed."
+    },
+    {
       "id": "2026-12-04-the-price-of-the-gate",
       "title": "The Price of the Gate",
       "date": "2026-12-04",

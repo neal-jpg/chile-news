@@ -1,0 +1,71 @@
+{
+  "approved": true,
+  "findings": {
+    "reporting": "The factual review checked original and primary material, the dates and scope of assurances, technical quantities, supplied-company lineage and source-derived word budgets including callbacks. No direct quotations, independent household water tests, invented interviews or source recordings are used. The reported situation remains explicitly dated. The synopsis adds original framing rather than repeating tightly budgeted reported details.",
+    "story": "A concrete operating choice creates the opening question. A sustained physical explanation is followed through an existing network and distinct institutional responsibilities. The company response receives a fair hearing. Later reported public decisions and conditional planning change the question the opening established. Removed a repeated resolution checklist and language telling the listener how the ending should feel.",
+    "voices": "Chris remains host. George uses a different actual guest voice ID from the previous production date; retired voices are excluded. Opening text, pace, signal and crop-end checks passed. The complete-script mixed-file ASR, source continuity and corrected adjacent-turn boundary were reviewed. Proper-name pronunciation and subjective naturalness are not certified by these methods.",
+    "music": "Four developed passages follow the opening, a continuous physical explanation, practical planning and the later reassessment. Entries and exits use word anchors; broad rides account for the recordings’ dynamics and give existing breaths room. Source windows are disjoint, fit the actual files and use no loops. Planner and final receipt have no warnings. This is a story-led composition decision, not a four-cue rule or a subjective listening certificate.",
+    "rights": "Current Envato AI terms, last revised July 1, 2026, permit the existing original generated palette within this new end product. Private raw music is not uploaded. No new music generation, artist imitation, subscription change or terms acceptance occurred.",
+    "reference_study": "Applied the completed first-person producer study and the previous evening’s precise editing findings. The reference hour was not repeated as a daily ritual. No NYT wording, theme, recordings or journalist voice is used.",
+    "freshness": "A focused December 5 source check found no verified newer intake-restoration or supply-advisory report to replace the dated material. This absence is not proof that operating conditions have not changed. The public notes explicitly state reporting through Friday, December 4; current-quality statements retain that attribution.",
+    "boundary_repair": "The full mixed-file screen identified a context-only acknowledgment in a host turn’s tail, followed by the intended guest acknowledgment from a different batch. Uncut request audio and adjacent-clip checks established the overlap. Recut only the host tail inside a quiet interval, preserving its complete final word and the intended guest start. No new synthesis was used; the corrected manifest is marked against accidental rebuilding.",
+    "speech": "The complete prior mix of this exact script was independently transcribed without prompts and compared against every turn and key date, quantity and negation. After the context-tail repair, all 69 actual speech-input hashes were checked: 68 identical, only host 051 recut. Current final-file diagnostics recognize the complete host ending and exactly one intended guest acknowledgment. Full final native decoding and signal checks pass. This is a combined review, not a second complete transcription of the repaired mix or a subjective audition.",
+    "technical": "Actual MP3 runtime: 1,011.620045 seconds (16:51.62), 44.1 kHz stereo at 160 kbps. Script/audio receipt, cast, ordered transcript, caption ranges and measured chapters validate. Native final-file measurement: −16.4 LUFS, 2.3 LU range and −1.6 dBFS true peak, with no clipping indication or decoding failure. Music/source-fit planner reports no warnings or loops."
+  },
+  "next_episode_actions": [
+    "Rotate the actual guest voice away from George, retaining Chris and the permanent retirement rule.",
+    "Keep source-budget margin for public synopses and callbacks; do not count supplied or syndicated copies as additional independent sources.",
+    "Retain the early measured performance sample. If a word seems lost at a turn, compare the complete request audio and both adjacent boundaries before regenerating.",
+    "Judge each musical passage by the movement it supports, including meaningful breaths, rather than by cue count.",
+    "Let later reported facts change the opening question; remove repeated methodology cautions and end-of-story recaps."
+  ],
+  "review_scope": "Source and story review, provider/cast/alignment checks, unprompted ASR and signal/timeline evidence, then actual publication/player verification. No claim of human subjective listening or new user feedback.",
+  "freshness_check": {
+    "checked_at_utc": "2026-12-05T10:19:47.453669+00:00",
+    "method": "Focused dated news search plus reviewed primary statements",
+    "new_material_advisory_verified": false,
+    "interpretation": "Keep stated source cutoff; do not infer all-clear from missing search results."
+  },
+  "reporting_evidence": {
+    "spoken_content_sha256": "0f98ae2e55ff6e1333314d5b0b59fc09cbf08edfae820b904cd5b0f37c6215ec",
+    "source_budget_review_passed": true,
+    "direct_quote_words": 0,
+    "all_sources_within_allocated_caps": true
+  },
+  "script_sha256": "4f8eec6bfd8cb5d71c796cd98c7ac2665522598602d80cbbd4b9d21ea23dc0b5",
+  "audio_sha256": "850d7790bc6e125b3e2d7fcde2ced6a40f5e4b787bb695bf87c13d543656fe26",
+  "reviewed_at": "2026-12-05T10:27:21.677754+00:00",
+  "reporting_verified": true,
+  "story_edit_verified": true,
+  "voices_reviewed": true,
+  "music_rights_verified": true,
+  "music_timing_reviewed": true,
+  "speech_verified": true,
+  "audio_review_evidence": {
+    "current_audio_sha256": "850d7790bc6e125b3e2d7fcde2ced6a40f5e4b787bb695bf87c13d543656fe26",
+    "current_script_sha256": "4f8eec6bfd8cb5d71c796cd98c7ac2665522598602d80cbbd4b9d21ea23dc0b5",
+    "turns": 69,
+    "unchanged_reviewed_speech_inputs": 68,
+    "repaired_turns": [
+      "dec5-en-051"
+    ],
+    "adjacent_guest_preserved": true,
+    "full_native_decode_passed": true,
+    "scope": "Prior complete current-script ASR, verified input continuity, current corrected-boundary diagnostic, full final native decode."
+  },
+  "date": "2026-12-05",
+  "episode_id": "2026-12-05-the-water-still-flows",
+  "guest": "George",
+  "guest_voice_id": "JBFqnCBsd6RMkjVDRZzb",
+  "revision": 1,
+  "publication_stage": "prepared",
+  "audio_hosting_verification": {
+    "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-05/today-in-chile-2026-12-05.mp3",
+    "tag": "today-in-chile-2026-12-05",
+    "asset_id": 836237960,
+    "bytes": 20235224,
+    "digest": "sha256:850d7790bc6e125b3e2d7fcde2ced6a40f5e4b787bb695bf87c13d543656fe26",
+    "range_status": 206,
+    "content_type": "application/octet-stream"
+  }
+}
