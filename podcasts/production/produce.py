@@ -505,6 +505,8 @@ def main():
             command.add_argument('--cli', help='Official ElevenLabs executable; otherwise ELEVENLABS_CLI or PATH.')
             command.add_argument('--requests-only', action='store_true')
             command.add_argument('--prepare-only', action='store_true')
+            command.add_argument('--replace-alignment', action='store_true',
+                                 help='Explicitly discard protected, reviewed clip/word-timing corrections when rebuilding alignment; review the result again.')
         if name in ('validate-final', 'prepare-publication'):
             command.add_argument('--final', type=Path, required=True)
             command.add_argument('--audio', type=Path, required=True)
@@ -550,6 +552,12 @@ def main():
                 fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
             except BlockingIOError:
                 raise ValueError('Another render is already using this work directory.')
+            manifest_path = work / 'manifest.json'
+            if not args.requests_only and manifest_path.exists() and not args.replace_alignment:
+                existing = read_json(manifest_path)
+                # Marker presence protects corrections even if its value is empty.
+                if 'reviewed_alignment' in existing or any('boundary_correction' in turn for turn in existing.get('segments', [])):
+                    raise ValueError('Reviewed alignment is protected: rebuilding can discard corrected clip boundaries and word timings. Keep and use the reviewed manifest, or use --replace-alignment only to deliberately discard these corrections and review the result again. No provider request has been made.')
             batches = build_batches(script, policy, work)
             print(f'Prepared {len(batches)} bounded requests.', flush=True)
             if args.requests_only:

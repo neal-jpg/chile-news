@@ -77,6 +77,22 @@ without network access; `--prepare-only` rebuilds alignment from completed files
 The resulting `manifest.json` is input to the current story-driven mixer; this
 helper does not compose or dictate the creative mix.
 
+Provider alignment is a starting point for editing. If a turn appears to lose
+its final word, compare the uncut request recording with both adjacent clips
+before regenerating speech. Preserve complete words on each side of an authored
+pause; a transcript match alone cannot establish correct cut points. Record the
+source hash, reviewed crop boundaries and corrected word times privately.
+
+An existing manifest with `boundary_correction` on any segment, or a top-level
+`reviewed_alignment` marker, is protected from `render` and `--prepare-only`
+rebuilding. Marker presence protects it even when the value is empty. Keep using
+the reviewed manifest for mixing and publication. `--requests-only` can still
+prepare payloads without changing its clips or alignment. Only use
+`--replace-alignment` when deliberately discarding the reviewed corrections;
+then inspect the rebuilt boundaries and renew the audio review. This is an
+internal editing choice, not a request for new user permission. Ordinary
+unmarked alignment resumes retain their existing behavior.
+
 Remove `--dry-run` after reviewing the proposed publication. This prepares assets,
 `episodes.json`, and a review record; it does not commit or push. Then run
 `python3 generate_index.py`, verify, commit, publish, and verify live. Keep

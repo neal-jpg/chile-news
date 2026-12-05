@@ -4,8 +4,10 @@ from datetime import datetime, timedelta
 import importlib.util
 import json
 from pathlib import Path
+import sys
 import tempfile
 import unittest
+from unittest import mock
 from zoneinfo import ZoneInfo
 
 
@@ -150,6 +152,86 @@ class ProductionSafeguards(unittest.TestCase):
                                          'recorded_audio_path': '/unverified/source.wav'})
         with self.assertRaisesRegex(ValueError, 'SHA256'):
             self.validate()
+
+    def test_render_protects_existing_alignment_before_requests_or_clip_writes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            produce.write_json(root / 'podcasts/production-policy.json', self.policy)
+            script_path = root / 'script.json'
+            produce.write_json(script_path, self.script)
+            work = root / 'run'
+            manifest, clip = work / 'manifest.json', work / 'clips/test-001.wav'
+            clip.parent.mkdir(parents=True)
+            clip.write_bytes(b'reviewed crop with complete final word')
+            for marker in ({'boundary_correction': {'source_start': .1, 'source_end': .9}},
+                           {'boundary_correction': None}, {'reviewed_alignment': False}):
+                reviewed = {'segments': [{'id': 'test-001', 'words': [
+                    {'word': 'changed', 'start': .2, 'end': .8}]}]}
+                if 'boundary_correction' in marker:
+                    reviewed['segments'][0].update(marker)
+                else:
+                    reviewed.update(marker)
+                produce.write_json(manifest, reviewed)
+                before = (manifest.read_bytes(), clip.read_bytes())
+                for flags in ([], ['--prepare-only']):
+                    with self.subTest(marker=marker, flags=flags), mock.patch.object(sys, 'argv', [
+                            'produce.py', '--repo', str(root), 'render', '--script', str(script_path),
+                            '--work-dir', str(work), *flags]), \
+                            mock.patch.dict(sys.modules, {'soundfile': mock.Mock()}), \
+                            mock.patch.object(produce, 'build_batches') as batches, \
+                            mock.patch.object(produce, 'align_turns') as align:
+                        with self.assertRaisesRegex(ValueError, '--replace-alignment'):
+                            produce.main()
+                        batches.assert_not_called()
+                        align.assert_not_called()
+                        self.assertEqual((manifest.read_bytes(), clip.read_bytes()), before)
+
+    def test_explicit_alignment_replacement_and_requests_only_remain_available(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            produce.write_json(root / 'podcasts/production-policy.json', self.policy)
+            script_path = root / 'script.json'
+            produce.write_json(script_path, self.script)
+            work = root / 'run'
+            manifest = work / 'manifest.json'
+            produce.write_json(manifest, {'reviewed_alignment': 'existing corrected alignment'})
+            before = manifest.read_bytes()
+            arguments = ['produce.py', '--repo', str(root), 'render', '--script', str(script_path),
+                         '--work-dir', str(work)]
+            with mock.patch.object(sys, 'argv', arguments + ['--requests-only']), \
+                    mock.patch.object(produce, 'build_batches', return_value=[]) as batches, \
+                    mock.patch.object(produce, 'align_turns') as align:
+                produce.main()
+                batches.assert_called_once()
+                align.assert_not_called()
+                self.assertEqual(manifest.read_bytes(), before)
+            segments = [{'id': 'test-001', 'words': []}]
+            with mock.patch.object(sys, 'argv', arguments + ['--prepare-only', '--replace-alignment']), \
+                    mock.patch.dict(sys.modules, {'soundfile': mock.Mock()}), \
+                    mock.patch.object(produce, 'build_batches', return_value=[]), \
+                    mock.patch.object(produce, 'align_turns', return_value=segments) as align:
+                produce.main()
+                align.assert_called_once_with(self.script, [], work.resolve(), root.resolve())
+                self.assertEqual(produce.read_json(manifest)['segments'], segments)
+
+    def test_unmarked_alignment_still_rebuilds_without_replacement_flag(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            produce.write_json(root / 'podcasts/production-policy.json', self.policy)
+            script_path = root / 'script.json'
+            produce.write_json(script_path, self.script)
+            work = root / 'run'
+            manifest = work / 'manifest.json'
+            produce.write_json(manifest, {'segments': self.script['segments']})
+            with mock.patch.object(sys, 'argv', [
+                    'produce.py', '--repo', str(root), 'render', '--script', str(script_path),
+                    '--work-dir', str(work), '--prepare-only']), \
+                    mock.patch.dict(sys.modules, {'soundfile': mock.Mock()}), \
+                    mock.patch.object(produce, 'build_batches', return_value=[]), \
+                    mock.patch.object(produce, 'align_turns', return_value=[]) as align:
+                produce.main()
+                align.assert_called_once()
+                self.assertEqual(produce.read_json(manifest)['segments'], [])
 
 
 if __name__ == '__main__':

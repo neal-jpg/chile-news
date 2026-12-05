@@ -16,6 +16,8 @@ Each question should respond to something the preceding answer made meaningful. 
 
 Allow a clear developing answer to run. Intervene when comprehension or consequence needs attention. Vary thought units naturally; avoid turning every answer into a finished claim, caution and lesson. Read the host alone for a disguised table of contents, then the guest alone for a disguised essay. Remove fake laughter, inserted hesitation and borrowed vocal mannerisms. Personality comes from attention and judgment.
 
+Before approving a callback, name the intervening reported fact that changes the opening detail's meaning. If the ending only restates the opening explanation, deepen the reporting or shorten the return. Do not reveal the complete thesis so early that later evidence merely confirms it.
+
 ## Compose the movement
 
 Plan several developed musical passages around the story’s turns. Related beds can carry an explanation through multiple exchanges, move time forward, or let a changed assumption settle. Choose each entry, development, clear breath and exit deliberately. An exit can reveal a line more effectively than a swell. Preserve meaningful silence and the performance’s existing breaths. Compare neighboring source windows together: distinct cues can still restart the same minute of a recording. Make a close motif return intentional and record its story purpose; choose a different passage when the restart adds no meaning. A non-looping cue is not proof of fresh musical development.
