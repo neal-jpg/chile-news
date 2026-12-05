@@ -177,7 +177,29 @@
         "Consolidate repeated investigation-method explanations before synthesis. Preserve precise attribution and the presumption of innocence.",
         "Make the final return depend on an intervening reported development. Rotate the actual guest voice away from Eric."
       ],
-      "scope": "Original approval, script/audio hashes, dated briefings and archived media retained. Changes are production safeguards/guidance and labeled episode notes. Browser playback of the published update is checked separately."
+      "scope": "Original approval, script/audio hashes, dated briefings and archived media retained. Changes are production safeguards/guidance and labeled episode notes. Browser playback of the published update is checked separately.",
+      "after_update_verification": {
+        "checked_at_utc": "2026-12-05T00:08:01.568817+00:00",
+        "status": 200,
+        "html_sha256": "4134e33fc79211540061b8d5387c15e512e944f7a6c396f82e01b8f5926d89f8",
+        "matches_reviewed_index": true,
+        "labeled_court_update_present": true,
+        "publication_commit": "8681989aa69afd5370f9b5c12119bc137a9e4062",
+        "deployment_run": 47451983532,
+        "browser_checked_at_utc": "2026-12-05T00:08:50.347834+00:00",
+        "browser_played": true,
+        "browser_duration_seconds": 1055.560045,
+        "browser_ready_state": 4,
+        "browser_error": null,
+        "browser_chapter_target_seconds": 767.488,
+        "browser_chapter_played_seconds": 767.598962,
+        "browser_labeled_update_visible": true,
+        "browser_source_links": 14,
+        "left_paused_at_seconds": 0
+      },
+      "completed_at_utc": "2026-12-05T00:08:50.347907+00:00",
+      "workflow_commit": "3eb1abc",
+      "notes_publication_commit": "8681989aa69afd5370f9b5c12119bc137a9e4062"
     }
   ]
 }
