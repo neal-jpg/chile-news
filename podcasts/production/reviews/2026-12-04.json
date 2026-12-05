@@ -92,5 +92,92 @@
     "browser_source_links": 13,
     "browser_credits_present": true,
     "left_paused_at_seconds": 0
-  }
+  },
+  "evening_reviews": [
+    {
+      "automation_id": "today-in-chile-evening-review",
+      "trigger_at_utc": "2026-12-05T00:01:00.093Z",
+      "first_clock_at_utc": "2026-12-05T00:01:06Z",
+      "recorded_at_utc": "2026-12-05T00:06:34.802715+00:00",
+      "execution_timing": "Review began about six seconds after the trigger, at 21:01 Santiago on December 4. This is an ordinary focused review, not a delayed catch-up.",
+      "feedback": "No new user listening feedback or listener metrics observed after publication.",
+      "availability_before_update": {
+        "automation_id": "today-in-chile-evening-review",
+        "trigger_utc": "2026-12-05T00:01:00.093Z",
+        "first_clock_utc": "2026-12-05T00:01:06Z",
+        "checked_at_utc": "2026-12-05T00:03:15.451749+00:00",
+        "html_status": 200,
+        "html_sha256": "cf09ae62db3ffbc138124f3e04c0152637a17f2c7910744aecd5000f44e8ad9e",
+        "matches_reviewed_index": true,
+        "published_episode": "2026-12-04-the-price-of-the-gate"
+      },
+      "audio_recheck": {
+        "asset_id": 833404979,
+        "bytes": 21113965,
+        "sha256": "ffe8944cdb7e978454ff7bc7089c3fe5f178198fbf0f5eb6b49641f5068eebcd",
+        "public_range_status": 206,
+        "method": "Existing release verifier checked GitHub digest and size plus actual matching public range bytes. No new render or media upload."
+      },
+      "reporting_update": {
+        "status": "New reported development; original audio explicitly states its morning cutoff. Added a labeled evening note and source, preserving audio and transcript.",
+        "description_added": "Evening update — December 4, 2026: Emol reports that the court declared the 49 arrests before it lawful, extended those detentions for five days, and scheduled formalization for December 9 at 9 a.m. This procedural ruling does not determine guilt. The audio retains its stated morning reporting cutoff.",
+        "sources": [
+          {
+            "url": "https://www.emol.com/noticias/Nacional/2026/12/04/1219118/alcatraz-carcel-gendarmeria-corrupcion.html",
+            "published": "December 4, 14:41 Santiago",
+            "supports": "Court found the 49 arrests legal, extended detention five days and set formalization for December 9 at 09:00."
+          },
+          {
+            "url": "https://www.24horas.cl/actualidad/nacional/operacion-alcatraz-amplian-detencion-49-imputados-gendarmes",
+            "supports": "Corroborates the same procedural ruling and embeds Fiscalía Occidente’s dated statement. Public article GET returned HTTP 200."
+          }
+        ],
+        "access_limit": "Search returned original article text; direct web opens errored. The 24Horas public HTML was retrieved independently. No independent court-order PDF was obtained."
+      },
+      "worked": [
+        "The phone delivery, resale of confiscated phones and false placement records progressively make the control mechanism concrete.",
+        "The reported prisoner account changes the stakes without invented testimony or a scored reenactment.",
+        "The middle musical passage gives genuine investigative progress weight; source windows are distinct and the unresolved callback finishes before the closing music enters."
+      ],
+      "editorial_findings": [
+        {
+          "location": "Financial-evidence exchanges 020–024, about 3:56–5:26",
+          "observation": "The sourced bank trail is followed by an investigator checklist and repeated cautions about profit and geographic inference.",
+          "implication": "Combine the explanatory cautions around the actual financial evidence; keep a qualification when it changes meaning, then move to the next decision or consequence.",
+          "limit": "Textual editorial judgment, not listener feedback or a listening test."
+        },
+        {
+          "location": "Opening 008 and closing 067–068",
+          "observation": "The opening already explains that purchased official access can defeat a stronger barrier. The closing returns to that proposition without another reported development.",
+          "implication": "Name the intervening reported fact that changes the opening detail’s meaning; otherwise delay the early thesis or shorten the return.",
+          "limit": "The intervening reporting does deepen the stakes; this does not justify a retrospective audio recut."
+        },
+        {
+          "location": "verify-the-record cue, about 3:34–4:06",
+          "observation": "The cue supports another explanation of verification, whose conceptual work partly overlaps the earlier control explanation.",
+          "implication": "Audition whether this passage earns score or merely decorates a repeated lesson; judge the local scene, not cue count.",
+          "limit": "Taste hypothesis only; no subjective listening claim."
+        }
+      ],
+      "improvements_applied": [
+        "Protected marked reviewed alignment from accidental render/prepare-only replacement before batch preparation or provider calls; explicit --replace-alignment permits a deliberate reset. Unmarked resumes and requests-only behavior remain unchanged.",
+        "Documented paired boundary audits and added a callback test to the maintained story guide.",
+        "Added a clearly dated written court update rather than generating an extra episode or silently rewriting the morning audio."
+      ],
+      "validation": {
+        "producer_and_hosting_tests": 19,
+        "result": "passed",
+        "actual_protected_manifest_and_71_audio_files_unchanged": true,
+        "paid_voice_or_music_generation": false,
+        "new_audio_upload": false
+      },
+      "next_run_actions": [
+        "Read the labeled evening court development before treating this story as current; verify any new court outcome independently.",
+        "Use the reviewed manifest directly; do not bypass the new protection to refresh metadata casually. If intentionally replacing alignment, inspect the boundaries and renew the final review.",
+        "Consolidate repeated investigation-method explanations before synthesis. Preserve precise attribution and the presumption of innocence.",
+        "Make the final return depend on an intervening reported development. Rotate the actual guest voice away from Eric."
+      ],
+      "scope": "Original approval, script/audio hashes, dated briefings and archived media retained. Changes are production safeguards/guidance and labeled episode notes. Browser playback of the published update is checked separately."
+    }
+  ]
 }

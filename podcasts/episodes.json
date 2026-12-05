@@ -9,7 +9,7 @@
       "language": "en",
       "duration_seconds": 1055.560045,
       "audio": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-04/today-in-chile-2026-12-04.mp3",
-      "description": "Chris and Eric follow a reported phone delivery into Operation Alcatraz, then test Chile's prison-expansion plans against the immediate question of who controls decisions inside.",
+      "description": "Chris and Eric follow a reported phone delivery into Operation Alcatraz, then test Chile's prison-expansion plans against the immediate question of who controls decisions inside.\n\nEvening update — December 4, 2026: Emol reports that the court declared the 49 arrests before it lawful, extended those detentions for five days, and scheduled formalization for December 9 at 9 a.m. This procedural ruling does not determine guilt. The audio retains its stated morning reporting cutoff.",
       "host": "Chris",
       "host_voice_id": "iP95p4xoKVk53GoZ742B",
       "guest": "Eric",
@@ -467,6 +467,10 @@
         {
           "title": "Music license terms",
           "url": "https://help.elements.envato.com/hc/en-us/articles/50430113456793-Envato-AI-Product-Terms/"
+        },
+        {
+          "title": "Evening update: Friday detention ruling and December 9 hearing — Emol, December 4, 2026",
+          "url": "https://www.emol.com/noticias/Nacional/2026/12/04/1219118/alcatraz-carcel-gendarmeria-corrupcion.html"
         }
       ],
       "credits": "Chris, host, and Eric, guest: ElevenLabs synthetic voices. An original scripted conversation based on linked reporting and official documents. Published interviews and prisoner testimony are attributed in narration; no new interview by this show is implied. Original Envato music: Measured Dialogue, Silent Decision Flow and Unspoken Horizons. Used within this episode; raw music is not distributed."
