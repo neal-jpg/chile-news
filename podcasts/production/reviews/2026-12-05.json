@@ -10,7 +10,8 @@
     "freshness": "A focused December 5 source check found no verified newer intake-restoration or supply-advisory report to replace the dated material. This absence is not proof that operating conditions have not changed. The public notes explicitly state reporting through Friday, December 4; current-quality statements retain that attribution.",
     "boundary_repair": "The full mixed-file screen identified a context-only acknowledgment in a host turn’s tail, followed by the intended guest acknowledgment from a different batch. Uncut request audio and adjacent-clip checks established the overlap. Recut only the host tail inside a quiet interval, preserving its complete final word and the intended guest start. No new synthesis was used; the corrected manifest is marked against accidental rebuilding.",
     "speech": "The complete prior mix of this exact script was independently transcribed without prompts and compared against every turn and key date, quantity and negation. After the context-tail repair, all 69 actual speech-input hashes were checked: 68 identical, only host 051 recut. Current final-file diagnostics recognize the complete host ending and exactly one intended guest acknowledgment. Full final native decoding and signal checks pass. This is a combined review, not a second complete transcription of the repaired mix or a subjective audition.",
-    "technical": "Actual MP3 runtime: 1,011.620045 seconds (16:51.62), 44.1 kHz stereo at 160 kbps. Script/audio receipt, cast, ordered transcript, caption ranges and measured chapters validate. Native final-file measurement: −16.4 LUFS, 2.3 LU range and −1.6 dBFS true peak, with no clipping indication or decoding failure. Music/source-fit planner reports no warnings or loops."
+    "technical": "Actual MP3 runtime: 1,011.620045 seconds (16:51.62), 44.1 kHz stereo at 160 kbps. Script/audio receipt, cast, ordered transcript, caption ranges and measured chapters validate. Native final-file measurement: −16.4 LUFS, 2.3 LU range and −1.6 dBFS true peak, with no clipping indication or decoding failure. Music/source-fit planner reports no warnings or loops.",
+    "release_verification": "GitHub Pages deployment succeeded. The public HTTP 200 document is byte-identical to the reviewed index. Native browser controls played the matching 16:51.62 asset, advanced without media errors, sought to the 13:58 chapter and resumed playback. Seven chapters, 69 transcript turn buttons, 15 source and license links, Chris/George credits and the explicit reporting cutoff are present. The player was left paused at zero."
   },
   "next_episode_actions": [
     "Rotate the actual guest voice away from George, retaining Chris and the permanent retirement rule.",
@@ -58,7 +59,7 @@
   "guest": "George",
   "guest_voice_id": "JBFqnCBsd6RMkjVDRZzb",
   "revision": 1,
-  "publication_stage": "prepared",
+  "publication_stage": "verified_live",
   "audio_hosting_verification": {
     "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-05/today-in-chile-2026-12-05.mp3",
     "tag": "today-in-chile-2026-12-05",
@@ -67,5 +68,75 @@
     "digest": "sha256:850d7790bc6e125b3e2d7fcde2ced6a40f5e4b787bb695bf87c13d543656fe26",
     "range_status": 206,
     "content_type": "application/octet-stream"
+  },
+  "published_commit": "626fe93be882864dd1965eb2d423e1e26ae44554",
+  "deployment_run": 47509536672,
+  "live_url": "https://neal-jpg.github.io/chile-news/#listen",
+  "publication_verified_at": "2026-12-05T10:31:53.547428+00:00",
+  "live_verification": {
+    "http": {
+      "checked_at_utc": "2026-12-05T10:29:17.375534+00:00",
+      "url": "https://neal-jpg.github.io/chile-news/#listen",
+      "status": 200,
+      "html_sha256": "56bf7142f868a567e16776fe76dcbaacb5703c08095cfcb5fa1757a7fa86c94d",
+      "matches_reviewed_index": true,
+      "episode_id": "2026-12-05-the-water-still-flows",
+      "publication_commit": "626fe93be882864dd1965eb2d423e1e26ae44554",
+      "deployment_run": 47509536672,
+      "duration_seconds": 1011.620045
+    },
+    "browser": {
+      "recorded_at_utc": "2026-12-05T10:31:53.547428+00:00",
+      "method": "Native browser play/pause and chapter controls, with read-only audio-element state inspection.",
+      "url": "https://neal-jpg.github.io/chile-news/#listen",
+      "episode_id": "2026-12-05-the-water-still-flows",
+      "title": "The Water Still Flows",
+      "host": "Chris",
+      "guest": "George",
+      "duration_seconds": 1011.620045,
+      "initial_play": {
+        "current_time_seconds": 0.065008,
+        "paused": false,
+        "ready_state": 4,
+        "error": null
+      },
+      "initial_pause": {
+        "current_time_seconds": 3.752844,
+        "paused": true,
+        "ready_state": 4,
+        "error": null
+      },
+      "chapter_seek": {
+        "chapter": "Demand changes the calendar",
+        "target_seconds": 838.952,
+        "paused_after_seek": true
+      },
+      "post_seek_play": {
+        "current_time_seconds": 839.087674,
+        "paused": false,
+        "ready_state": 4,
+        "error": null
+      },
+      "post_seek_pause": {
+        "current_time_seconds": 842.121743,
+        "paused": true,
+        "ready_state": 4,
+        "error": null
+      },
+      "left_ready_to_play": {
+        "current_time_seconds": 0,
+        "paused": true,
+        "ready_state": 4,
+        "error": null
+      },
+      "chapter_count": 7,
+      "transcript_turn_buttons": 69,
+      "sources_and_credits_links": 15,
+      "dated_reporting_cutoff_visible": true,
+      "accurate_written_voice_and_source_credits_present": true,
+      "playback_verified": true,
+      "seeking_verified": true,
+      "scope": "Functional playback, duration, chapter seeking and content visibility. This does not certify subjective listening quality."
+    }
   }
 }
