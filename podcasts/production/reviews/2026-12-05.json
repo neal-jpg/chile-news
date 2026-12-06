@@ -15,10 +15,12 @@
   },
   "next_episode_actions": [
     "Rotate the actual guest voice away from George, retaining Chris and the permanent retirement rule.",
-    "Keep source-budget margin for public synopses and callbacks; do not count supplied or syndicated copies as additional independent sources.",
-    "Retain the early measured performance sample. If a word seems lost at a turn, compare the complete request audio and both adjacent boundaries before regenerating.",
-    "Judge each musical passage by the movement it supports, including meaningful breaths, rather than by cue count.",
-    "Let later reported facts change the opening question; remove repeated methodology cautions and end-of-story recaps."
+    "Before synthesis, mark the last new reported consequence and read the ending straight through. Remove a second closing summary when it adds no new evidence or useful qualification; December 5 turns 063–066 illustrate the repetition.",
+    "Audit complete host syntheses followed by guest agreement. The reply should add a reported choice, mechanism or meaningful correction; use December 5 turns 023–024 and 041–042 as the local warning signs.",
+    "Recheck current utility/regulator notices before using a present-tense supply assurance. Keep the speaker and date attached, and distinguish current service from a conditional future-demand warning.",
+    "Keep source-budget margin for public synopses and callbacks; supplied or syndicated copies do not add independent source budgets.",
+    "Retain the early measured performance screen and inspect raw contextual audio plus both adjacent boundaries before regenerating a suspect word. Preserve the reviewed manifest.",
+    "Judge music and breaths by their specific story work. Obtain actual listening evidence or listener feedback for judgments of naturalness, pronunciation and tonal taste; do not infer them from cue counts or signal tests."
   ],
   "review_scope": "Source and story review, provider/cast/alignment checks, unprompted ASR and signal/timeline evidence, then actual publication/player verification. No claim of human subjective listening or new user feedback.",
   "freshness_check": {
@@ -138,5 +140,84 @@
       "seeking_verified": true,
       "scope": "Functional playback, duration, chapter seeking and content visibility. This does not certify subjective listening quality."
     }
+  },
+  "evening_review": {
+    "automation_id": "today-in-chile-evening-review",
+    "trigger_utc": "2026-12-06T00:05:18.429Z",
+    "first_clock_utc": "2026-12-06T00:05:24Z",
+    "local_review_date": "2026-12-05",
+    "timezone": "America/Santiago",
+    "review_recorded_at_utc": "2026-12-06T00:08:26.908788+00:00",
+    "trigger_more_than_30_minutes_old": false,
+    "scope": "Current published view and native player checks; source-currency research; complete script and exact final timeline/score-plan review; existing first-person producer study. No new episode, paid generation, subjective audition, listener metrics or new human feedback.",
+    "source_currency": {
+      "checked_at_utc": "2026-12-06T00:07:15.477939+00:00",
+      "material_later_development": true,
+      "audio_error_demonstrated": false,
+      "action": "Append a dated, attributed written update and two source links. Preserve the original audio, transcript and reporting cutoff.",
+      "written_update": "Evening update — December 5, 2026: 24Horas reports that the Metropolitan Presidential Delegation said household water quality and supply were normal and ruled out rationing at present. T13 reports that Governor Claudio Orrego warned of possible restrictions if contamination persists and heat increases demand. The audio retains its stated December 4 reporting cutoff.",
+      "sources": [
+        {
+          "title": "24Horas: Delegación Presidencial descarta racionamiento de agua potable en la RM",
+          "url": "https://www.24horas.cl/actualidad/nacional/los-bronces-delegacion-presidencial-descarta-racionamiento-de-agua-rm",
+          "published": "2026-12-05; exact time not displayed in available text",
+          "access": "Full article text returned in web search index; direct open returned Internal Error. No paywall bypass.",
+          "supports": "Dated official assurance of normal household quality/supply and no rationing at present; monitoring and investigation continue."
+        },
+        {
+          "title": "T13: Orrego advierte que Santiago podría enfrentar racionamiento si no se resuelve contaminación del Mapocho",
+          "url": "https://www.t13.cl/noticia/nacional/orrego-alerta-por-primer-racionamiento-agua-historia-santiago-si-no-se-resuelve-5-12-2026",
+          "published": "2026-12-05T19:07:00-03:00",
+          "access": "Full article text returned in web search index; direct open returned Internal Error.",
+          "supports": "Orrego conditional warning about continued contamination and increased demand/heat; delegation response later."
+        }
+      ],
+      "limits": "New authority assurances and the governor’s conditional warning do not establish intake reopening, an end to discharge, a current restriction order or a completed environmental assessment. Direct article opens failed; full authored text was available through the web index. The underlying delegation statement was not independently retrieved."
+    },
+    "functional_player": {
+      "checked_this_evening": true,
+      "native_controls": true,
+      "duration_seconds": 1011.620045,
+      "initial_playhead_seconds": 0.054282,
+      "initial_pause_seconds": 5.019151,
+      "seek_chapter": "No certain finish date",
+      "seek_target_seconds": 399.649,
+      "resumed_playhead_seconds": 399.778913,
+      "post_seek_pause_seconds": 403.363295,
+      "ready_state": 4,
+      "media_error": null,
+      "left_paused_seconds": 0,
+      "transcript_turns": 69,
+      "source_and_license_links": 15
+    },
+    "unchanged_audio_sha256": "850d7790bc6e125b3e2d7fcde2ced6a40f5e4b787bb695bf87c13d543656fe26",
+    "unchanged_script_sha256": "4f8eec6bfd8cb5d71c796cd98c7ac2665522598602d80cbbd4b9d21ea23dc0b5",
+    "what_worked": [
+      "The listener can follow an actual operating choice through two different discharge episodes, treatment chemistry and a change of water source. Chris tests seemingly reasonable inferences (three-hour event ended; treated water is usable; six of eight means a citywide share), and the guest narrows them with evidence. The explanation is causally connected rather than a headline list.",
+      "Coming days prompts a useful limit question; an unanswered finish date then leads to planning. Later, the distinction between a 60/40 source mix and unknown spare capacity makes seasonal demand and the conditional December twentieth reassessment consequential. These are responsive host moves.",
+      "The score plan carries developed explanatory sequences and a later changed calendar, rather than repeatedly inserting bridges. Source windows are disjoint and no loop/file-fit warnings appear. Word-based breaths are approximately 1.7 s after the treatment explanation, 2.12 s before reassessment, and 3.1 s after the final answer. These establish intentional space on the timeline, not a subjective judgment of musical taste or the audibility of every breath."
+    ],
+    "what_needs_work": [
+      {
+        "turns": "063–066",
+        "time_seconds": [
+          936.642,
+          993.1
+        ],
+        "finding": "Two closing exchanges repeat the same conclusion after the seasonal warning and conditional reassessment have already landed. The second lap adds little evidence or useful qualification."
+      },
+      {
+        "turns": "023–024; also review 041–042",
+        "time_seconds": [
+          299.049,
+          330.639
+        ],
+        "finding": "A complete host synthesis followed by guest agreement partly restates the preceding explanation. The useful drought-to-quality connection needs less restatement before the next consequential question."
+      }
+    ],
+    "reference_application": "Andy Mills’s Producer’s Account: reporting supplies emotional information; remove over-explanation and contrived two-ways. Applied existing completed study notes to these exact exchanges. No repeat hour, borrowed wording, recordings, theme or journalist voice.",
+    "voice_and_music_limits": "Audio hash, prior speech/boundary review and actual player function remain verified. Final receipt has four developed, word-anchored passages, disjoint source windows and no loop/file-fit warnings. These methods do not certify naturalness, consequential-name pronunciation or subjective tonal fit. No new voice direction or mix parameters were changed without audible evidence.",
+    "process_decision": "Apply the existing host-alone/guest-alone and changed-callback checks more rigorously before synthesis. Save concrete examples for the next run; no extra policy paragraph, quota or speculative tool change is justified.",
+    "publication_update_stage": "prepared"
   }
 }

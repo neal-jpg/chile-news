@@ -9,7 +9,7 @@
       "language": "en",
       "duration_seconds": 1011.620045,
       "audio": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-05/today-in-chile-2026-12-05.mp3",
-      "description": "Chris and George follow Santiago's water-supply story through the reported choices, technical limits and public decisions shaping what happens next. Reporting through Friday, December 4, 2026.",
+      "description": "Chris and George follow Santiago's water-supply story through the reported choices, technical limits and public decisions shaping what happens next. Reporting through Friday, December 4, 2026. Evening update — December 5, 2026: 24Horas reports that the Metropolitan Presidential Delegation said household water quality and supply were normal and ruled out rationing at present. T13 reports that Governor Claudio Orrego warned of possible restrictions if contamination persists and heat increases demand. The audio retains its stated December 4 reporting cutoff.",
       "host": "Chris",
       "host_voice_id": "iP95p4xoKVk53GoZ742B",
       "guest": "George",
@@ -465,6 +465,14 @@
         {
           "title": "Music license terms",
           "url": "https://help.elements.envato.com/hc/en-us/articles/50430113456793-Envato-AI-Product-Terms/"
+        },
+        {
+          "title": "Evening update: 24Horas on the Metropolitan Presidential Delegation statement, December 5, 2026",
+          "url": "https://www.24horas.cl/actualidad/nacional/los-bronces-delegacion-presidencial-descarta-racionamiento-de-agua-rm"
+        },
+        {
+          "title": "Evening update: T13 on Orrego’s conditional warning and the delegation response, December 5, 2026",
+          "url": "https://www.t13.cl/noticia/nacional/orrego-alerta-por-primer-racionamiento-agua-historia-santiago-si-no-se-resuelve-5-12-2026"
         }
       ],
       "credits": "Chris, host, and George, guest: ElevenLabs synthetic voices. An original scripted conversation based on linked reporting and official documents. Published interviews and company statements are attributed; no new interview by this show is implied. Original Envato music: Measured Dialogue, Silent Decision Flow and Unspoken Horizons. Used within this episode; raw music is not distributed."
