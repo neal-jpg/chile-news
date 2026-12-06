@@ -218,6 +218,25 @@
     "reference_application": "Andy Mills’s Producer’s Account: reporting supplies emotional information; remove over-explanation and contrived two-ways. Applied existing completed study notes to these exact exchanges. No repeat hour, borrowed wording, recordings, theme or journalist voice.",
     "voice_and_music_limits": "Audio hash, prior speech/boundary review and actual player function remain verified. Final receipt has four developed, word-anchored passages, disjoint source windows and no loop/file-fit warnings. These methods do not certify naturalness, consequential-name pronunciation or subjective tonal fit. No new voice direction or mix parameters were changed without audible evidence.",
     "process_decision": "Apply the existing host-alone/guest-alone and changed-callback checks more rigorously before synthesis. Save concrete examples for the next run; no extra policy paragraph, quota or speculative tool change is justified.",
-    "publication_update_stage": "prepared"
+    "publication_update_stage": "verified_live",
+    "publication_verification": {
+      "checked_at_utc": "2026-12-06T00:10:35.698888+00:00",
+      "publication_commit": "1d16df9bd2a0b8c8170f8922d43381eeeb48d20c",
+      "deployment_run": 47586204414,
+      "deployment_conclusion": "success",
+      "live_url": "https://neal-jpg.github.io/chile-news/#listen",
+      "http_status": 200,
+      "html_sha256": "9c79b50df3dc078f48357f5f6cc1b5f56b74162ba7850c5d7d445be030259ccb",
+      "matches_reviewed_index": true,
+      "native_browser_dated_update_visible": true,
+      "native_browser_added_source_links_verified": true,
+      "source_and_license_links_after_update": 17,
+      "audio_source_unchanged": true,
+      "audio_transcript_chapters_cast_unchanged": true,
+      "older_episodes_and_dated_briefings_unchanged": true,
+      "player_left_paused_at_zero": true,
+      "note": "Functional playback and seeking were tested earlier in this evening review; the subsequent update changed only written notes and two links. The deployed native view then showed that update and the same audio source."
+    },
+    "completed_at_utc": "2026-12-06T00:10:35.698956+00:00"
   }
 }
