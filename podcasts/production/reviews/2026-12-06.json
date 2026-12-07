@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-06",
+  "automation_id": "today-in-chile-daily-episode",
+  "trigger_utc": "2026-12-06T10:02:18.584Z",
+  "first_clock_utc": "2026-12-06T10:02:24Z",
+  "reviewed_at": "2026-12-07T00:44:39.267148+00:00",
+  "title": "Who Answers Next",
+  "host": "Chris",
+  "guest": "Roger",
+  "guest_voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+  "publication_stage": "not_published_audio_incomplete",
+  "approved": false,
+  "script_sha256": "900c406ace83bc610a7157977f9b9e4e8e450ad31afd281315b8f8f79f489928",
+  "spoken_content_sha256": "999b2b4e7098920c29aa6cce839544c09e0635a2d2762dc1b3889c967119d15c",
+  "audio_sha256": null,
+  "reporting_verified": true,
+  "story_edit_verified": true,
+  "voices_reviewed": false,
+  "music_rights_verified": true,
+  "music_timing_reviewed": false,
+  "speech_verified": false,
+  "runtime_verified": false,
+  "final_freshness_verified": false,
+  "findings": {
+    "reporting": "Independent full-script factual and source-span review passed against 13 linked original or primary sources. Named participants, source-interview lineage, dated project forecasts and fiscal category boundaries were checked. All allocated source budgets include notes reserves. No invented interview, personal biography, scene, direct quotation or source recording.",
+    "story": "A documented personal relationship leads into an actual family choice, the institutional dispute and specific commitments the new leadership must carry forward. Root removed spoken production instructions, repeated methodology disclaimers and a second closing exchange. The ending now returns once to the reported choice and responsibility for the next commitment.",
+    "voices": "Chris and Roger were selected within policy; Roger differs from the previous published guest George and the permanently retired voice is excluded. Only a brief diagnostic greeting returned usable audio. No complete contextual performance, name-pronunciation review, full speech screen or subjective audition was completed.",
+    "music": "Existing original neutral palette hashes and current incorporation rights were verified. Candidate narrative anchors are saved privately, but root dialogue edits invalidate some draft phrases. No final music rides, mix or timing approval is claimed; raw licensed music remains private.",
+    "technical": "Three bounded contextual dialogue attempts failed before usable audio/alignment was returned: two opening requests of 1611 characters, then a 970-character request. The safely captured retry reports networkError: connection closed before message completed. A 141-character two-voice greeting succeeded. A read-only account check reports active access and available quota; this does not establish why contextual generation failed.",
+    "recovery": "The connected-browser inventory exposes the in-app browser, with no connected Dia session. The ElevenLabs web editor opens at sign-in in that browser. A separate browser sign-in is needed to try this alternative route; no new credential, permission, purchase or terms acceptance was performed.",
+    "publication": "No new episode, unfinished media, placeholder Listen entry or Release was published. The live HTML initially matched the existing reviewed app exactly, with the December 5 episode current. The failure record is saved for the next producer.",
+    "timing": "Production began at the actual recorded trigger time and continued through the day. The source work, writing and diagnostics were not completed at the configured morning start. No cause for elapsed tool or scheduling delays is inferred."
+  },
+  "script_review": {
+    "spoken_words": 2159,
+    "turns": 57,
+    "sources": 13,
+    "source_budgets_passed": true,
+    "required_factual_corrections": [],
+    "duration_note": "Text length is not measured audio duration. Review actual performance and add substantive reporting if needed; never pad or stretch."
+  },
+  "diagnostic_audio": {
+    "purpose": "Service connectivity test only; not an episode",
+    "duration_seconds": 5.36,
+    "actual_guest_voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+    "subjective_quality_verified": false
+  },
+  "next_episode_actions": [
+    "Run one representative contextual dialogue preflight early after choosing the story; a tiny greeting alone does not prove full contextual generation works.",
+    "When a render fails, preserve its request hash and a safe provider error category. Use a non-generating account/quota check before assuming credentials or credits are the cause; avoid blind paid retries.",
+    "Read the script aloud as a listener-facing conversation before synthesis. Remove production instructions, labels for the reporting method and repeated caveats; state the necessary attribution/date once where it enters.",
+    "Mark the last new reported consequence and keep one earned ending. Do not add a second summary because a music bed has time left.",
+    "Roger appeared in the December 6 diagnostic, although no episode published. For the next production date choose River, Sarah or Eric to avoid repeating either that voice or the last published guest George.",
+    "Before resuming this unpublished draft, check the actual date, current appointment/project reporting, live library and Releases. Freshen the script and its date rather than present a stale unfinished draft as current news.",
+    "Rebuild candidate cue anchors against the frozen words and actual aligned performances. Require actual runtime, full speech/boundary review and final hash-bound approval before publication."
+  ]
+}
