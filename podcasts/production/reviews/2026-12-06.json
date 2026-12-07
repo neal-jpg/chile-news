@@ -53,5 +53,48 @@
     "Roger appeared in the December 6 diagnostic, although no episode published. For the next production date choose River, Sarah or Eric to avoid repeating either that voice or the last published guest George.",
     "Before resuming this unpublished draft, check the actual date, current appointment/project reporting, live library and Releases. Freshen the script and its date rather than present a stale unfinished draft as current news.",
     "Rebuild candidate cue anchors against the frozen words and actual aligned performances. Require actual runtime, full speech/boundary review and final hash-bound approval before publication."
-  ]
+  ],
+  "evening_review": {
+    "automation_id": "today-in-chile-evening-review",
+    "trigger_utc": "2026-12-07T02:58:11.157Z",
+    "first_clock_utc": "2026-12-07T02:58:27Z",
+    "catch_up_check_utc": "2026-12-07T13:38:50Z",
+    "completed_at_utc": "2026-12-07T13:39:42.506197+00:00",
+    "mode": "Compact delayed catch-up; no extra episode or paid audio/music calls for the review.",
+    "latest_published_episode": "2026-12-05-the-water-still-flows",
+    "latest_publication_date": "2026-12-05",
+    "current_html_sha256": "9c79b50df3dc078f48357f5f6cc1b5f56b74162ba7850c5d7d445be030259ccb",
+    "live_html_matches_repo": true,
+    "native_player": {
+      "duration_seconds": 1011.620045,
+      "playhead_after_start": 0.108253,
+      "playhead_at_pause": 3.874744,
+      "seek_target_seconds": 838.952,
+      "playhead_after_seek_and_play": 839.072498,
+      "playhead_at_later_pause": 842.675559,
+      "ready_state": 4,
+      "media_error": null,
+      "left_paused_at_seconds": 0,
+      "source_and_license_links": 17,
+      "stale_tab_observation": "Initial long-lived tab reported Unable to play media; reload restored normal playback and chapter seeking. Cause not established; no app code change is inferred."
+    },
+    "source_check": {
+      "first_actual_clock_utc": "2026-12-07T11:43:59Z",
+      "completed_at_utc": "2026-12-07T12:23:01.596006+00:00",
+      "material_correction_required": false,
+      "later_company_claim_source": "https://cooperativa.cl/noticias/pais/servicios-basicos/agua/anglo-american-aseguro-avances-en-contencion-de-deshielos-en-los-bronces/2026-12-06/205307.html",
+      "later_company_claim_published_at": "2026-12-06T21:52:00-03:00",
+      "finding": "A later unquantified company progress statement was found. It does not independently establish discharge cessation, intake reopening or a new household operating condition. Keep the explicit audio and written-note dates. No mandatory publication correction follows from the bounded check.",
+      "access_limit": "Full indexed authored text returned by focused search; direct open returned Internal Error."
+    },
+    "learning": "The unfinished draft received a substantive edit rather than a cosmetic mix: internal production instructions and repeated methodology language were removed, along with a second closing exchange. A source/voice preflight must precede another full production commitment. An unmeasured script and music proposal are not a finished episode.",
+    "next_run_actions": [
+      "Seek a dated utility/SISS intake-restoration notice or current measured operating result before describing a resolution; distinguish it from company progress language.",
+      "Keep the December5 delegation assurance and the governor’s conditional warning attached to their speakers and dates; do not turn either into an undated guarantee or current restriction.",
+      "If production resumes the unfinished housing draft, recheck current appointment/project reporting and run a representative contextual-generation preflight before committing to a full render.",
+      "If a long-lived media tab fails, reload and inspect the current public asset before concluding the app is broken.",
+      "Try only a documented, bounded recovery route for contextual audio; preserve error categories and avoid blind paid retries."
+    ],
+    "notification_decision": "No separate alert for routine healthy playback or the unquantified company statement; the audio-production failure remains the meaningful unresolved issue."
+  }
 }
