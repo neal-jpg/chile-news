@@ -23,7 +23,8 @@
     "rights": "The existing original Envato palette hashes and current AI Product Terms were verified for incorporation in this end product. Actual asset titles and the terms URL are credited; raw music remains private. No new music generation, purchase, scope expansion or terms acceptance occurred.",
     "speech": "Complete earlier mixed-file transcription and manual material-clause/discrepancy review were combined with exact continuity of 66 unchanged source recordings and single-pass focused checks of the clarified performance in the current master. A proved context-only acknowledgment was removed from a host tail inside native quiet, preserving the full word and following guest. Other opening/stutter flags were checked against uncut audio and cleared as unproved ASR variants. The tense ambiguity prompted a clear rewrite, without pretending ASR proved the old performance wrong.",
     "technical": "Current actual duration: 906.030045 seconds, 44.1 kHz stereo at 160 kbps. Native full-file decoding passes; measured −16.5 LUFS, 1.9 LU range and −1.6 dBFS true peak. All 67 speech source hashes and 234 caption cues match the ordered current text. The mixer reports no warnings.",
-    "transport": "Existing secure ElevenLabs authentication worked through the documented streaming dialogue endpoint after the buffered endpoint had failed. Stream assembly preserved global timestamps/indices, validated text/voice coverage and native decoding before accepting caches. No history-read permission, credential export or blind repeated paid call was used."
+    "transport": "Existing secure ElevenLabs authentication worked through the documented streaming dialogue endpoint after the buffered endpoint had failed. Stream assembly preserved global timestamps/indices, validated text/voice coverage and native decoding before accepting caches. No history-read permission, credential export or blind repeated paid call was used.",
+    "release_verification": "The matching GitHub Pages deployment succeeded. Public HTTP 200 HTML is byte-identical to the reviewed index. Native browser controls played the matching 15:06.03 asset, advanced without media errors, sought to the 12:22 chapter and resumed playback. Ten chapters, 67 transcript turns and 17 reporting/license links are present, with the correct date and Chris/River credits. The player is left paused at zero. This verifies functionality and visibility, not subjective listening quality."
   },
   "next_episode_actions": [
     "Build a complete reported action/decision sequence before synthesis. Let it create the questions and the need for background; remove a host thesis followed by generalized agreement.",
@@ -61,7 +62,7 @@
   "guest": "River",
   "guest_voice_id": "SAz9YHcvj6GT2YYXdXww",
   "revision": 1,
-  "publication_stage": "prepared",
+  "publication_stage": "verified_live",
   "audio_hosting_verification": {
     "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-07/today-in-chile-2026-12-07.mp3",
     "tag": "today-in-chile-2026-12-07",
@@ -70,5 +71,37 @@
     "digest": "sha256:160b3fbe5d150fafc2e1387d95b7c9e97a51e2d86ac2562b4e36a70271b01b85",
     "range_status": 206,
     "content_type": "application/octet-stream"
+  },
+  "live_verification": {
+    "checked_at_utc": "2026-12-07T15:11:53.930279+00:00",
+    "url": "https://neal-jpg.github.io/chile-news/#listen",
+    "publication_commit": "3e62a0091c7647647b36684c9685f1cd0d929147",
+    "pages_run_id": 47850434240,
+    "pages_conclusion": "success",
+    "html_status": 200,
+    "html_sha256": "bdd7e27327bdbb21cc5eb5e85550a87ad38e38366376aaa55522612ce05f526b",
+    "html_byte_identical_to_reviewed_index": true,
+    "native_player": {
+      "checked_at_utc": "2026-12-07T15:11:53.930279+00:00",
+      "url": "https://neal-jpg.github.io/chile-news/#listen",
+      "episode_id": "2026-12-07-the-passport-window",
+      "cast": "Chris and River",
+      "date_label": "December 7, 2026",
+      "duration_seconds": 906.030045,
+      "playhead_after_start": 0.062183,
+      "playhead_at_pause": 5.014588,
+      "seek_target_seconds": 742.646,
+      "playhead_after_seek_and_play": 742.741219,
+      "playhead_at_later_pause": 747.30919,
+      "ready_state_after_play_and_seek": 4,
+      "media_error": null,
+      "chapter_count": 10,
+      "transcript_turn_count": 67,
+      "source_and_license_link_count": 17,
+      "transcript_and_credits_expanded_and_checked": true,
+      "left_paused_at_seconds": 0,
+      "tab_marked_deliverable": true,
+      "scope": "Actual native Play/Pause/chapter controls, observed playhead advancement, read-only media state and visible transcript/credits checks. No subjective listening certification."
+    }
   }
 }
