@@ -2,6 +2,490 @@
   "show": "Today in Chile",
   "episodes": [
     {
+      "id": "2026-12-07-the-passport-window",
+      "title": "The Passport Window",
+      "date": "2026-12-07",
+      "revision": 1,
+      "language": "en",
+      "duration_seconds": 906.030045,
+      "audio": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-07/today-in-chile-2026-12-07.mp3",
+      "description": "Chris and River follow what a temporary Venezuelan consular operation could change for people in Chile with unfinished document business. Reporting checked December 7, 2026; historical interviews and government statements retain their dates.",
+      "host": "Chris",
+      "host_voice_id": "iP95p4xoKVk53GoZ742B",
+      "guest": "River",
+      "guest_voice_id": "SAz9YHcvj6GT2YYXdXww",
+      "chapters": [
+        {
+          "title": "A document journey",
+          "segment_id": "dec7-en-001",
+          "start": 0,
+          "end": 96.24999999999999
+        },
+        {
+          "title": "When the office closed",
+          "segment_id": "dec7-en-009",
+          "start": 96.24999999999999,
+          "end": 188.124
+        },
+        {
+          "title": "The exception is withdrawn",
+          "segment_id": "dec7-en-031",
+          "start": 188.124,
+          "end": 338.10400000000004
+        },
+        {
+          "title": "A September morning",
+          "segment_id": "dec7-en-038a",
+          "start": 338.10400000000004,
+          "end": 389.9180000000001
+        },
+        {
+          "title": "The narrower workaround",
+          "segment_id": "dec7-en-039",
+          "start": 389.9180000000001,
+          "end": 467.71200000000016
+        },
+        {
+          "title": "Two sides of the relationship",
+          "segment_id": "dec7-en-015",
+          "start": 467.71200000000016,
+          "end": 631.9120416666667
+        },
+        {
+          "title": "A different decision",
+          "segment_id": "dec7-en-027",
+          "start": 631.9120416666667,
+          "end": 675.9160416666667
+        },
+        {
+          "title": "The government’s purpose",
+          "segment_id": "dec7-en-045",
+          "start": 675.9160416666667,
+          "end": 742.6460416666667
+        },
+        {
+          "title": "The return journey",
+          "segment_id": "dec7-en-048a",
+          "start": 742.6460416666667,
+          "end": 869.5400416666669
+        },
+        {
+          "title": "An open question",
+          "segment_id": "dec7-en-055",
+          "start": 869.5400416666669,
+          "end": 906.030041666667
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Chris",
+          "text": "I'm Chris. This is Today in Chile.",
+          "start": 3.0
+        },
+        {
+          "speaker": "Chris",
+          "text": "Jairo Rivas went from Chile to Venezuela for a new passport. In February, he told El Diario he was also testing whether he could use his savings to stay and start a small business. The expense changed his calculation. Now, a temporary Venezuelan consular operation is due to begin here in Chile tomorrow. What does getting a document closer to home actually change? It's Monday, December seventh. River joins me.",
+          "start": 7.0
+        },
+        {
+          "speaker": "Chris",
+          "text": "River, good morning. It's good to have you with us.",
+          "start": 34.46
+        },
+        {
+          "speaker": "River",
+          "text": "Good morning, Chris. Thank you for having me.",
+          "start": 37.2
+        },
+        {
+          "speaker": "Chris",
+          "text": "What has been announced for tomorrow?",
+          "start": 39.86
+        },
+        {
+          "speaker": "River",
+          "text": "Venezuela's Foreign Ministry has announced a temporary operation from December eighth through the twenty-second, at INCAMI in Providencia. Its notice lists passport delivery, biometric capture and help with problems in Venezuela's SAIME identity-document system. So people waiting for a document, people whose application needs identity data and people trying to resolve a problem are looking for different kinds of assistance at the same operation.",
+          "start": 41.66
+        },
+        {
+          "speaker": "Chris",
+          "text": "Does mobile mean a vehicle moving around the city?",
+          "start": 67.94999999999999
+        },
+        {
+          "speaker": "River",
+          "text": "The announcement puts the operation at a fixed host, INCAMI, in Providencia. It's a temporary way of providing consular services, rather than the reopening of a permanent office with an open-ended schedule. The ministry has named a window and particular services. For someone whose passport is already pending, the possibility of delivery in Santiago is a different development from having to begin an application or sort out a problem in the system.",
+          "start": 71.08999999999999
+        },
+        {
+          "speaker": "Chris",
+          "text": "Why has that ordinary transaction become such a problem?",
+          "start": 96.24999999999999
+        },
+        {
+          "speaker": "River",
+          "text": "The disruption goes back to the political conflict over Venezuela's presidential election in July twenty twenty-four. In a statement the next day, Venezuela's Foreign Ministry objected to governments questioning the result. It announced the withdrawal of its diplomatic personnel from Chile and six other countries, and demanded that their representatives leave Venezuela. The fight between governments changed who was available to answer people trying to complete ordinary consular business. Chile's Interior Ministry dates the Venezuelan office's closure to that July.",
+          "start": 99.79999999999998
+        },
+        {
+          "speaker": "Chris",
+          "text": "Was that felt immediately by people with documents already in the process?",
+          "start": 130.29999999999998
+        },
+        {
+          "speaker": "River",
+          "text": "In August twenty twenty-four, El País reported on Arturo, who requested identity protection. He had appointments to collect his passport and his four-year-old daughter's. He went to the consulate despite knowing staff had withdrawn. He had previously waited there for election results and protested for voting records. Now he wanted an answer about the passports.",
+          "start": 134.55999999999997
+        },
+        {
+          "speaker": "Chris",
+          "text": "He wasn't asking them to start making a passport. He was trying to collect one.",
+          "start": 156.55399999999997
+        },
+        {
+          "speaker": "River",
+          "text": "That is why the stage matters. When a service disappears, somebody can be very close to finishing a transaction and still have no practical way to complete it. An application already submitted, identity data already taken, even an appointment already assigned: none of those is the same as having the document in your hand. Bringing back a delivery channel addresses that final part of the problem. It doesn't mean everybody seeking help is at that same point.",
+          "start": 161.32399999999998
+        },
+        {
+          "speaker": "Chris",
+          "text": "Did Chile try to work around the missing consular service while people were waiting?",
+          "start": 188.124
+        },
+        {
+          "speaker": "River",
+          "text": "It did, and then it changed course. A measure known as Circular Ten had allowed limited flexibility for certain Venezuelan document problems after the consular disruption. In August, ADN reported that the migration service had withdrawn it. The service told ADN the restoration of consular relations had ended the exceptional situation that justified the measure. This was an administrative decision with a practical assumption behind it: if the consular channel was being restored, the reason for special flexibility was disappearing. For a person still waiting on a document, that made the question of actual access more urgent.",
+          "start": 192.404
+        },
+        {
+          "speaker": "Chris",
+          "text": "What kind of flexibility had people been relying on?",
+          "start": 228.23399999999998
+        },
+        {
+          "speaker": "River",
+          "text": "ADN described exceptions involving certain expired Venezuelan passports or identity cards when there was proof of renewal, as well as flexibility over apostilles and extensions. Those were features of the earlier measure. They show the sort of gap officials had been trying to bridge: people could still have to prove who they were while being unable to obtain a fresh document through the normal channel. Removing that bridge on the basis of restored relations raised a different question from whether the two governments had agreed to talk.",
+          "start": 231.254
+        },
+        {
+          "speaker": "Chris",
+          "text": "Did organizations working with migrants think that access was already there?",
+          "start": 259.87399999999997
+        },
+        {
+          "speaker": "River",
+          "text": "A network called the Red de Articulación por la Movilidad Humana responded in a public statement on August twentieth. It welcomed restored consular relations, but argued that renewed ties did not yet mean real, accessible capacity to get documents within required deadlines. It asked authorities to publish what capacity actually existed, allow a reasonable transition and protect the continuity of applications already made in good faith. The signatories included the Jesuit Migrant Service and Amnesty International. The network also accepted the need to prevent document fraud. Its argument was that verification and protection could be pursued together, rather than making people absorb the gap between an announced relationship and a working service.",
+          "start": 264.354
+        },
+        {
+          "speaker": "Chris",
+          "text": "Did the network identify a particular consequence for families?",
+          "start": 307.764
+        },
+        {
+          "speaker": "River",
+          "text": "It singled out children's applications that depended on the age of a birth certificate, when identity and family relationships could be supported by other evidence. The network wanted those cases preserved, alongside a transition for pending files. That was its request to authorities, rather than a new permission it could issue itself. The concern was concrete: a family relationship might not have changed, while a document's date had become an obstacle.",
+          "start": 311.80400000000003
+        },
+        {
+          "speaker": "Chris",
+          "text": "What did that uncertainty mean for someone trying to travel?",
+          "start": 338.10400000000004
+        },
+        {
+          "speaker": "River",
+          "text": "On September fifteenth, El Diario interviewed Barbara Colmenares. Her mother had a flight to Venezuela at three that morning. Her mother’s passport and Chilean documents had expired. She brought a Venezuelan travel paper and a fine receipt. Colmenares said an airline employee refused the trip, telling them that paper was no longer valid.",
+          "start": 341.45400000000006
+        },
+        {
+          "speaker": "Chris",
+          "text": "So what did they do?",
+          "start": 360.86800000000005
+        },
+        {
+          "speaker": "River",
+          "text": "Colmenares said they checked with Chile's investigative police at the airport and heard the same thing. At nine, she went to the Venezuelan embassy. She said it was closed, with a sign referring to a power cut.",
+          "start": 362.5280000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "Did she try anywhere else?",
+          "start": 373.9680000000001
+        },
+        {
+          "speaker": "River",
+          "text": "The former immigration office. There, she said, an employee considered the documents appropriate and suggested the information might have changed at the last minute. The ticket was lost. The article did not establish a later departure.",
+          "start": 375.6980000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "That September, what changed for travel documents?",
+          "start": 389.9180000000001
+        },
+        {
+          "speaker": "River",
+          "text": "In a September seventeenth resolution, Chile's Foreign Affairs Ministry recognized a Venezuela-issued Documento de Viaje for leaving Chile with Venezuela as the destination. The migration service had requested that decision on September seventh, before the missed flight Barbara described. The resolution expressly includes use for a final expulsion order to Venezuela, while keeping other checks in place. The paper applies when a Venezuelan passport is expired, lost, stolen or damaged. It is a narrower solution than a passport.",
+          "start": 393.3580000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "What makes that paper tied to a particular journey?",
+          "start": 424.1020000000001
+        },
+        {
+          "speaker": "River",
+          "text": "The resolution describes a document recording the holder's identity, the itinerary, any accompanying person and a period of validity. A QR code allows it to be checked. Those features fit a defined trip, rather than a general replacement for an ordinary passport. The decision also preserves the role of border-control authorities and other departure restrictions. Recognizing the paper was one part of making that journey possible, not the removal of every other condition.",
+          "start": 427.2820000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "A paper for that particular departure, rather than a replacement passport for every purpose.",
+          "start": 454.2620000000001
+        },
+        {
+          "speaker": "River",
+          "text": "Exactly. The resolution answers the question of that specified departure, while the person's larger plan can involve other decisions.",
+          "start": 460.30200000000013
+        },
+        {
+          "speaker": "Chris",
+          "text": "For an American here, the equivalent would be needing the American consular service, rather than asking Chile to issue an American passport.",
+          "start": 467.71200000000016
+        },
+        {
+          "speaker": "River",
+          "text": "Right. A consulate is one state's way of carrying out functions for its nationals in another country. Chile's own account of its consular work includes issuing Chilean passports and travel documents, assisting citizens and carrying out notarial acts. A person may now live in another country while still depending on the country of their nationality for this kind of documentation. That relationship doesn't disappear simply because their daily life has moved elsewhere.",
+          "start": 475.51200000000017
+        },
+        {
+          "speaker": "Chris",
+          "text": "Did the two countries have to settle their entire political relationship before they could restore any of this?",
+          "start": 500.9000208333335
+        },
+        {
+          "speaker": "River",
+          "text": "Consular arrangements can be treated separately. The Vienna Convention on Consular Relations says establishing those relations requires mutual consent. It also separates them from diplomatic relations: a break in the latter does not automatically end the former. That gives states a way to maintain practical work even when the wider relationship is difficult. It doesn't tell us the current status of every part of Chile's relationship with Venezuela. It does explain why reopening access to documents need not be one all-or-nothing political decision.",
+          "start": 506.7700208333335
+        },
+        {
+          "speaker": "Chris",
+          "text": "Have we already seen that practical work restart on the other side?",
+          "start": 538.1900208333335
+        },
+        {
+          "speaker": "River",
+          "text": "Yes. Chile's consular authority announced in October that its consulates in Caracas and Puerto Ordaz were resuming public service. Its notice listed appointments for Chilean identity cards and passports, civil registration and notarial acts. That was Chile serving people through its offices in Venezuela, with the transactions and arrangements set out in that October notice. People needing those Chilean documents had a practical development to follow, even while the wider relationship was still being worked through.",
+          "start": 542.2500208333335
+        },
+        {
+          "speaker": "Chris",
+          "text": "So there isn't one single door that both governments just switch back on.",
+          "start": 571.7180416666667
+        },
+        {
+          "speaker": "River",
+          "text": "There are people seeking different documents from different authorities. Restoring one office can make a difference for its users without restoring every other channel at once. In October, Chile named the offices and transactions it was bringing back. That was a concrete piece of a relationship being put to work again. The question for a person with unfinished business is whether the particular authority they need is available to complete it.",
+          "start": 576.2080416666668
+        },
+        {
+          "speaker": "Chris",
+          "text": "Who is providing the place for the operation in Santiago?",
+          "start": 600.2080416666668
+        },
+        {
+          "speaker": "River",
+          "text": "INCAMI, an institution that works with migrants. Its own site describes legal advice and accompaniment, training and pastoral work, and says it has supported migrants since nineteen fifty-five. It gives its address on General Bustamante in Providencia. Hosting this consular operation puts it in a place already associated with assistance to migrants. But the consular work belongs to the Venezuelan authorities. INCAMI's ordinary advice services and the temporary operation have different roles.",
+          "start": 603.4880416666667
+        },
+        {
+          "speaker": "Chris",
+          "text": "Let's go back to Jairo. He actually made the trip to Venezuela. What decision did he face once he was there?",
+          "start": 631.9120416666667
+        },
+        {
+          "speaker": "River",
+          "text": "In his February interview with El Diario, Jairo Rivas said his passport had expired. He had returned from Chile about two weeks earlier, and alongside renewal he wanted to see whether his savings would allow him to stay and start a small business. He said the cost of documentation and everyday prices worked against that plan; he didn't yet see staying as viable. His document journey had become a calculation about where he could build a life.",
+          "start": 638.0520416666667
+        },
+        {
+          "speaker": "Chris",
+          "text": "The trip didn't have just one purpose anymore.",
+          "start": 663.2660416666668
+        },
+        {
+          "speaker": "River",
+          "text": "A document transaction and a decision to move can intersect without being the same choice. Getting one completed may leave the larger decision open.",
+          "start": 666.1460416666667
+        },
+        {
+          "speaker": "Chris",
+          "text": "And what does Chile's government want this operation to achieve?",
+          "start": 675.9160416666667
+        },
+        {
+          "speaker": "River",
+          "text": "Its Interior Ministry has emphasized another use. At a migration-policy announcement in Iquique on Friday, undersecretary Máximo Pavez said the coming Venezuelan consular opening would speed passport and document processing as part of the government's migration-reordering plan. Migration-service director Frank Sauerbaum said his service would work with the investigative police on departures and pending administrative procedures. This was the government explaining how it wanted the restored channel to serve its own objectives.",
+          "start": 679.7560416666668
+        },
+        {
+          "speaker": "Chris",
+          "text": "So the same passport service can matter to a family making a private decision and to a government trying to manage departures.",
+          "start": 709.2360416666668
+        },
+        {
+          "speaker": "River",
+          "text": "The document sits at the intersection of those purposes. A person may want to visit family, explore a move or have an identification problem resolved. The government is talking about carrying out its migration policy. Making documentation available can be useful to both, even when their goals aren't identical. The Interior Ministry and the Venezuelan team are describing different parts of a journey: document work, and how Chile manages movement.",
+          "start": 716.7860416666667
+        },
+        {
+          "speaker": "Chris",
+          "text": "And if someone's plan is to come back?",
+          "start": 742.6460416666667
+        },
+        {
+          "speaker": "River",
+          "text": "In April, El País interviewed Rairi Parra. She hoped to see her mother in western Venezuela, then come back to her family in Chile. She described a bus journey ending in Arica because, she said, she lacked Chilean immigration papers. She feared a long separation if she used voluntary return. That was her understanding then. We don't have a later outcome for her.",
+          "start": 744.9060416666667
+        },
+        {
+          "speaker": "Chris",
+          "text": "Had anyone put that round-trip problem to the Chilean authorities?",
+          "start": 766.5060416666668
+        },
+        {
+          "speaker": "River",
+          "text": "Yes. In July twenty twenty-five, the migration service's civil-society council discussed it. María Jiménez, of Solidaridad Activa, described Venezuelans with Chilean identity numbers and regular status who still couldn't return after leaving without a passport. She used travel to Bolivia as her example. She proposed a humanitarian route to go abroad, obtain the passport and return.",
+          "start": 770.2360416666668
+        },
+        {
+          "speaker": "Chris",
+          "text": "Even people who were already living legally in Chile?",
+          "start": 793.2760416666667
+        },
+        {
+          "speaker": "River",
+          "text": "That is who she was describing. The minutes record then-director Luis Eduardo Thayer rejecting safe-conducts for that purpose. He said the law didn't permit them and that reentry couldn't be guaranteed without meeting the formal requirements.",
+          "start": 796.3960416666667
+        },
+        {
+          "speaker": "Chris",
+          "text": "What has Chile's foreign minister said about the step?",
+          "start": 810.3760416666668
+        },
+        {
+          "speaker": "River",
+          "text": "Emol reported Francisco Pérez Mackenna's announcement on Saturday. He described the step as part of normalizing the relationship, with a large Venezuelan community living here. That gives it a diplomatic meaning alongside the administrative one. Governments can point to a concrete arrangement when they talk about repairing a relationship. The people affected have a more immediate way of judging it: whether their unfinished business can finally move.",
+          "start": 813.3560416666668
+        },
+        {
+          "speaker": "Chris",
+          "text": "Does the size of that community tell us how many people the operation will serve?",
+          "start": 837.4900416666668
+        },
+        {
+          "speaker": "River",
+          "text": "No. Pérez Mackenna estimated that about seven hundred thousand Venezuelans lived in Chile. That is his estimate of the community, not a count of pending passports or people who can be assisted during this temporary window. Some people may need none of the services announced. Others may have several unresolved steps. The importance of opening a channel and the number of transactions it will complete are different questions. The announcement gives us the first development; it doesn't give us a measured result yet.",
+          "start": 841.8100416666668
+        },
+        {
+          "speaker": "Chris",
+          "text": "The passport trip we began with became a decision about where to live.",
+          "start": 869.5400416666669
+        },
+        {
+          "speaker": "River",
+          "text": "And bringing part of the process closer doesn't decide where a person's home should be. It can give them a way to complete a document transaction without first building their life around the absence of a service. That is the promise to test when this temporary window opens.",
+          "start": 873.6600416666669
+        },
+        {
+          "speaker": "Chris",
+          "text": "River, thank you.",
+          "start": 890.1000416666669
+        },
+        {
+          "speaker": "River",
+          "text": "Thank you, Chris.",
+          "start": 891.810041666667
+        },
+        {
+          "speaker": "Chris",
+          "text": "The announcements and original reporting are linked in the episode notes. I'm Chris. Thanks for listening to Today in Chile.",
+          "start": 893.070041666667
+        }
+      ],
+      "sources": [
+        {
+          "title": "Venezuelan Foreign Ministry official Consulado Móvil notice",
+          "url": "https://x.com/Cancilleria_ve/status/2129180395555926049"
+        },
+        {
+          "title": "INCAMI official institutional homepage and blog",
+          "url": "https://incami.cl/"
+        },
+        {
+          "title": "Chile SubInterior December4 migration balance and consular-opening announcement",
+          "url": "https://subinterior.gob.cl/noticias/2026/12/04/gobierno-de-jose-antonio-kast-llega-a-2-097-expulsados-y-anuncia-proxima-apertura-de-consulado-de-venezuela-en-chile/"
+        },
+        {
+          "title": "Chilean consular authority: Caracas and PuertoOrdaz appointment reopening",
+          "url": "https://www.consulado.gob.cl/consulados-de-chile-en-venezuela-reinician-atencion-de-tramites"
+        },
+        {
+          "title": "Emol direct report of Chilean announcement and Venezuelan operating notice",
+          "url": "https://www.emol.com/noticias/Nacional/2026/12/05/1219167/consulado-movil-cancilleria-venezuela-chile.html"
+        },
+        {
+          "title": "El Diario: migration plans and the passport barrier after January political changes",
+          "url": "https://eldiario.com/2026/02/15/migrar-plan-venezolanos-tras-el-3-de-enero/"
+        },
+        {
+          "title": "La Tercera: July 2024 Venezuelan staff withdrawal and embassy closure notice",
+          "url": "https://www.latercera.com/la-tercera-pm/noticia/y-nuestros-papeles-estamos-atrapados-el-drama-de-los-venezolanos-en-chile-luego-del-cierre-de-su-consulado/KERKY6OXXBHENIHUGTWSQCVWUY/"
+        },
+        {
+          "title": "ElPaís: Arturo and his daughter’s pending passport collection after closure",
+          "url": "https://elpais.com/chile/2024-08-30/un-mes-sin-representantes-consulares-en-chile-el-desamparo-de-los-venezolanos.html"
+        },
+        {
+          "title": "United Nations: Vienna Convention on Consular Relations, article 2",
+          "url": "https://legal.un.org/ilc/texts/instruments/english/conventions/9_2_1963.pdf"
+        },
+        {
+          "title": "Chile’s Foreign Ministry: objectives and functions of a consulate",
+          "url": "https://www.chile.gob.cl/washington/sobre-el-consulado/objetivos-y-funciones-del-consulado/objetivos-y-funciones-del-consulado"
+        },
+        {
+          "title": "Foreign Affairs Resolution559Exenta: recognizes Venezuelan Documento de Viaje for departure",
+          "url": "https://www.bcn.cl/leychile/navegar?idNorma=1228260"
+        },
+        {
+          "title": "ADN: SERMIG withdraws Circular10 exceptional flexibility",
+          "url": "https://www.adnradio.cl/2026/08/19/alerta-entre-migrantes-venezolanos-sermig-anula-flexibilidad-de-documentos-y-salvoconductos-en-chile/"
+        },
+        {
+          "title": "Red de Articulación por la Movilidad Humana statement on withdrawal ofCircular10",
+          "url": "https://periodistasmigrantes.org/2026/08/20/declaracion-publica-ante-la-resolucion-exenta-n15-106-del-servicio-nacional-de-migraciones-que-deja-sin-efecto-la-circular-n10/"
+        },
+        {
+          "title": "El País: Rairi Parra’s travel dilemma, April 2026",
+          "url": "https://elpais.com/chile/2026-04-20/los-inmigrantes-irregulares-que-quieren-irse-de-chile-y-no-pueden-todos-los-dias-quiero-regresar-a-venezuela.html"
+        },
+        {
+          "title": "El Diario: Colmenares’s account, September 2026",
+          "url": "https://eldiario.com/2026/09/15/venezolanos-chile-salvoconducto/"
+        },
+        {
+          "title": "Migration service council minutes, July 2025",
+          "url": "https://serviciomigraciones.cl/wp-content/uploads/2025/10/Acta-Sesion-3-Ordinaria-Ano1-2025-COSOC.pdf"
+        },
+        {
+          "title": "Music license terms",
+          "url": "https://help.elements.envato.com/hc/en-us/articles/50430113456793-Envato-AI-Product-Terms/"
+        }
+      ],
+      "credits": "Chris, host, and River, guest: ElevenLabs synthetic voices. An original scripted conversation based on linked primary announcements and attributed reporting. Historical interviewees are narrated with their dates; no new interview by this show is implied. Original Envato music: Measured Dialogue, Silent Decision Flow and Unspoken Horizons. Incorporated within this episode under the Envato AI Product Terms; raw music is not distributed."
+    },
+    {
       "id": "2026-12-05-the-water-still-flows",
       "title": "The Water Still Flows",
       "date": "2026-12-05",

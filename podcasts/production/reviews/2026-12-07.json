@@ -1,0 +1,74 @@
+{
+  "approved": true,
+  "script_sha256": "06df853dc6aedf8a069ad4bcd05df3cfebeaaf4da6b2bffb97ce7ffee9e23f55",
+  "audio_sha256": "160b3fbe5d150fafc2e1387d95b7c9e97a51e2d86ac2562b4e36a70271b01b85",
+  "reviewed_at": "2026-12-07T15:06:19.323844+00:00",
+  "reporting_verified": true,
+  "story_edit_verified": true,
+  "voices_reviewed": true,
+  "music_rights_verified": true,
+  "music_timing_reviewed": true,
+  "speech_verified": true,
+  "runtime_verified": true,
+  "final_freshness_verified": true,
+  "subjective_listening_performed": false,
+  "proper_name_pronunciation_certified": false,
+  "review_scope": "Written reporting and independent story edit; actual provider/cast and source-alignment checks; prior complete unprompted mixed-file ASR, exact continuity of 66 speech sources and focused review of the one clarified performance in the current master; complete native final decoding/signal, music/timeline/captions. These checks do not certify subjective naturalness, musical mood or every pronunciation.",
+  "findings": {
+    "reporting": "Sixteen linked original or primary sources were reviewed with dated attributions and conservative whole-publication source budgets. Current written facts and public copy pass. The official operating notice was successfully retrieved again; freshness checks found no verified contradictory change within their stated scope. No individual current eligibility, later personal outcome or unsupported service detail is asserted.",
+    "story": "The first complete private cut was held after a critical producer-based review. The revision brings the central conflict forward, replaces repeated explanation with reported action and a dated proposal/response, makes questions responsive, and removes a duplicate closing. A targeted wording change makes an intended future action explicit. No invented interview, scene, credentials or documentary sound is used.",
+    "reference_study": "Applied the completed study of 71 minutes 48 seconds, centered on Andy Mills’s first-person production account, full transcript comparisons and selected publisher-audio timing analysis. The study was used to reject and restructure this cut. No reference wording, theme, recordings or journalist impersonation is incorporated.",
+    "voices": "Chris remains host; River uses a distinct approved actual voice ID from both the previous published guest and the intervening diagnostic attempt. Permanently retired voices are excluded. Provider source IDs, alignment, contextual performances and speech coverage were checked. Subjective vocal quality and every proper-name pronunciation remain uncertified.",
+    "music": "Six developed original-score passages follow specific turns in the story. Word anchors, source dynamics, broad gain rides, meaningful breaths and the compact ending were reviewed against actual performances. Legal chronology has clear space. Source windows fit, remain disjoint and use no loops; no cue count or music-percentage quota was imposed.",
+    "rights": "The existing original Envato palette hashes and current AI Product Terms were verified for incorporation in this end product. Actual asset titles and the terms URL are credited; raw music remains private. No new music generation, purchase, scope expansion or terms acceptance occurred.",
+    "speech": "Complete earlier mixed-file transcription and manual material-clause/discrepancy review were combined with exact continuity of 66 unchanged source recordings and single-pass focused checks of the clarified performance in the current master. A proved context-only acknowledgment was removed from a host tail inside native quiet, preserving the full word and following guest. Other opening/stutter flags were checked against uncut audio and cleared as unproved ASR variants. The tense ambiguity prompted a clear rewrite, without pretending ASR proved the old performance wrong.",
+    "technical": "Current actual duration: 906.030045 seconds, 44.1 kHz stereo at 160 kbps. Native full-file decoding passes; measured −16.5 LUFS, 1.9 LU range and −1.6 dBFS true peak. All 67 speech source hashes and 234 caption cues match the ordered current text. The mixer reports no warnings.",
+    "transport": "Existing secure ElevenLabs authentication worked through the documented streaming dialogue endpoint after the buffered endpoint had failed. Stream assembly preserved global timestamps/indices, validated text/voice coverage and native decoding before accepting caches. No history-read permission, credential export or blind repeated paid call was used."
+  },
+  "next_episode_actions": [
+    "Build a complete reported action/decision sequence before synthesis. Let it create the questions and the need for background; remove a host thesis followed by generalized agreement.",
+    "Mark the last new reported consequence and retain one ending. Preserve discovery in the opening rather than giving away the full later turn.",
+    "Keep source-budget margin for callbacks, labels and notes. A carrier copy is not a new source budget.",
+    "Measure a representative host/guest performance early and plan enough substantive reporting for the runtime; never restore repetitive explanation or add silence to reach the minimum.",
+    "Make intentions, conditions and outcomes acoustically unambiguous. Review uncut provider audio plus both adjacent edits before any paid retake; preserve corrected manifests.",
+    "Use the validated official streaming route for a representative preflight. Preserve transport errors and completion hashes, and avoid the failed buffered route or unnecessary permission changes. Promote the validated recovery into the portable workflow only as a separate checked code change.",
+    "Rotate the next actual guest voice away from River, retaining Chris and the permanent retirement rule.",
+    "Use actual listener feedback for naturalness, names and musical taste; ASR and signal metrics are diagnostic evidence rather than a subjective listening certificate."
+  ],
+  "reference_study": {
+    "seconds": 4308,
+    "completed_utc": "2026-12-03T21:15:26Z",
+    "central_source": "https://transom.org/2017/lessons-learned-making-daily/"
+  },
+  "production_evidence": {
+    "spoken_content_sha256": "e99478e7beccc1c2420e2a6c9470d739db1f9b34bf8d46f98823b700fc3a18aa",
+    "turns": 67,
+    "spoken_words": 2446,
+    "sources": 16,
+    "caption_cues": 234,
+    "music_passages": 6,
+    "duration_seconds": 906.030045,
+    "private_receipt_hashes": {
+      "reporting-final-review.json": "ce544cc24478b080cffb4674b8656f14a934cc0d687e67ac35d9967a3c4f753d",
+      "final-factual-speech-review.json": "55ece98db9d664ce546234088fa2f792bb4e1974c332595b04150b2ae033dc96",
+      "final-music-timeline-review.json": "45e207da5e69de957edad4abbb672ba9eeeeea6b063a94dfae161ded313ac6b5",
+      "clarity-final-mix-review.json": "b45cb9201767998617c909e4b3e36460ff8acc21f61a247c527704ec7dfaa068",
+      "final-native-screen.json": "31a8085fcf3d9e5495ee72c5466521cb58549665af1a5d8cb7d9631fd252be95"
+    }
+  },
+  "date": "2026-12-07",
+  "episode_id": "2026-12-07-the-passport-window",
+  "guest": "River",
+  "guest_voice_id": "SAz9YHcvj6GT2YYXdXww",
+  "revision": 1,
+  "publication_stage": "prepared",
+  "audio_hosting_verification": {
+    "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-07/today-in-chile-2026-12-07.mp3",
+    "tag": "today-in-chile-2026-12-07",
+    "asset_id": 846072222,
+    "bytes": 18123231,
+    "digest": "sha256:160b3fbe5d150fafc2e1387d95b7c9e97a51e2d86ac2562b4e36a70271b01b85",
+    "range_status": 206,
+    "content_type": "application/octet-stream"
+  }
+}
