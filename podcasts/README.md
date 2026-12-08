@@ -61,7 +61,7 @@ The portable production stages are:
 ```sh
 python3 podcasts/production/produce.py validate-script --script /path/script.json
 python3 podcasts/production/produce.py render --script /path/script.json \
-  --work-dir /path/work/YYYY-MM-DD --cli /path/to/official/elevenlabs
+  --work-dir /path/work/YYYY-MM-DD --requests-only
 python3 podcasts/production/produce.py validate-final --script /path/script.json \
   --final /path/final.json --audio /path/final.mp3
 python3 podcasts/production/produce.py prepare-publication --script /path/script.json \
@@ -76,6 +76,39 @@ dialogue as context, and extracts aligned turns. `--requests-only` prepares
 without network access; `--prepare-only` rebuilds alignment from completed files.
 The resulting `manifest.json` is input to the current story-driven mixer; this
 helper does not compose or dictate the creative mix.
+
+### Temporary streaming recovery in this workspace
+
+The December 6 buffered dialogue requests failed before returning complete audio;
+the existing secure login worked with the official streaming endpoint on December
+7. The current bare `produce.py render` command still uses the buffered endpoint.
+Until a separately tested portable integration replaces it, use the validated
+local adapter for generation. Do not retry the buffered route as a fallback.
+
+Run these stages from this repository, with a new day's reviewed script and an
+absolute run directory. The local adapter is
+`../episode-runs/2026-12-07/render_stream.py`, SHA256
+`6d419faeef2604003da44140551e9a31c448c8dbbeffdf00a66bc44eac816505`.
+Stop if it is missing or its hash differs. It is a workspace recovery artifact,
+not a dependency included in this public repository.
+
+```sh
+../audio-env/bin/python podcasts/production/produce.py render \
+  --script /absolute/path/script.json --work-dir /absolute/path/run --requests-only
+../audio-env/bin/python ../episode-runs/2026-12-07/render_stream.py \
+  --work-dir /absolute/path/run --cli ../elevenlabs-cli/node_modules/.bin/elevenlabs \
+  --workers 1 --limit 1
+```
+
+Review that representative opening performance before continuing. Then run the
+same adapter command without `--limit 1`; validated completed batches are reused.
+Use one process per run directory. The adapter stops after a failed request and
+retains diagnostic events; do not turn a partial result into a completion marker
+or dispatch paid retries without diagnosis. Initial alignment, after all batches
+complete, uses `produce.py render --prepare-only` with the same script/run paths.
+This makes no provider call. Existing reviewed alignment remains protected as
+described below. Transport checks do not approve speech, crop boundaries, music
+or publication. Keep the usual final review and publication gates.
 
 Provider alignment is a starting point for editing. If a turn appears to lose
 its final word, compare the uncut request recording with both adjacent clips
