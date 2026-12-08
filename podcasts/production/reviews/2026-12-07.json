@@ -103,5 +103,79 @@
       "tab_marked_deliverable": true,
       "scope": "Actual native Play/Pause/chapter controls, observed playhead advancement, read-only media state and visible transcript/credits checks. No subjective listening certification."
     }
+  },
+  "evening_review": {
+    "automation_id": "today-in-chile-evening-review",
+    "trigger_utc": "2026-12-08T00:02:52.434Z",
+    "first_clock_utc": "2026-12-08T00:03:01Z",
+    "first_recorded_process_utc": "2026-12-08T00:26:44.940934Z",
+    "delayed_catch_up_clock_utc": "2026-12-08T01:12:21Z",
+    "later_root_clock_utc": "2026-12-08T06:55:37Z",
+    "recorded_at_utc": "2026-12-08T12:47:14.767522+00:00",
+    "mode": "Switched to compact catch-up after later checks were more than30minutes past the trigger. Optional portable tooling implementation and repeated reference study deferred; no inference about the delay. Morning production is now active.",
+    "latest_published_episode": "2026-12-07-the-passport-window",
+    "html_status": 200,
+    "html_sha256": "bdd7e27327bdbb21cc5eb5e85550a87ad38e38366376aaa55522612ce05f526b",
+    "html_matches_repo": true,
+    "native_player": {
+      "observation_window_utc": [
+        "2026-12-08T07:06:18Z",
+        "2026-12-08T11:25:56Z"
+      ],
+      "exact_observation_times_not_recorded": true,
+      "duration_seconds": 906.030045,
+      "playhead_after_start": 0.02322,
+      "playhead_at_pause": 0.02322,
+      "seek_target_seconds": 742.646,
+      "playhead_after_seek_play": 742.646,
+      "ready_state_while_playing": 4,
+      "media_error": null,
+      "paused_false_observed": true,
+      "playhead_advancement_verified": false,
+      "source_and_license_links": 17,
+      "left_paused_at_seconds": 0,
+      "assessment": "Current page, media loading, native Play/Pause states and chapter positioning were observed. The media clock did not advance in this check despite readyState4 and no media error. This does not establish an application-code defect or overturn the earlier recorded advancing playback check. Recheck in a fresh player context during morning verification; no speculative app change."
+    },
+    "source_currency": {
+      "check_started_utc": "2026-12-08T06:55:41.486813+00:00",
+      "check_completed_utc": "2026-12-08T07:06:18.581130+00:00",
+      "material_correction_verified": false,
+      "primary_refresh": {
+        "endpoint": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2FCancilleria_ve%2Fstatus%2F2129180395555926049&omit_script=true",
+        "checked_at_utc": "2026-12-08T06:55:42.576570+00:00",
+        "error_type": "TimeoutError",
+        "error": "The read operation timed out"
+      },
+      "search_scope": "Focused searches for operation cancellation/date/location/service changes and the host institution; retrieved reporting continues to carry the announced window. No verified contradiction found. Search absence is not proof of no update.",
+      "sample_sources": [
+        "https://www.cooperativa.cl/noticias/pais/relaciones-exteriores/venezuela/venezuela-habilitara-consulado-movil-en-santiago-para-entrega-de/2026-12-05/125934.html",
+        "https://radio.uchile.cl/2026/12/05/gobierno-confirma-llegada-de-consulado-movil-de-venezuela-a-santiago-para-retomar-tramites-de-pasaportes/"
+      ],
+      "publication_action": "Retain the explicitly dated December7 audio and notes; no verified factual correction or operational instructions added."
+    },
+    "craft_findings": [
+      "The real action sequence and responsive next-action questions give the middle a causal progression. The later dated proposal/refusal changes the meaning of the final return; one ending remains. This is a text/timeline assessment, not a new subjective audition.",
+      "Turns021–022 repeat a complete host synthesis and the preceding institutional explanation. Next draft: stop after the useful example or require a new reported consequence before extending that exchange.",
+      "Turns051–052 make a useful distinction, then add hypothetical user categories without a measured new backlog, capacity or result. State the distinction once and move on.",
+      "The cue plan has story-specific entrances and dry legal chronology. Existing guidance already covers these choices; cue counts, percentages and signal traces do not establish taste."
+    ],
+    "guidance_improvement": "Documented the existing validated streaming recovery sequence before the portable render example. The default generation path still uses buffered transport, so tomorrow should prepare requests, review one real opening batch through the existing adapter, then resume sequential cached generation. Stop on failure, preserve protected alignment and retain normal final review gates. No portable code migration was attempted.",
+    "checks_performed": [
+      "Existing adapter source hash and saved positive/eight negative fixture evidence examined.",
+      "Adapter --help confirms documented flags without a generation call.",
+      "Documentation diff checked; no application, archive, voice policy or schedule change."
+    ],
+    "next_run_actions": [
+      "Use the explicit temporary streaming recipe in podcasts/README.md; validate the pinned local helper hash, use one process/workers1 and one representative opening batch before the remainder. Do not fall back to the failed buffered endpoint.",
+      "Apply the existing concise-conversation rule to the specific021–022 and051–052 repetition patterns before synthesis.",
+      "Keep intentions and completed outcomes distinct in spoken wording; use source continuity plus focused checks after a targeted repair rather than treating fluctuating ASR spellings as proof of bad audio.",
+      "Rotate the actual guest voice away from River. Verify any new opening-day operating result independently; the earlier announcement alone does not establish that services have begun.",
+      "Recheck actual player advancement in a fresh context; preserve current observations without assuming the app or hosting is broken."
+    ],
+    "new_generation_calls": 0,
+    "new_music_calls": 0,
+    "subjective_listening_performed": false,
+    "new_user_feedback": false,
+    "optional_code_work_deferred": true
   }
 }
