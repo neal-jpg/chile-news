@@ -1,0 +1,54 @@
+{
+  "script_sha256": "511aab31d7d2755f63147f28021275c82049a8b3e2668631c2e87f4766d736b3",
+  "audio_sha256": "b11efd3a36f8fc023995e713062f2dbc563037b3b17a46ff2b2bffc8c6052107",
+  "captions_sha256": "36fac7d72161b4da52637a724ae7330605faa7f2349ed1926bc736c170c76118",
+  "manifest_sha256": "d78ac1c37dd9469209c047fb32d62f781563e8aed82483335926021329713c90",
+  "reviewed_at": "2026-12-09T14:05:27.845082+00:00",
+  "approved": true,
+  "reporting_verified": true,
+  "story_edit_verified": true,
+  "voices_reviewed": true,
+  "music_rights_verified": true,
+  "music_timing_reviewed": true,
+  "speech_verified": true,
+  "review_scope": {
+    "subjective_listening_performed": false,
+    "foreign_name_pronunciation_certified": false,
+    "methods": "Complete unprompted final-file transcription; manual material-clause/discrepancy review; native decoding, signal, raw/adjacent-crop and current mixed-file checks; source/voice/hash continuity; actual music timeline and credits. Native live playback still requires deployment verification."
+  },
+  "findings": {
+    "reporting": "Nineteen linked reporting sources and the music terms were checked with whole-publication source budgets and dated attribution. Current outcomes, historical accounts, undated testimony, conditions and unresolved findings remain distinct. No new interview or professional credential is invented.",
+    "story": "The held draft was substantively rebuilt. Repeated host theses, methodology explanations, care-gap loops and an abstract second ending were removed. Newly verified actions supply progression; the final personal choice replaces a general moral. A separate producer review passed the current spoken sequence.",
+    "reference_study": "Applied the completed 71 minute, 48 second study, centered on Andy Mills’s first-person Producer’s Account, to specific cuts and transitions. No repeat research hour, borrowed wording, theme, source recording or journalist impersonation is claimed.",
+    "voices": "Chris hosts and Eric guests using approved distinct actual voice IDs. Eric differs from the last rendered/published production guest, River. The intervening December8 draft generated no performance. Retired voices were excluded from every request. Actual contextual speech, source identity, boundaries and intelligibility evidence were reviewed; subjective naturalness remains uncertified.",
+    "music": "Seven developed, word-anchored passages follow the story. Source windows are disjoint, fit their files and never loop. Three broad rides let music emerge in existing breaths; the legal finding has clear space. Actual master regions, cue exits and ID3 attribution were checked. No pause length or speech speed was changed for runtime.",
+    "rights": "The three existing original Envato assets match their verified hashes. The official terms still display the July 1, 2026 revision and the incorporation license used here. Actual asset titles, provider and terms are credited. Raw music stays private; no purchase, scope expansion or new terms acceptance occurred.",
+    "speech": "The complete confirmed master was independently transcribed without prompts or reference text. Every material clause and all discrepancies were reviewed. A missing-question ASR result and apparent repeated date word were cleared by focused checks on the same master and underlying source. No confirmed material speech error or unexpected generation tag remains.",
+    "editing": "A verified provider boundary divided a final word. Moving both adjacent crops into native quiet preserved every paired sample once and left duration unchanged. Corrected word times and protected alignment are retained. Caption review confirms 227 ordered, bounded cues across 59 turns; two 160 ms word-only flashes were merged.",
+    "technical": "Measured 919.162063 seconds; 44.1 kHz stereo at 160 kbps. Complete native decode passes. Native signal measures −16.5 LUFS, 2.7 LU range and −1.7 dBFS truepeak. Mixer warnings: 0. All 59 speech-source hashes and current script/manifest/audio bindings match.",
+    "transport": "A first opening stream ended before audio arrived. After an independent read-only connection failure and subsequent successful availability checks, one identical opening retry succeeded. Its valid cache was reused for sequential generation. Fourteen dispatch attempts produced 13 validated batches; billing is not inferred from transport. No credential export or history-read permission was used."
+  },
+  "next_episode_actions": [
+    "Find the last concrete reported choice while planning the story, before writing a long explanatory middle or paying for the complete performance.",
+    "Let reported action create the next question; remove a host thesis followed by generalized agreement and keep one ending.",
+    "Measure a representative contextual performance early; obtain sufficient substantive reporting rather than restore repetition, pad silence or stretch speech.",
+    "Compare uncut audio and both adjacent edits before repairing a suspected cut. Preserve corrected manifests and do not treat edge energy or ASR spelling as proof of a defect.",
+    "Shape broad music rides around actual native breaths; preserve a clear exit when the next voice changes the question. Cue count and signal measurements do not establish taste.",
+    "Rotate away from Eric’s actual voice ID next production date. Use listener feedback for naturalness and consequential pronunciations."
+  ],
+  "publication_stage": "prepared",
+  "date": "2026-12-09",
+  "episode_id": "2026-12-09-the-road-to-a-promise",
+  "guest": "Eric",
+  "guest_voice_id": "cjVigY5qzO86Huf0OWal",
+  "revision": 1,
+  "audio_hosting_verification": {
+    "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-09/today-in-chile-2026-12-09.mp3",
+    "tag": "today-in-chile-2026-12-09",
+    "asset_id": 855651720,
+    "bytes": 18385669,
+    "digest": "sha256:b11efd3a36f8fc023995e713062f2dbc563037b3b17a46ff2b2bffc8c6052107",
+    "range_status": 206,
+    "content_type": "application/octet-stream"
+  }
+}

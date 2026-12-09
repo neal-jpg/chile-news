@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-08",
+  "podcast": "Today in Chile",
+  "language": "en",
+  "approved": false,
+  "publication_stage": "not_published",
+  "recorded_at": "2026-12-09T13:34:22.337404+00:00",
+  "evening_review": {
+    "automation_id": "today-in-chile-evening-review",
+    "trigger_utc": "2026-12-09T00:00:07.871Z",
+    "mode": "Delayed catch-up during December9 production; no additional evening episode.",
+    "latest_published_episode": "2026-12-07-the-passport-window",
+    "finding": "The December8 draft passed written factual/source checks but did not reach an accepted story or audio master. No December8 audio, release, captions or library entry was published.",
+    "study_applied": "The completed71m48s study, centered on the producer’s first-person account, was applied to the draft rather than repeated as another nightly hour.",
+    "what_needed_work": [
+      "The current campaign arrived after a long definition, road and doctrine corridor.",
+      "Repeated host summaries and methodological caveats explained the story instead of advancing it.",
+      "The ending recited missing follow-through and a general moral without a new reported choice."
+    ],
+    "decision": "Hold the unrendered draft. Do not backdate or call its planned events today’s news. Develop the December9 episode around newly verified outcomes and a stronger final personal choice.",
+    "carried_forward_functional_limit": "The prior evening player check loaded and sought but did not demonstrate advancement. Recheck in a fresh context at next publication rather than assume an app defect.",
+    "new_evening_audio_or_music_calls": 0,
+    "app_code_changed": false
+  },
+  "next_episode_actions": [
+    "Require a complete action and consequence sequence before full synthesis; let the need for context arise from it.",
+    "Remove repeated interpretation before paying for performances; obtain additional attributed evidence when the remaining story cannot support the required duration.",
+    "Measure one contextual opening early and reuse its valid cache. Preserve and diagnose a failed stream instead of dispatching blind paid retries.",
+    "Keep one ending grounded in a person’s actual action; dated and undated accounts must retain their limits."
+  ],
+  "scope": "This is a failed-production and evening-learning record, not an approval receipt or a claim of completed listening."
+}
