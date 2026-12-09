@@ -26,7 +26,8 @@
     "speech": "The complete confirmed master was independently transcribed without prompts or reference text. Every material clause and all discrepancies were reviewed. A missing-question ASR result and apparent repeated date word were cleared by focused checks on the same master and underlying source. No confirmed material speech error or unexpected generation tag remains.",
     "editing": "A verified provider boundary divided a final word. Moving both adjacent crops into native quiet preserved every paired sample once and left duration unchanged. Corrected word times and protected alignment are retained. Caption review confirms 227 ordered, bounded cues across 59 turns; two 160 ms word-only flashes were merged.",
     "technical": "Measured 919.162063 seconds; 44.1 kHz stereo at 160 kbps. Complete native decode passes. Native signal measures −16.5 LUFS, 2.7 LU range and −1.7 dBFS truepeak. Mixer warnings: 0. All 59 speech-source hashes and current script/manifest/audio bindings match.",
-    "transport": "A first opening stream ended before audio arrived. After an independent read-only connection failure and subsequent successful availability checks, one identical opening retry succeeded. Its valid cache was reused for sequential generation. Fourteen dispatch attempts produced 13 validated batches; billing is not inferred from transport. No credential export or history-read permission was used."
+    "transport": "A first opening stream ended before audio arrived. After an independent read-only connection failure and subsequent successful availability checks, one identical opening retry succeeded. Its valid cache was reused for sequential generation. Fourteen dispatch attempts produced 13 validated batches; billing is not inferred from transport. No credential export or history-read permission was used.",
+    "release_verification": "The GitHub asset digest, size, complete public bytes and HTTP 206 Range seeking match the approved MP3. The matching Pages deployment succeeded. Public app HTML, library and captions are byte-identical to the reviewed files. Native browser controls advanced the matching 15:19.16 asset, sought to the 13:57 chapter and resumed playback without media errors. Correct date, cast, six chapters, 59 transcript turns and 20 reporting/license links are visible. The player is left paused at zero. This verifies delivery and function, not subjective listening quality."
   },
   "next_episode_actions": [
     "Find the last concrete reported choice while planning the story, before writing a long explanatory middle or paying for the complete performance.",
@@ -36,7 +37,7 @@
     "Shape broad music rides around actual native breaths; preserve a clear exit when the next voice changes the question. Cue count and signal measurements do not establish taste.",
     "Rotate away from Eric’s actual voice ID next production date. Use listener feedback for naturalness and consequential pronunciations."
   ],
-  "publication_stage": "prepared",
+  "publication_stage": "verified_live",
   "date": "2026-12-09",
   "episode_id": "2026-12-09-the-road-to-a-promise",
   "guest": "Eric",
@@ -50,5 +51,50 @@
     "digest": "sha256:b11efd3a36f8fc023995e713062f2dbc563037b3b17a46ff2b2bffc8c6052107",
     "range_status": 206,
     "content_type": "application/octet-stream"
+  },
+  "publication_verification": {
+    "checked_at_utc": "2026-12-09T14:13:15.236982+00:00",
+    "publication_commit": "f8c35e3de021625725e6a0d0ce57db6ee1803cb6",
+    "deployment_run": 48320215304,
+    "deployment_conclusion": "success",
+    "live_url": "https://neal-jpg.github.io/chile-news/#listen",
+    "http_status": 200,
+    "html_sha256": "e9446d5471acf9f2b417ecbece1c7efe293671afa7675cd0940a7a51b6ee979b",
+    "html_library_and_captions_byte_identical": true,
+    "native_player": {
+      "recorded_at_utc": "2026-12-09T14:13:15.236982+00:00",
+      "browser_context": "fresh in-app browser tab",
+      "url": "https://neal-jpg.github.io/chile-news/#listen",
+      "date_visible": "December 9, 2026",
+      "title_visible": "The Road to a Promise",
+      "cast_visible": [
+        "Chris",
+        "Eric"
+      ],
+      "duration_seconds": 919.162063,
+      "audio_url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-09/today-in-chile-2026-12-09.mp3",
+      "native_controls_used": true,
+      "initial_playhead_seconds": 0.11341,
+      "later_playhead_seconds": 12.415775,
+      "chapter_seek_target_seconds": 837.188,
+      "post_seek_initial_seconds": 837.297366,
+      "post_seek_later_seconds": 848.206289,
+      "ready_state_after_play": 4,
+      "media_error": null,
+      "chapter_count": 6,
+      "transcript_turn_count": 59,
+      "source_and_license_link_count": 20,
+      "written_voice_and_music_credits_verified": true,
+      "left_paused_at_seconds": 0,
+      "subjective_listening_claimed": false
+    },
+    "all_four_previous_episodes_unchanged": true,
+    "other_151_baseline_files_unchanged": true,
+    "app_scripts_and_storage_keys_preserved": true,
+    "production_unit_tests": {
+      "passed": 19,
+      "failed": 0
+    },
+    "git_diff_check_passed": true
   }
 }
