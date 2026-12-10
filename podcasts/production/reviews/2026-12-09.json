@@ -96,5 +96,91 @@
       "failed": 0
     },
     "git_diff_check_passed": true
+  },
+  "evening_review": {
+    "automation_id": "today-in-chile-evening-review",
+    "trigger_utc": "2026-12-10T00:01:04.086Z",
+    "first_root_clock_utc": "2026-12-10T00:01:14Z",
+    "first_process_utc": "2026-12-10T00:01:15.278349+00:00",
+    "later_root_clock_utc": "2026-12-10T01:47:10.566074+00:00",
+    "recorded_at_utc": "2026-12-10T02:09:06.223715+00:00",
+    "mode": "Compact catch-up after later checks were more than30minutes past trigger. Trigger and actual checks are recorded separately; no cause or continuous work duration is inferred. Optional tooling deferred.",
+    "new_user_feedback": false,
+    "latest_episode_id": "2026-12-09-the-road-to-a-promise",
+    "publication_unchanged": true,
+    "http_status": 200,
+    "html_sha256": "e9446d5471acf9f2b417ecbece1c7efe293671afa7675cd0940a7a51b6ee979b",
+    "html_matches_reviewed_app": true,
+    "current_audio_verification": {
+      "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-09/today-in-chile-2026-12-09.mp3",
+      "tag": "today-in-chile-2026-12-09",
+      "asset_id": 855651720,
+      "bytes": 18385669,
+      "digest": "sha256:b11efd3a36f8fc023995e713062f2dbc563037b3b17a46ff2b2bffc8c6052107",
+      "range_status": 206,
+      "content_type": "application/octet-stream"
+    },
+    "native_player_review_scope": "Fresh native playback was not repeated in this compact catch-up. Current app bytes and complete public audio/Range match the reviewed release. The same asset’s advancing native playback and 13:57 chapter seek were observed at publication; that earlier check is not represented as a new evening audition.",
+    "source_currency": {
+      "material_correction_verified": false,
+      "later_report": {
+        "title": "Puranoticia interview with Manuel Millones, December 9 at 16:56",
+        "url": "https://puranoticia.pnt.cl/region-valparaiso/delegado-millones-destaca-operativo-implementado-en-lo-vasquez-pero-alerta",
+        "finding": "A later-published interview locates the delegate’s single reported animal case in Curacaví, without case identifiers or individual clinical follow-up. It does not establish the disposition of the Casablanca animals. Its lane-availability time is not a verified correction of the earlier police reopening statement.",
+        "access": "Original authored interview report read directly; embedded recording not reviewed."
+      },
+      "action": "Keep the explicitly dated morning audio and notes. No verified contradiction requiring a publication correction; no new operational advice or resolved care outcome added."
+    },
+    "what_worked": [
+      "The opening now reaches a reported campaign before the explanatory background. A formal demand, conditional preparations and limited observed interventions create responsive questions rather than repeated host theses.",
+      "The named historical and undated personal choices make effort, doubt and service intelligible. The last reported action ends the story without claiming a current participant changed because of the bishop.",
+      "The current score develops through several exchanges, leaves the criminal distinction clear and emerges in existing breaths. Source windows and technical checks support these timing findings, not a subjective taste certificate."
+    ],
+    "remaining_craft_issues": [
+      {
+        "turn": "046",
+        "seconds": [
+          390.615,
+          415.649
+        ],
+        "finding": "After the attributed reopening, three sentences explain the reporting status and repeat the road’s return to ordinary use. The next draft should state the result once and move to the consequence or next action."
+      },
+      {
+        "turn": "026",
+        "seconds": [
+          468.429,
+          499.229
+        ],
+        "finding": "Concrete worship and support details are followed by three sentences explaining that arrival is more than a finish line. The prior reported actions already make this point; shorten the interpretation before geography."
+      }
+    ],
+    "voice_and_music_limits": "No new subjective audition, pronunciation certificate or listener metrics. Preserve the current voice settings and accepted palette until actual performance evidence or user feedback justifies a change.",
+    "process_decision": "Existing story guidance already covers these repetitions and evidence limits. Record specific next-run actions rather than append another general rule. No application code, production parameter, audio, music or schedule change is justified in this compact review.",
+    "next_run_actions": [
+      "Test placing the first current consequence beside the concern that prompted it, rather than delaying it until after the complete explanatory chain.",
+      "Read host and guest lines separately before synthesis; cut result-plus-explanation and host-thesis-plus-essay loops, including the 026/046 and 035–036 patterns.",
+      "Verify structured credits and a stated purpose for existing long handoffs before full generation; don’t discover these static mixer requirements at final composition.",
+      "Screen caption presentation as well as text coverage: merge isolated unreadably brief fragments with adjacent same-speaker cues while preserving text and timing.",
+      "Treat complete-file ASR omissions as flags. Compare the same mixed passage, original recording and adjacent crops before paying for a retake or removing valid speech.",
+      "Rotate the next actual guest away from Eric, keep Chris and the permanent retirement rule. Find the last concrete reported choice early and budget sufficient evidence for the measured runtime."
+    ],
+    "new_voice_or_music_generation_calls": 0,
+    "optional_tooling_deferred": true,
+    "notification_decision": "Routine current delivery verification and editorial next-run findings; no correction, failure or required user action.",
+    "additional_producer_review": [
+      {
+        "turns": "005–014",
+        "first_current_intervention_seconds": 288.26504166666666,
+        "finding": "The current intervention arrives after the information request, conditional procedure, older appeal and expert explanation. Next time, test placing the observed consequence beside the initial concern, then use it to create the need for background; do not impose a universal time target."
+      },
+      {
+        "turns": "035–036",
+        "seconds": [
+          690.5740625000001,
+          722.2740625000001
+        ],
+        "finding": "A host synthesis is followed by an abstract account of taking a commitment seriously, without a new action or a corrected inference. Let the following reported personal experience answer the difficulty rather than explain the thesis again."
+      }
+    ]
   }
 }
