@@ -1,0 +1,70 @@
+{
+  "script_sha256": "75fa06122c060427473470d7eece84615b5de263e69ee753a4800564f23d9987",
+  "audio_sha256": "e8b4c79ba1f31170f8fe24a6ded1bbcfa3d6a70c0eea199fee20b17ba5a1a200",
+  "captions_sha256": "628202def0b228a43d6187adbfd80fba472f28a55f43891f9d81e1a642354133",
+  "manifest_sha256": "369157434b8d8414754b1867f81ffdce6c9efa03f4e43f29360530a99ae8de6a",
+  "reviewed_at": "2026-12-10T15:47:54.716428+00:00",
+  "approved": true,
+  "reporting_verified": true,
+  "story_edit_verified": true,
+  "voices_reviewed": true,
+  "music_rights_verified": true,
+  "music_timing_reviewed": true,
+  "speech_verified": true,
+  "review_scope": {
+    "subjective_listening_performed": false,
+    "foreign_name_pronunciation_certified": false,
+    "methods": "Complete unprompted current-master transcription, manual reading of all critical clauses and differences, focused current mixed-file checks, native decoding and boundary/word evidence, source/caption/voice/hash continuity, actual music-window measurements. Live playback requires deployment verification."
+  },
+  "findings": {
+    "reporting": "Dated attribution, service scope, numerical denominators, reported intentions and completed actions were independently checked. Eighteen underlying reporting pools remain within their whole-publication budgets, including questions and public copy; mirrors and carriers share their original pool. No new interview, credential or unverified individual result is invented.",
+    "story": "Repeated host theses, explanatory loops and a second ending were cut from held drafts. Verified actions supply the sequence and the questions. The final text passed independent producer review; later substantive additions and the single clarity-word change received separate factual and story clearance.",
+    "reference_study": "Applied the completed 71 minute, 48 second study centered on Andy Mills’s Producer’s Account and complete Daily conversations. Opening, discovery, responsive questions, source-grounded emotion, disciplined cuts and musical transitions inform an original production. No borrowed wording, theme, source recording or journalist impersonation is used.",
+    "voices": "Chris hosts and Roger guests with the approved actual ElevenLabs voice IDs. Roger differs from the previous production date’s guest, Eric. Retired voices were excluded from every request. Contextual performances and technical intelligibility evidence were checked; subjective naturalness and every foreign-name pronunciation remain uncertified.",
+    "music": "Seven developed word-anchored passages use three accepted original Envato assets. Source windows fit, are disjoint and do not loop. Broad rides emerge in existing breaths, with clear space for consequential explanations and one closing development. Actual encoded clear-space windows correlate with the exact approved sources/envelopes; embedded titles, provider and license URL match. No numeric gap, speech speed or runtime was changed for the score.",
+    "rights": "All three existing music files match their reviewed hashes. The applicable Envato incorporation terms and July 1, 2026 revision were verified. Actual titles and provider are credited; raw music and third-party reporting audio are not distributed. No purchase, scope expansion or new terms acceptance occurred.",
+    "speech": "The entire confirmed current master was transcribed without prompts or reference text. All 42 critical checks covering 153 exact clauses and all 58 comparison differences were manually reviewed. Focused current-master checks resolve the two repaired passages; the final complete transcript has no unresolved material factual speech issue or unexpected generation instruction. Automatic spelling variants are not pronunciation certificates.",
+    "editing": "Provider boundaries were checked against uncut recordings and adjacent clips. Confirmed split words/onsets were re-cut at native quiet; paired samples were preserved exactly once and affected caption-word times corrected. One reply received a targeted clarity performance. Every prior recording and relevant evidence is retained. Three isolated final-word captions were merged into their preceding same-speaker cues.",
+    "captions": "All 221 caption cues cover all 71 ordered turns with complete text, correct voice labels and bounded positive timings. There are no isolated single-word cues. The documented terminal music tail is checked separately from ordinary handoff gaps.",
+    "technical": "Measured 904.94 seconds; 44.1 kHz stereo at 160 kbps. Complete native decoding and physical speech-source hashes pass. Native signal measures −16.4 LUFS, 1.9 LU range and −1.7 dBFS truepeak. Mixer warnings: 0. These figures establish technical properties, not production taste.",
+    "transport": "Seventeen distinct bounded contextual streaming requests completed and passed text/voice/index/native-decode checks. Valid caches and unchanged performances were reused; only necessary additions and a targeted clarity reply were newly performed. No billing amount is inferred from transport, and no credentials were exported or new account scope requested.",
+    "release_verification": "The trusted dated GitHub Release asset matches the reviewed full MP3 digest and byte count; HTTP206 Range seeking passes. App deployment and native live playback still require verification."
+  },
+  "evidence_sha256": {
+    "fact-review.json": "b45c1e56eaf37b5d1aef48fd6ba3143a478591663abf582d8934de56e3158357",
+    "final-factual-speech-review.json": "99a26356c78b019f2a128ba9fbbf981ec5d5198581edf3533b93cc54f3840acd",
+    "final-mixed-focused-review.json": "1f163dd9f6778e5ebecea502d5d5e2f63f40d8a307a32235d746b196ac566490",
+    "final-music-timeline-review.json": "a545d36e464b29f74155f22a61c428550c40bb6877730fcf078404ccd5e65a57",
+    "caption-source-final-audit.json": "07abe1d4d424785f8401f05c344c1644c15ec599f378bed737438ee6e6337678",
+    "full-asr.json": "fd5cb6ae9b8cce93c7b5e279df90dea612e883d6ed4b0987d1160e11da394810",
+    "clarity-boundary-clearance.json": "a8060c721e1b15d94501d199b73c3dc7239bcb7d12860f7de384ee677ae33adc"
+  },
+  "next_episode_actions": [
+    "Find reported choices and the first concrete consequence before writing a long middle; let each discovery create the next question and keep one ending.",
+    "Use observed contextual voice pacing to budget enough substantive reporting before full generation; measure the actual performed runtime and preserve unchanged performances through revisions.",
+    "Check native core-to-core and core-to-context boundaries against both adjacent clips; correct boundary-word times without zero-clamping or regenerating valid speech.",
+    "Measure music relative to leveled voices and inspect actual clear-space lifts; source gain numbers and cue counts cannot establish taste.",
+    "Check disk headroom before paid work, preserve validated caches and retain evidence. Verify the final tail contract and merge unreadably isolated caption fragments early.",
+    "Rotate the next actual guest away from Roger, keeping Chris and the permanent retirement rule. Use actual listener feedback for naturalness and consequential pronunciations."
+  ],
+  "publication_transport": {
+    "initial_release_create_result": "HTTP503",
+    "read_after_failure": "Dated release not found; branch read responded normally.",
+    "retry_result": "Single authorized retry succeeded. No duplicate release or asset was created."
+  },
+  "date": "2026-12-10",
+  "episode_id": "2026-12-10-who-runs-the-line",
+  "guest": "Roger",
+  "guest_voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+  "revision": 1,
+  "publication_stage": "prepared",
+  "audio_hosting_verification": {
+    "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-10/today-in-chile-2026-12-10.mp3",
+    "tag": "today-in-chile-2026-12-10",
+    "asset_id": 861085583,
+    "bytes": 18101429,
+    "digest": "sha256:e8b4c79ba1f31170f8fe24a6ded1bbcfa3d6a70c0eea199fee20b17ba5a1a200",
+    "range_status": 206,
+    "content_type": "application/octet-stream"
+  }
+}

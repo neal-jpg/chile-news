@@ -2,6 +2,506 @@
   "show": "Today in Chile",
   "episodes": [
     {
+      "id": "2026-12-10-who-runs-the-line",
+      "title": "Who Runs the Line?",
+      "date": "2026-12-10",
+      "revision": 1,
+      "language": "en",
+      "duration_seconds": 904.94102,
+      "audio": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-10/today-in-chile-2026-12-10.mp3",
+      "description": "Chris and Roger examine the organization and capacity of the temporary Venezuelan consular service in Providencia.",
+      "host": "Chris",
+      "host_voice_id": "iP95p4xoKVk53GoZ742B",
+      "guest": "Roger",
+      "guest_voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+      "chapters": [
+        {
+          "title": "A person becomes a coordinator",
+          "segment_id": "dec10-en-001",
+          "start": 0,
+          "end": 95.324
+        },
+        {
+          "title": "Protecting a place",
+          "segment_id": "dec10-en-009",
+          "start": 95.324,
+          "end": 222.16399999999996
+        },
+        {
+          "title": "Different tasks at one site",
+          "segment_id": "dec10-en-021",
+          "start": 222.16399999999996,
+          "end": 386.21799999999996
+        },
+        {
+          "title": "Changing the venue",
+          "segment_id": "dec10-en-025",
+          "start": 386.21799999999996,
+          "end": 542.586
+        },
+        {
+          "title": "Why the document matters",
+          "segment_id": "dec10-en-041",
+          "start": 542.586,
+          "end": 870.9210208333336
+        },
+        {
+          "title": "A planned handoff",
+          "segment_id": "dec10-en-051",
+          "start": 870.9210208333336,
+          "end": 904.9410208333337
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Chris",
+          "text": "I'm Chris. This is Today in Chile.",
+          "start": 3.5
+        },
+        {
+          "speaker": "Chris",
+          "text": "On Wednesday, Carolina Álvarez was waiting for her daughter's passport in Providencia. She had come from Talca. Then she started coordinating people at an intersection, sending groups of ten along the street queue as she waited for her own turn. How did somebody seeking a document end up helping run the queue? It's Thursday, December tenth. Roger joins me.",
+          "start": 7.26
+        },
+        {
+          "speaker": "Chris",
+          "text": "Roger, good morning. It's good to have you here.",
+          "start": 30.82
+        },
+        {
+          "speaker": "Roger",
+          "text": "Good morning, Chris. Thank you for having me.",
+          "start": 33.480000000000004
+        },
+        {
+          "speaker": "Chris",
+          "text": "First, was the second day working better than the first?",
+          "start": 36.300000000000004
+        },
+        {
+          "speaker": "Roger",
+          "text": "Lieutenant Francisco Cabezas told T13 it was more orderly. But he also described a limit: capacity meant they couldn't continue processing incidencias. Police used vehicle loudspeakers to tell people not to remain in an unproductive queue. T13 placed the early closure nearly four hours before the scheduled eight o'clock finish. The officer's explanation concerned that service category. A line could be better organized and still reach a point where no more cases could be taken that day.",
+          "start": 39.92
+        },
+        {
+          "speaker": "Chris",
+          "text": "Before that limit, what had people changed for themselves?",
+          "start": 72.49000000000001
+        },
+        {
+          "speaker": "Roger",
+          "text": "According to The Clinic's report from the site, they were separating the queues by what people needed to do. They wrote numbers on their arms. People kept one another's places so someone could use the bathroom, buy food, or get some sleep. Carolina had taken on one part of that system: directing people through the intersection.",
+          "start": 75.95
+        },
+        {
+          "speaker": "Chris",
+          "text": "Had that system only appeared on Wednesday?",
+          "start": 95.324
+        },
+        {
+          "speaker": "Roger",
+          "text": "No. Radio Bío Bío described people assigning numbers and marking their arms on Tuesday. One unnamed attendee said they had arrived at eleven thirty the previous night. Its reporter described a queue stretching at least six blocks, with complaints about people cutting in. The report said no major incidents had been reported. People were already trying to defend an order of arrival before the second day.",
+          "start": 97.984
+        },
+        {
+          "speaker": "Chris",
+          "text": "Did any of those coordinators describe her own wait?",
+          "start": 122.64399999999999
+        },
+        {
+          "speaker": "Roger",
+          "text": "AFP spoke to Anaía Restrepo on Tuesday. She was a teacher helping organize the long queues. She said she'd arrived at three in the morning and hadn't received answers since the embassy left in twenty twenty-four. She described a passport as something enormously valuable. She was seeking help with documents while helping other people get organized.",
+          "start": 125.86399999999999
+        },
+        {
+          "speaker": "Chris",
+          "text": "What happened to someone who felt they couldn't leave their place?",
+          "start": 146.884
+        },
+        {
+          "speaker": "Roger",
+          "text": "In Wednesday's Bío Bío report, one unnamed person said they had arrived at four on Tuesday morning and were still waiting. They described trying to avoid food and bathroom needs while remaining there. Another person said that getting there early had still left about nine hundred people ahead. Those are individual accounts. One person's way of holding onto a place was to put off an ordinary bodily need.",
+          "start": 150.14399999999998
+        },
+        {
+          "speaker": "Chris",
+          "text": "Were the different queues as clear to everyone arriving as they sound in a description?",
+          "start": 174.80399999999997
+        },
+        {
+          "speaker": "Roger",
+          "text": "Infomigra reported its own visit on Tuesday morning. It saw people with appointments going toward an entry, people without appointments in a numbered queue, and preferential access for pregnant people, people with children and older people. It located the entrance it observed on the General Jofré side of INCAMI. Different access arrangements were already being observed on Tuesday.",
+          "start": 179.384
+        },
+        {
+          "speaker": "Chris",
+          "text": "Did those visitors get clear information about when each service would happen?",
+          "start": 201.24399999999997
+        },
+        {
+          "speaker": "Roger",
+          "text": "Infomigra's team encountered dates that differed from the preannounced schedule. It reported that discrepancy rather than treating it as a confirmed change. So there was another question for a person arriving: not just where to stand, but whether they had come on the right day for the task they needed.",
+          "start": 205.50399999999996
+        },
+        {
+          "speaker": "Chris",
+          "text": "What had the consular operation actually been advertised to do?",
+          "start": 222.16399999999996
+        },
+        {
+          "speaker": "Roger",
+          "text": "The official Venezuelan announcement was for a temporary operation at INCAMI in Providencia, from December eighth through the twenty-second. It named passport delivery, biometric capture and assistance with SAIME incidents. SAIME is Venezuela's identification and migration service. These were different tasks: collecting an issued document, registering identifying data for a new one, or asking for help with a problem in the system.",
+          "start": 226.06399999999996
+        },
+        {
+          "speaker": "Chris",
+          "text": "What did other people tell reporters they had come to do?",
+          "start": 253.44399999999996
+        },
+        {
+          "speaker": "Roger",
+          "text": "EFE spoke on Tuesday to Coter, a twenty-nine-year-old tattoo artist from Puerto La Cruz who had lived on Chile's central coast for six years. Coter said the passport process had begun three years earlier and had almost been forgotten before this opportunity appeared. The arrival at the site was at eleven the previous night. An administrative process that had receded into the background had become a reason to spend a night waiting for a chance to collect the document.",
+          "start": 256.58399999999995
+        },
+        {
+          "speaker": "Chris",
+          "text": "And was everybody there collecting a passport already issued?",
+          "start": 283.76399999999995
+        },
+        {
+          "speaker": "Roger",
+          "text": "No. In the same EFE report, Neomar Manuel González, an industrial machine operator from Aragua who had lived four years in Chile, described needing a new passport for a migration-related error. The particular error wasn't specified. He said that, if he wasn't successful that day, he'd have to return the next. That was his proposed next step, not a later return the reporter had already seen.",
+          "start": 287.52399999999994
+        },
+        {
+          "speaker": "Chris",
+          "text": "Can you make those service categories more concrete?",
+          "start": 313.53799999999995
+        },
+        {
+          "speaker": "Roger",
+          "text": "ADN Radio's account of the announcement listed payment validation, payment errors and duplicate charges. It also named account email changes, passport-record synchronization, and appointment changes or cancellations. Biometric capture meant fingerprints, a photograph and a signature. Those were the advertised categories. Neomar hadn't specified his error, so we don't know which, if any, of those examples applied to him.",
+          "start": 316.55799999999994
+        },
+        {
+          "speaker": "Chris",
+          "text": "One site in Santiago, but a community spread beyond it. How large is that community?",
+          "start": 343.21799999999996
+        },
+        {
+          "speaker": "Roger",
+          "text": "The National Statistics Institute published a study on October thirtieth using the twenty twenty-four census. People born in Venezuela were the largest foreign-born group, at forty-one point seven percent of that population. Across all countries of birth, foreign-born people made up eight point eight percent of Chile's population, double the share recorded in twenty seventeen. Sixty percent lived in the Metropolitan Region. The remainder lived elsewhere in the country. Those regional figures cover all foreign-born residents, not just Venezuelans. The census describes the people living in Chile; it doesn't count the demand for this particular service.",
+          "start": 348.878
+        },
+        {
+          "speaker": "Chris",
+          "text": "And INCAMI is the host. What institution is that?",
+          "start": 386.21799999999996
+        },
+        {
+          "speaker": "Roger",
+          "text": "It's the Instituto Católico Chileno de Migración, a Catholic migrant-support institution. Its work includes advice and accompaniment, pastoral activity and training. For this temporary operation, it is providing the site in Providencia.",
+          "start": 390.198
+        },
+        {
+          "speaker": "Chris",
+          "text": "What did Providencia say it was doing on the first day?",
+          "start": 405.09799999999996
+        },
+        {
+          "speaker": "Roger",
+          "text": "In a Tuesday statement carried by La Tercera, Providencia said it had reinforced staff for queue order, security and street-trade enforcement, added bins and arranged continuous cleaning. It also said it was coordinating with the Chilean Foreign Ministry and the Venezuelan consulate. The municipality said procedures were flowing inside while the crowd outside exceeded Venezuelan estimates. That was the municipality's account of the first day.",
+          "start": 408.39799999999997
+        },
+        {
+          "speaker": "Chris",
+          "text": "Was anybody in local government challenging the choice of place itself?",
+          "start": 435.61199999999997
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. The Clinic interviewed councilor María Eugenia Pino on Tuesday. She called it a planning failure to move the external problems of the old consulate into another neighbourhood. She argued for a larger venue, with dignity for the people seeking service and quiet for residents.",
+          "start": 439.87199999999996
+        },
+        {
+          "speaker": "Chris",
+          "text": "The mayor raised a stadium on Wednesday. What was he proposing?",
+          "start": 457.01199999999994
+        },
+        {
+          "speaker": "Roger",
+          "text": "Cooperativa reported Jaime Bellolio's call for a stadium-scale venue. He said the municipality had expected appointments, and that people arriving without appointments required a larger site. He also said the second day looked better.",
+          "start": 461.0319999999999
+        },
+        {
+          "speaker": "Chris",
+          "text": "What else was he asking for that would change the queue?",
+          "start": 474.96199999999993
+        },
+        {
+          "speaker": "Roger",
+          "text": "In the Radio Infinita interview, he wanted a daily maximum, checks within the queue and an earlier admission cutoff: getting people inside by seven for an eight o'clock finish. In T13's Wednesday report, he also said people arriving from outside Santiago wanted to stay nearby if they weren't served. He warned that overnight stays weren't permitted in that park. Leaving without service could also mean finding somewhere else to spend the night.",
+          "start": 478.0319999999999
+        },
+        {
+          "speaker": "Chris",
+          "text": "Had a move to a stadium actually been agreed?",
+          "start": 505.72599999999994
+        },
+        {
+          "speaker": "Roger",
+          "text": "A proposal and a conditional warning. He said the operation couldn't remain there the following day if the earlier chaos returned. The reporting doesn't establish an agreed move or an approved stadium.",
+          "start": 508.26599999999996
+        },
+        {
+          "speaker": "Chris",
+          "text": "What were the police doing around the queues themselves?",
+          "start": 520.886
+        },
+        {
+          "speaker": "Roger",
+          "text": "Wednesday's Bío Bío reporter described tape keeping people on the pavement rather than in the roadway, and traffic delays around police and municipal vehicles. The same report described passport delivery as orderly. That is an important part of the picture alongside those accounts of very difficult waits.",
+          "start": 523.746
+        },
+        {
+          "speaker": "Chris",
+          "text": "The President also spoke about why people were there. What did he say?",
+          "start": 542.586
+        },
+        {
+          "speaker": "Roger",
+          "text": "José Antonio Kast said the queues showed people wanted documents to return to Venezuela, and credited his government with reopening relations. That gives the crowd a particular political meaning. But we can compare it with what people actually told reporters they wanted to do.",
+          "start": 547.006
+        },
+        {
+          "speaker": "Chris",
+          "text": "What was the government seeking from restoring consular relations?",
+          "start": 563.826
+        },
+        {
+          "speaker": "Roger",
+          "text": "AFP described the rupture as an obstacle to Kast's ambition to expel many of Chile's undocumented migrants. So restoring consular cooperation was important to his migration policy. That government objective sits alongside the individual reasons people were giving for needing documents.",
+          "start": 567.686
+        },
+        {
+          "speaker": "Chris",
+          "text": "Did any of the people interviewed say they wanted the document in order to return?",
+          "start": 586.066
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. El Mostrador's Tuesday report included Iris Rodríguez, who had been waiting since nine on Monday night. Her passport had been paid for and had arrived in Chile, but the consular closure had prevented her from collecting it. She was describing a document already in the country, still out of reach. She said she wanted to return to Venezuela. That was the purpose she gave; the account doesn't report her eventual collection or journey.",
+          "start": 590.376
+        },
+        {
+          "speaker": "Chris",
+          "text": "Was paperwork in Chile also part of what people described?",
+          "start": 616.566
+        },
+        {
+          "speaker": "Roger",
+          "text": "Norelci Rojas, a businesswoman, told AFP she needed a passport and valid documents for her paperwork in Chile. Her explanation was about having her papers in order here. It wasn't a general legal rule, or proof of a permanent plan to stay. But it was a different way of describing why the document mattered.",
+          "start": 620.366
+        },
+        {
+          "speaker": "Chris",
+          "text": "Had advocates described document problems affecting life in Chile before this opening?",
+          "start": 639.98
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. Minutes of the migration service's civil-society council, dated May twenty-fifth, record María Espíritu Jiménez of Solidaridad Activa raising a problem for Venezuelan parents. She said notaries would not allow parents with expired passports or identity cards to issue letters needed for children's regularization. Another representative, Cristian Núñez, said a valid-passport requirement was being imposed again on Venezuelan children and adolescents. He argued that this was improper and contrary to internal rules. Those were representatives bringing administrative obstacles to the council months before this operation.",
+          "start": 645.12
+        },
+        {
+          "speaker": "Chris",
+          "text": "What did they ask the service to change?",
+          "start": 683.94
+        },
+        {
+          "speaker": "Roger",
+          "text": "The minutes also record a proposal from Danilsa Granados to bring someone from SERMIG's Operations Department to a future regular council meeting. She wanted to present systemic failures in the digital platform and seek structural solutions, beyond addressing individual cases.",
+          "start": 686.1800000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "And leaving Chile can also mean somewhere other than Venezuela. What has reporting shown about that?",
+          "start": 702.5600000000001
+        },
+        {
+          "speaker": "Roger",
+          "text": "In an October report by La Tercera, reprinted by the University of Santiago, Jondry Almeida described leaving for Spain in September twenty twenty-five. He said his monthly pay had stayed at six hundred thousand pesos while his room rent rose from one hundred and fifty thousand to three hundred thousand. Half his pay was going on the room. His parents and siblings were in Spain. He resigned from his job and went to join them. This was an earlier departure, not a person identified in this week's queue.",
+          "start": 708.6600000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "So being able to move is itself part of the decision.",
+          "start": 739.5540000000001
+        },
+        {
+          "speaker": "Roger",
+          "text": "The migration researcher Adriana Palomera made that point in the same report. She said people in the most precarious circumstances generally can't afford to move, and that those leaving usually have at least the resources to make the trip. A wish to leave and the means to do it don't necessarily arrive together.",
+          "start": 743.614
+        },
+        {
+          "speaker": "Chris",
+          "text": "Is there separate evidence of officials helping people who were actually preparing to leave?",
+          "start": 762.4340000000001
+        },
+        {
+          "speaker": "Roger",
+          "text": "There is a new report from the migration service, SERMIG, published on December ninth. It says staff had been working with the investigative police, PDI, in the airport's restricted traveler area since the previous Friday. They were helping departing people complete the prior self-report of unauthorized entry. SERMIG said some passengers had previously missed flights because they hadn't finished procedures in time. During the first weekend it reported one hundred and fifty-four procedures to facilitate departures. That is a count of procedures, not an identification of these travelers with the people in the consular queue.",
+          "start": 767.2540000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "Did anyone describe actually collecting a passport?",
+          "start": 805.9810208333334
+        },
+        {
+          "speaker": "Roger",
+          "text": "In Chilevisión's Tuesday morning broadcast, a woman described receiving hers. She said her passport had been expired for more than six years. The studio asked why that was longer than the consular break. She described money as well as the closure: her document had previously been sent to Uruguay, but she couldn't afford to travel there.",
+          "start": 808.8810208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "How did she get it in Santiago?",
+          "start": 828.8210208333335
+        },
+        {
+          "speaker": "Roger",
+          "text": "She said people waiting made their own list and stayed in the park. Inside, she described seats under a tent, then a hall where she received the passport. She called the service quick. Another woman in that morning's coverage planned to go home, wash and return to work. She said she'd visit Venezuela when she got vacation time from work.",
+          "start": 831.1610208333335
+        },
+        {
+          "speaker": "Chris",
+          "text": "And for the first woman, what did this make possible?",
+          "start": 851.8910208333335
+        },
+        {
+          "speaker": "Roger",
+          "text": "She said she cared for older patients. Her family was in Venezuela and Panama. She wanted to visit Panama to meet a six-year-old granddaughter she hadn't met. She wanted to travel as soon as possible. She still needed to save for that journey.",
+          "start": 855.5910208333336
+        },
+        {
+          "speaker": "Chris",
+          "text": "What was Carolina planning to do next?",
+          "start": 870.9210208333336
+        },
+        {
+          "speaker": "Roger",
+          "text": "When her own position got closer, she said, someone would replace her at the intersection. Then she could continue with her procedure. That was the handoff she described: a way for the person helping other people advance to take her own turn.",
+          "start": 873.4210208333336
+        },
+        {
+          "speaker": "Chris",
+          "text": "Roger, thank you.",
+          "start": 888.6210208333337
+        },
+        {
+          "speaker": "Roger",
+          "text": "Thank you, Chris.",
+          "start": 890.3210208333337
+        },
+        {
+          "speaker": "Chris",
+          "text": "This is Today in Chile. I'm Chris. Our reporting and music credits are in Listen. Thanks for being here.",
+          "start": 891.7010208333337
+        }
+      ],
+      "sources": [
+        {
+          "title": "Queue organizers (The Clinic, December9)",
+          "url": "https://www.theclinic.cl/2026/12/09/numeros-en-los-brazos-coordinadores-de-fila-y-turnos-para-ir-al-bano-como-los-propios-venezolanos-pusieron-orden-en-el-consulado-movil/"
+        },
+        {
+          "title": "Capacity limit (T13, December9)",
+          "url": "https://www.t13.cl/amp/noticia/nacional/consulado-movil-venezuela-cerro-casi-cuatro-horas-antes-cerca-cuatro-mil-person-9-12-2026"
+        },
+        {
+          "title": "Mayor’s venue proposal (Cooperativa, December9)",
+          "url": "https://www.cooperativa.cl/noticias/pais/relaciones-exteriores/venezuela/ante-alta-afluencia-alcalde-bellolio-sugiere-trasladar-a-un-estadio-el/2026-12-09/130942.html"
+        },
+        {
+          "title": "Envato AI Product Terms",
+          "url": "https://help.elements.envato.com/hc/en-us/articles/50430113456793-Envato-AI-Product-Terms/"
+        },
+        {
+          "title": "First-day queues (Bío Bío, December8)",
+          "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/08/con-esperas-de-hasta-16-horas-inauguran-primer-consulado-movil-de-venezuela-en-chile.shtml"
+        },
+        {
+          "title": "Waiting on the second day (Bío Bío, December9)",
+          "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/09/largas-filas-por-consulado-movil-de-venezuela-alcalde-bellolio-cree-que-asi-no-aguanta-mas-dias.shtml"
+        },
+        {
+          "title": "Tuesday field observations (Infomigra, December8)",
+          "url": "https://www.infomigra.org/consulado-movil-venezolano-santiago-primer-dia/"
+        },
+        {
+          "title": "Pino’s planning critique (The Clinic, December8)",
+          "url": "https://www.theclinic.cl/2026/12/08/caos-por-el-consulado-movil-de-venezuela-filas-dan-la-vuelta-al-parque-bustamante-y-vecinos-de-providencia-reclaman-falta-de-organizacion/"
+        },
+        {
+          "title": "Venezuelan operating announcement, December5",
+          "url": "https://x.com/Cancilleria_ve/status/2129180395555926049"
+        },
+        {
+          "title": "INCAMI institutional information",
+          "url": "https://incami.cl/"
+        },
+        {
+          "title": "Providencia’s response (La Tercera, December8)",
+          "url": "https://www.latercera.com/nacional/noticia/alta-concurrencia-en-consulado-movil-de-venezuela-obliga-a-reforzar-medidas-en-providencia/"
+        },
+        {
+          "title": "Two passport seekers (EFE, December8)",
+          "url": "https://elcomercio.pe/mundo/latinoamerica/miles-de-venezolanos-acuden-al-consulado-movil-en-chile-tras-mas-de-dos-anos-sin-atencion-venezuela-ultimas-noticia/"
+        },
+        {
+          "title": "Iris Rodríguez’s account (El Mostrador, December8)",
+          "url": "https://www.elmostrador.cl/noticias/pais/2026/12/08/venezolanos-esperan-mas-de-20-horas-para-realizar-tramites-de-pasaportes-en-parque-bustamante/"
+        },
+        {
+          "title": "Airport procedures (SERMIG, December9)",
+          "url": "https://serviciomigraciones.cl/sermig-instala-oficina-en-el-aeropuerto-internacional-para-facilitar-tramites-de-salida-de-venezolanos-que-no-se-auto-denunciaron-y-quieren-irse-del-pais/"
+        },
+        {
+          "title": "Two personal accounts (AFP, December8)",
+          "url": "https://www.t13.cl/amp/noticia/mundo/miles-venezolanos-realizan-tramites-tras-reapertura-consular-chile-8-12-2026"
+        },
+        {
+          "title": "2024 census findings (INE, October30)",
+          "url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/10/30/ine-publica-documento-de-caracterizaci%C3%B3n-sociodemogr%C3%A1fica-de-la-poblaci%C3%B3n-inmigrante-internacional"
+        },
+        {
+          "title": "Earlier departure decisions (La Tercera/CEM)",
+          "url": "https://cem.usach.cl/vinculacion/noticias/dra-adriana-palomera-directora-academica-cem-comenta-los-procesos-de-emigracion-venezolana-en-diario-la-tercera/"
+        },
+        {
+          "title": "May25 council testimony (SERMIG)",
+          "url": "https://serviciomigraciones.cl/wp-content/uploads/2026/09/Acta-COSOC-primera-sesion-25_05_2026-.docx-2.pdf"
+        },
+        {
+          "title": "CHV interview, December8",
+          "url": "https://www.chilevision.cl/programas/contigo-en-la-manana/voy-a-conocer-a-una-nieta-mujer-expreso-su-alegria-tras-esperar-seis-anos-para-tener-su-pasaporte/"
+        },
+        {
+          "title": "Mayor’s access proposals (The Clinic)",
+          "url": "https://www.theclinic.cl/2026/12/09/asi-tal-como-esta-no-aguanta-mas-dias-alcalde-bellolio-exige-medidas-ante-masiva-llegada-de-personas-al-consulado-movil-de-venezuela/"
+        },
+        {
+          "title": "Announced services (ADN)",
+          "url": "https://www.adnradio.cl/2026/12/05/venezuela-habilitara-consulado-movil-en-chile-revisa-las-fechas-el-lugar-y-los-tramites-que-se-podran-realizar/"
+        },
+        {
+          "title": "CHV second interview",
+          "url": "https://www.chilevision.cl/programas/contigo-en-la-manana/despues-de-tres-anos-venezolanos-se-emocionaron-en-vivo-tras-lograr-finalmente-conseguir-su-pasaporte/"
+        }
+      ],
+      "credits": "Chris, host, and Roger, guest: ElevenLabs synthetic voices. Original scripted conversation based on linked reporting. No new interview by this show is implied. Original Envato music: Measured Dialogue, Silent Decision Flow and Unspoken Horizons. Incorporated within this episode; raw music is not distributed."
+    },
+    {
       "id": "2026-12-09-the-road-to-a-promise",
       "title": "The Road to a Promise",
       "date": "2026-12-09",
