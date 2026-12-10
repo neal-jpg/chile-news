@@ -14,7 +14,7 @@
   "review_scope": {
     "subjective_listening_performed": false,
     "foreign_name_pronunciation_certified": false,
-    "methods": "Complete unprompted current-master transcription, manual reading of all critical clauses and differences, focused current mixed-file checks, native decoding and boundary/word evidence, source/caption/voice/hash continuity, actual music-window measurements. Live playback requires deployment verification."
+    "methods": "Complete unprompted current-master transcription, manual reading of all critical clauses and differences, focused current mixed-file checks, native decoding and boundary/word evidence, source/caption/voice/hash continuity, actual music-window measurements. Deployed native playback, chapter seeking and resume are verified separately as delivery and function checks; subjective listening is not claimed."
   },
   "findings": {
     "reporting": "Dated attribution, service scope, numerical denominators, reported intentions and completed actions were independently checked. Eighteen underlying reporting pools remain within their whole-publication budgets, including questions and public copy; mirrors and carriers share their original pool. No new interview, credential or unverified individual result is invented.",
@@ -28,7 +28,7 @@
     "captions": "All 221 caption cues cover all 71 ordered turns with complete text, correct voice labels and bounded positive timings. There are no isolated single-word cues. The documented terminal music tail is checked separately from ordinary handoff gaps.",
     "technical": "Measured 904.94 seconds; 44.1 kHz stereo at 160 kbps. Complete native decoding and physical speech-source hashes pass. Native signal measures −16.4 LUFS, 1.9 LU range and −1.7 dBFS truepeak. Mixer warnings: 0. These figures establish technical properties, not production taste.",
     "transport": "Seventeen distinct bounded contextual streaming requests completed and passed text/voice/index/native-decode checks. Valid caches and unchanged performances were reused; only necessary additions and a targeted clarity reply were newly performed. No billing amount is inferred from transport, and no credentials were exported or new account scope requested.",
-    "release_verification": "The trusted dated GitHub Release asset matches the reviewed full MP3 digest and byte count; HTTP206 Range seeking passes. App deployment and native live playback still require verification."
+    "release_verification": "The trusted dated GitHub Release asset matches the reviewed full MP3 digest and byte count; HTTP206 Range seeking passes. The exact publication commit deployed successfully. Public HTML, episode library and captions match local reviewed bytes. Native live playback advances normally, chapter seeking and resume work, and the expanded transcript and source credits match the current episode. The player was left paused at the start."
   },
   "evidence_sha256": {
     "fact-review.json": "b45c1e56eaf37b5d1aef48fd6ba3143a478591663abf582d8934de56e3158357",
@@ -37,7 +37,10 @@
     "final-music-timeline-review.json": "a545d36e464b29f74155f22a61c428550c40bb6877730fcf078404ccd5e65a57",
     "caption-source-final-audit.json": "07abe1d4d424785f8401f05c344c1644c15ec599f378bed737438ee6e6337678",
     "full-asr.json": "fd5cb6ae9b8cce93c7b5e279df90dea612e883d6ed4b0987d1160e11da394810",
-    "clarity-boundary-clearance.json": "a8060c721e1b15d94501d199b73c3dc7239bcb7d12860f7de384ee677ae33adc"
+    "clarity-boundary-clearance.json": "a8060c721e1b15d94501d199b73c3dc7239bcb7d12860f7de384ee677ae33adc",
+    "live-browser-verification.json": "b89796942d14512a25f7bb6dd46092a277aee588894c7ae129c026f67a0031c9",
+    "live-http-verification.json": "07aa17bfcdef14559368f8848e6bcb8f43b031a210a87ebf07124b308e24da28",
+    "publication-preservation-check.json": "247bff023878407fcededa62d56dddb578cd51dc6ecec58b22893d4230dbfe9b"
   },
   "next_episode_actions": [
     "Find reported choices and the first concrete consequence before writing a long middle; let each discovery create the next question and keep one ending.",
@@ -57,7 +60,7 @@
   "guest": "Roger",
   "guest_voice_id": "CwhRBWXzGAHq8TQ4Fs17",
   "revision": 1,
-  "publication_stage": "prepared",
+  "publication_stage": "verified_live",
   "audio_hosting_verification": {
     "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-10/today-in-chile-2026-12-10.mp3",
     "tag": "today-in-chile-2026-12-10",
@@ -66,5 +69,110 @@
     "digest": "sha256:e8b4c79ba1f31170f8fe24a6ded1bbcfa3d6a70c0eea199fee20b17ba5a1a200",
     "range_status": 206,
     "content_type": "application/octet-stream"
+  },
+  "publication_verification": {
+    "checked_at_utc": "2026-12-10T16:00:58.062855+00:00",
+    "publication_commit": "2433eeba00a565fd4f11d9ea3256a31183dab552",
+    "deployment_run": 48585719636,
+    "deployment_conclusion": "success",
+    "live_url": "https://neal-jpg.github.io/chile-news/#listen",
+    "public_files": [
+      {
+        "path": "index.html",
+        "http_status": 200,
+        "sha256": "9e222bb4e528ee250654ee82c0bd9192d07b3f43a4039fc3c0baaa8743f63a3d",
+        "byte_identical": true,
+        "bytes": 251158
+      },
+      {
+        "path": "podcasts/episodes.json",
+        "http_status": 200,
+        "sha256": "e6ee5acf17bbc72e43ebc96c855fa7439a902d4280ebdf38ad388520f8ac5733",
+        "byte_identical": true,
+        "bytes": 181730
+      },
+      {
+        "path": "podcasts/2026-12-10-who-runs-the-line.vtt",
+        "http_status": 200,
+        "sha256": "628202def0b228a43d6187adbfd80fba472f28a55f43891f9d81e1a642354133",
+        "byte_identical": true,
+        "bytes": 27425
+      }
+    ],
+    "native_player": {
+      "duration_seconds": 904.94102,
+      "normal_playback_observations_seconds": [
+        0.113942,
+        28.797193
+      ],
+      "chapter_seek": {
+        "control": "Move to A planned handoff at 14:30",
+        "target_seconds": 870,
+        "observed_seconds_after_seek": 872.030369,
+        "native_resume_observations_seconds": [
+          872.031741,
+          878.626321
+        ]
+      },
+      "ready_state": 4,
+      "media_error": null,
+      "chapter_buttons": 6,
+      "expanded_transcript_paragraphs": 71,
+      "expanded_sources_and_license_links": 22,
+      "credits_verified": {
+        "voices": [
+          "Chris",
+          "Roger"
+        ],
+        "music": [
+          "Measured Dialogue",
+          "Silent Decision Flow",
+          "Unspoken Horizons"
+        ],
+        "provider": "Envato",
+        "scripted_reported_conversation": true
+      },
+      "final_player_state": {
+        "paused": true,
+        "current_time": 0,
+        "media_error": null
+      },
+      "subjective_listening_claimed": false
+    },
+    "preservation": {
+      "changed_baseline_files": [
+        "index.html",
+        "podcasts/episodes.json"
+      ],
+      "other_tracked_files_unchanged": 154,
+      "all_prior_episodes_deep_equal": 5,
+      "new_episode": "2026-12-10-who-runs-the-line",
+      "duration": 904.94102,
+      "cast": [
+        "Chris",
+        "Roger"
+      ],
+      "chapters": 6,
+      "transcript_turns": 71,
+      "source_license_links": 22,
+      "large_audio_only_in_release": true,
+      "app_scripts_storage_keys_preserved": true
+    }
+  },
+  "automation_verification": {
+    "checked_at_utc": "2026-12-10T15:53:50.620429+00:00",
+    "automations": [
+      {
+        "id": "today-in-chile-daily-episode",
+        "status": "ACTIVE",
+        "local_scheduled_time": "07:00 America/Santiago"
+      },
+      {
+        "id": "today-in-chile-evening-review",
+        "status": "ACTIVE",
+        "local_scheduled_time": "21:00 America/Santiago"
+      }
+    ],
+    "changes_made": false
   }
 }
