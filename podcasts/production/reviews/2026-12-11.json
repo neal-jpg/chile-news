@@ -1,0 +1,80 @@
+{
+  "script_sha256": "b41875a1adb8b232b4328c1238267b74189dc9d5fc9f5805b56ee2fd0a3be19f",
+  "audio_sha256": "fd29c76df251e8c1b6592a3a999266857c3c36fa86babbebc9aa002587b5897e",
+  "manifest_sha256": "dfc1ac78f6ebd1abc644a951565f205d71df474ff5f680a1e8b30be5f33691f9",
+  "captions_sha256": "bf80270ed59793aa62fc015cd55830a230fe9bfea62fe3eae1b11345f0e053c3",
+  "reviewed_at": "2026-12-11T14:27:12.033850+00:00",
+  "approved": true,
+  "reporting_verified": true,
+  "story_edit_verified": true,
+  "voices_reviewed": true,
+  "music_rights_verified": true,
+  "music_timing_reviewed": true,
+  "speech_verified": true,
+  "review_scope": {
+    "subjective_listening_performed": false,
+    "foreign_name_pronunciation_certified": false,
+    "methods": "Current-source and original-reporting verification, independent whole-script fact/source-budget and story reviews, exact contextual voice/source checks, native quiet boundary repairs with retained raw evidence, complete unprompted final-master ASR and manual material-clause/difference review, fixed-context anomaly diagnostics with native-source corroboration, actual encoded music/source checks, native signal analysis and exact caption/source checks."
+  },
+  "findings": {
+    "reporting": "Reporting retains its actual dates and distinguishes plans, reported choices, conditional official responses and observed actions. Twenty underlying source pools remain within their whole-publication budgets, including questions, callbacks and public copy; shared statements and mirrors share their original pool. No new interview, employment credential, personal experience or field scene is invented.",
+    "story": "Independent editing removed repeated explanation and moved the central complication earlier. Additional original reporting supplies a genuine change of plan and practical actions, rather than restoring essay-like length. Questions respond to preceding evidence; the ending returns to the reported request without asserting an unverified outcome.",
+    "reference_study": "Applied the completed 71 minute 48 second study centered on Andy Mills’s Producer’s Account: efficient opening, reported emotional information, discovery, responsive questions and disciplined cuts. This is an original production without copied theme, recordings, signature wording or journalist impersonation; no new hour of listening is claimed.",
+    "voices": "Chris hosts and Sarah guests with their approved actual ElevenLabs IDs. Sarah differs from the previous production date’s Roger. Retired voices were excluded from every request. The representative and native performance evidence were checked for intelligibility and complete words; no subjective naturalness or full pronunciation certificate is claimed.",
+    "music": "Seven phrase-anchored developed passages, related themes, broad gain rides, deliberate dry exits and one purpose-led pause are bound to the actual current master. Native source and encoded-window checks confirm music at the measured clear intro, story pauses and tail, and quieter beds beneath speech. Dynamic normalization affects local gains; actual measurements and source correspondence are recorded rather than inferred from the plan. All source windows fit without looping. The unscored native timeline already met runtime before the earned pause. No cue-count, dry-ratio or answer-length quota is used; these checks do not certify subjective musical taste.",
+    "rights": "All three existing private Envato assets match accepted provenance and hashes. Current applicable incorporation terms retain the July1,2026 revision. Actual titles/provider/license URL are credited. Raw music and third-party reporting audio are not distributed; no new music generation, purchase, scope expansion or terms acceptance occurred.",
+    "speech": "Complete unprompted current-master transcription and independent manual review cover all 36 critical checks, 152 exact clauses, 67 source-backed turns and 105 comparison differences. Factual speech passes. Three apparent extra-token flags were resolved by bounded contextual diagnostics, with native source, quiet and exact PCM correspondence corroborating the closing acknowledgment. An inconclusive broad closing crop remains documented. No unresolved material speech finding remains; pronunciation certification and subjective naturalness are outside this receipt.",
+    "editing": "Thirty-six quiet paired-boundary repairs preserve the complete retained core PCM of all13 provider recordings exactly once. Seven separately approved raw-source edge actions remove context leakage or retain complete own endings. All original recordings and WAVs remain; current73 physical crops, word order/bounds and the exact before/after source hash chain pass. No paid regeneration or speech stretching was used.",
+    "captions": "All229 caption cues cover all73 ordered turns with complete text, correct voice labels and positive bounded timings. Six isolated trailing words were merged into preceding same-speaker cues, preserving text and endpoints. The initial caption findings and original file remain; no audio changed for this repair.",
+    "technical": "Actual encoded runtime948.089229seconds,44.1kHz stereo160kbps. Full native decode passes; measured−16.4LUFS,3.7LU loudness range and−1.7dBFS truepeak. Mixer warnings0. These measures establish technical properties, not production taste.",
+    "transport": "Thirteen distinct bounded contextual streaming requests completed. The already verified representative was reused during the twelve remaining calls; all current payload/audio/metadata hashes, voice/input coverage and native crops pass. No billing amount is inferred, no credentials exported and no new account permission requested.",
+    "publication": "Reviewed MP3 uploaded to the dated Release; GitHub asset digest and size, public HTTP206 seeking and an independent full public download match the approved master. App metadata and captions are prepared. Deployment and native live playback remain to be checked."
+  },
+  "evidence_sha256": {
+    "fact-review.json": "5a11734733efe5a185379362c1e23e832a6130cc20a6cd0c160690fe40391771",
+    "producer-story-review.json": "aa0dbbecf9edb087204b29ffc443422ef9e44566bd2f5de65aed4e496a0d1cba",
+    "score-root-approval-and-text-rebind.json": "c551f90717f0a03884400e3858d366ab53af72b641c090c21cb2dd897e427f5a",
+    "cross-boundary-applied-repair.json": "3f089e46f8d8cc525f3f187b189a2f584645daeb620fb58ca443c25214a15b70",
+    "rights-preflight.json": "3ca1523c267363932dd32fa06ddf8e8fc7c2cef859104839a05d29140dd4a3f4",
+    "final-artifact-audit.json": "89183fde37583b080d90a669abd6cc74badc0ad9846084831f477cb8666ecc6a",
+    "full-asr.json": "9c4c20a5cfd11ca832a9e3513c8ece4d654d45217cf4596e691f9b2a214e056a",
+    "speech-review.json": "6ec6ddd473276c09349f2c6ab0601a3d0f0ca939a34f6d02f9ee1a9402dd4adf",
+    "caption-merge-repair.json": "365fa3600edb0ebc9ceac74677e09f1c83838e0012c45cbc61a7549e3d247d4e",
+    "final-factual-speech-review.json": "0f00c8c4adea23350059fa6befcb3dd833a2b5ebd86c7e7ab5358f126cf0e18b",
+    "closing-native-source-review.json": "93d133c88ec3fa927038c8c66c228dd988af9d5dce95fe5e1ee31bcdadd1feb2",
+    "final-music-source-review.json": "8e1303b16b4c6c6b67a465c346caf2ce633148448d0e3bb9db3e30b3c0ca3e8c",
+    "focused-mixed-contexts.json": "1b09878dd8541b0952e9464872c48244c0c057a8909c4670479e30a602202c9a",
+    "source-currency-prepublication.json": "00e4661dd1535b4c1ddaf0bce70c9a0985fbb5bcded54301a3d87a4a7ea972c5",
+    "signal-screen.log": "878988061e38f2c141b9ade786b2048f7f7420ac9931ca82cfa17165058d577a",
+    "release-audio-verification.json": "8dbb504cd3394415cb12ae161a95cfc303d70a40b0d2a23db66a2086f4479c93",
+    "public-full-audio-verification.json": "27e48a08e6f07ba586a9210ec85b9cf6b9f92af954a1be2608628b21ea8d9a8b",
+    "local-publication-preservation-review.json": "fa081b8e27754c4a25092e16d017963f5d2510e60e8d3ed3f4ace552d1ac5e2e"
+  },
+  "next_episode_actions": [
+    "Find a reported choice and a genuine change before filling out the middle; let those discoveries create the questions and keep one earned ending.",
+    "Measure the representative performance before full generation and budget enough original reporting for the actual pace. Do not restore repeated explanations or pad silence when an edited draft becomes short.",
+    "Check every core-to-core and cross-request handoff against uncut sources. Provider voice-segment boundaries can split onsets or include neighboring context; preserve complete native words, quiet and an exact correction hash chain.",
+    "Compose broad music movement around actual speech and source dynamics. Measure clear-space lifts and deliberate exits; solo-intro audibility and source-quiet windows need local judgment rather than a global gain increment.",
+    "Screen caption fragments early as well as complete text. Keep completed requests, corrected alignment and evidence protected; perform storage and write/read checks before paid work.",
+    "Rotate the next actual guest away from Sarah, keeping Chris and the permanent retirement rule. Seek actual listener feedback for naturalness, tone and consequential pronunciations."
+  ],
+  "publication_stage": "prepared",
+  "delivery_checks_remaining": [
+    "Deploy reviewed app metadata and captions",
+    "Verify public app bytes and fresh native Listen playback"
+  ],
+  "date": "2026-12-11",
+  "episode_id": "2026-12-11-before-the-cash-disappears",
+  "guest": "Sarah",
+  "guest_voice_id": "EXAVITQu4vr4xnSDxMaL",
+  "revision": 1,
+  "audio_hosting_verification": {
+    "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-11/today-in-chile-2026-12-11.mp3",
+    "tag": "today-in-chile-2026-12-11",
+    "asset_id": 865741144,
+    "bytes": 18964515,
+    "digest": "sha256:fd29c76df251e8c1b6592a3a999266857c3c36fa86babbebc9aa002587b5897e",
+    "range_status": 206,
+    "content_type": "application/octet-stream"
+  }
+}
