@@ -28,7 +28,7 @@
     "captions": "All229 caption cues cover all73 ordered turns with complete text, correct voice labels and positive bounded timings. Six isolated trailing words were merged into preceding same-speaker cues, preserving text and endpoints. The initial caption findings and original file remain; no audio changed for this repair.",
     "technical": "Actual encoded runtime948.089229seconds,44.1kHz stereo160kbps. Full native decode passes; measured−16.4LUFS,3.7LU loudness range and−1.7dBFS truepeak. Mixer warnings0. These measures establish technical properties, not production taste.",
     "transport": "Thirteen distinct bounded contextual streaming requests completed. The already verified representative was reused during the twelve remaining calls; all current payload/audio/metadata hashes, voice/input coverage and native crops pass. No billing amount is inferred, no credentials exported and no new account permission requested.",
-    "publication": "Reviewed MP3 uploaded to the dated Release; GitHub asset digest and size, public HTTP206 seeking and an independent full public download match the approved master. App metadata and captions are prepared. Deployment and native live playback remain to be checked."
+    "publication": "Publication commit3a0fb48473a94f1d31bf9e820267f0a6af9f9bcd deployed successfully in Pages run48803353354. Canonical public app, library and captions are byte-identical to reviewed files; full public audio matches the approved master and supports HTTP206 seeking. A fresh native Listen tab shows the correct episode and cast, advances playback, seeks by chapter and restores progress after reload. Transcript and credits open correctly. The verified tab is paused at0:00; earlier library entries and app code remain unchanged."
   },
   "evidence_sha256": {
     "fact-review.json": "5a11734733efe5a185379362c1e23e832a6130cc20a6cd0c160690fe40391771",
@@ -48,7 +48,10 @@
     "signal-screen.log": "878988061e38f2c141b9ade786b2048f7f7420ac9931ca82cfa17165058d577a",
     "release-audio-verification.json": "8dbb504cd3394415cb12ae161a95cfc303d70a40b0d2a23db66a2086f4479c93",
     "public-full-audio-verification.json": "27e48a08e6f07ba586a9210ec85b9cf6b9f92af954a1be2608628b21ea8d9a8b",
-    "local-publication-preservation-review.json": "fa081b8e27754c4a25092e16d017963f5d2510e60e8d3ed3f4ace552d1ac5e2e"
+    "local-publication-preservation-review.json": "fa081b8e27754c4a25092e16d017963f5d2510e60e8d3ed3f4ace552d1ac5e2e",
+    "native-live-verification.json": "76205d7d7d7c4559a06a0b332f8afcec5518cee56166f059c5c30f09d4fb7c24",
+    "public-app-http-verification.json": "67552ca6230594534b189ce631a9c1b57abfe12545ea8855a34037cbc1aef804",
+    "publication-ci-verification.json": "d1cf63b88d4eaadcb33a3fe410c02245a3aa9c2ba2bb200e497a1c2f1be558df"
   },
   "next_episode_actions": [
     "Find a reported choice and a genuine change before filling out the middle; let those discoveries create the questions and keep one earned ending.",
@@ -58,11 +61,8 @@
     "Screen caption fragments early as well as complete text. Keep completed requests, corrected alignment and evidence protected; perform storage and write/read checks before paid work.",
     "Rotate the next actual guest away from Sarah, keeping Chris and the permanent retirement rule. Seek actual listener feedback for naturalness, tone and consequential pronunciations."
   ],
-  "publication_stage": "prepared",
-  "delivery_checks_remaining": [
-    "Deploy reviewed app metadata and captions",
-    "Verify public app bytes and fresh native Listen playback"
-  ],
+  "publication_stage": "verified_live",
+  "delivery_checks_remaining": [],
   "date": "2026-12-11",
   "episode_id": "2026-12-11-before-the-cash-disappears",
   "guest": "Sarah",
@@ -76,5 +76,25 @@
     "digest": "sha256:fd29c76df251e8c1b6592a3a999266857c3c36fa86babbebc9aa002587b5897e",
     "range_status": 206,
     "content_type": "application/octet-stream"
+  },
+  "live_verification": {
+    "verified_at_utc": "2026-12-11T14:34:31.452Z",
+    "url": "https://neal-jpg.github.io/chile-news/#listen",
+    "publication_commit": "3a0fb48473a94f1d31bf9e820267f0a6af9f9bcd",
+    "pages_run_id": 48803353354,
+    "pages_conclusion": "success",
+    "public_app_bytes_match": true,
+    "public_library_bytes_match": true,
+    "public_captions_bytes_match": true,
+    "full_public_audio_bytes_match": true,
+    "http_range_status": 206,
+    "native_playback_advanced": true,
+    "native_chapter_seek_verified": true,
+    "native_reload_resume_verified": true,
+    "transcript_turns": 73,
+    "reporting_links": 20,
+    "license_links": 1,
+    "left_paused_at_seconds": 0,
+    "subjective_audio_quality_claimed": false
   }
 }
