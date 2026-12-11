@@ -40,9 +40,16 @@
     "clarity-boundary-clearance.json": "a8060c721e1b15d94501d199b73c3dc7239bcb7d12860f7de384ee677ae33adc",
     "live-browser-verification.json": "b89796942d14512a25f7bb6dd46092a277aee588894c7ae129c026f67a0031c9",
     "live-http-verification.json": "07aa17bfcdef14559368f8848e6bcb8f43b031a210a87ebf07124b308e24da28",
-    "publication-preservation-check.json": "247bff023878407fcededa62d56dddb578cd51dc6ecec58b22893d4230dbfe9b"
+    "publication-preservation-check.json": "247bff023878407fcededa62d56dddb578cd51dc6ecec58b22893d4230dbfe9b",
+    "evening-http-verification.json": "b54a04b62bcbf5cef867b18ee2d96c7b122b5db3790acc9b70fc3b46b5d85720",
+    "evening-browser-verification.json": "974a2a692a08f1e77c352e58e9d392521dd134bd371625dd3a0c4f5faefc604e",
+    "evening-craft-review.json": "fdd70df9964d7ffbefff50b6a612a3fee50311c82f9e6ee096b46c204ded6e70",
+    "evening-source-currency.json": "fa2f8ef1209e5b86a5cf845c63c7b0b45b5a0098768d16018c0a44755d1ff125"
   },
   "next_episode_actions": [
+    "Match each host question to what its answer can establish; use017–020 as the check for an all-arrivals comprehension question answered only by observed arrangements.",
+    "Place context where a reported action needs it; use scale1–026 as the check for background that delays the practical problem without changing an inference.",
+    "Read the guest alone and remove redundant sourcing-method caveats or denials of unstated claims; EFE4 and AFP4 are the examples. Keep material dates, uncertainty and conditional outcomes once.",
     "Find reported choices and the first concrete consequence before writing a long middle; let each discovery create the next question and keep one ending.",
     "Use observed contextual voice pacing to budget enough substantive reporting before full generation; measure the actual performed runtime and preserve unchanged performances through revisions.",
     "Check native core-to-core and core-to-context boundaries against both adjacent clips; correct boundary-word times without zero-clamping or regenerating valid speech.",
@@ -174,5 +181,163 @@
       }
     ],
     "changes_made": false
+  },
+  "evening_review": {
+    "automation_id": "today-in-chile-evening-review",
+    "trigger_utc": "2026-12-11T00:02:24.290Z",
+    "first_clock_check_utc": "2026-12-11T00:02:28Z",
+    "recorded_at_utc": "2026-12-11T00:08:20.795266+00:00",
+    "mode": "Bounded on-time evening review. Trigger, observed clocks and later checks are recorded separately; no exact21:00 observation or continuous listening is claimed.",
+    "new_user_feedback": false,
+    "latest_episode_id": "2026-12-10-who-runs-the-line",
+    "audio_and_episode_publication_unchanged": true,
+    "current_http_verification": {
+      "checked_at_utc": "2026-12-11T00:03:56.662013+00:00",
+      "files": [
+        {
+          "path": "index.html",
+          "status": 200,
+          "sha256": "9e222bb4e528ee250654ee82c0bd9192d07b3f43a4039fc3c0baaa8743f63a3d",
+          "matches_local": true
+        },
+        {
+          "path": "podcasts/episodes.json",
+          "status": 200,
+          "sha256": "e6ee5acf17bbc72e43ebc96c855fa7439a902d4280ebdf38ad388520f8ac5733",
+          "matches_local": true
+        },
+        {
+          "path": "podcasts/2026-12-10-who-runs-the-line.vtt",
+          "status": 200,
+          "sha256": "628202def0b228a43d6187adbfd80fba472f28a55f43891f9d81e1a642354133",
+          "matches_local": true
+        }
+      ],
+      "audio_url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-10/today-in-chile-2026-12-10.mp3",
+      "range_checks": [
+        {
+          "requested": "bytes=0-1023",
+          "status": 206,
+          "content_range": "bytes 0-1023/18101429",
+          "bytes": 1024,
+          "matches_local_slice": true
+        },
+        {
+          "requested": "bytes=18068661-18101428",
+          "status": 206,
+          "content_range": "bytes 18068661-18101428/18101429",
+          "bytes": 32768,
+          "matches_local_slice": true
+        }
+      ]
+    },
+    "native_player_review": {
+      "latest_episode_date_title_and_cast_visible": true,
+      "chapters": 6,
+      "transcript_turns_visible": 71,
+      "source_links_visible": 22,
+      "duration_seconds": 904.94102,
+      "fresh_and_refreshed_playback_advanced": true,
+      "ready_state": 4,
+      "media_error_code": null,
+      "final_player_paused": true,
+      "session_observation": "An older document displayed an unable-to-play state. A fresh player and the reloaded older document both played and advanced normally. The cause was not established; no persistent publication failure was verified.",
+      "seeking_scope": "Fresh HTTP206 start/end ranges match reviewed local bytes. Native chapter seeking was verified at publication earlier today. Tonight's scrubber-key attempt lost focus and is not counted as a new native seek.",
+      "subjective_listening_performed": false
+    },
+    "source_currency": {
+      "material_correction_verified": false,
+      "scope": "Bounded original-source rechecks and later reporting triage. No verified contradiction requiring an archival correction; no claim that current services are unchanged or that no later development exists.",
+      "actual_source_check_clocks_utc": [
+        "2026-12-11 00:03:32 UTC",
+        "2026-12-11 00:06:02 UTC"
+      ],
+      "access_limits": "Original passages were re-accessed. Later authored articles were read through indexed bodies when direct opens failed; recordings were not auditioned. No fresh official operational order or individual outcome was verified.",
+      "action": "Preserve explicitly dated audio. Verify any later operational report independently before using it; retain shared source budgets and do not append new factual summaries to tight-budget notes.",
+      "checked_source_urls": [
+        "https://www.t13.cl/amp/noticia/nacional/consulado-movil-venezuela-cerro-casi-cuatro-horas-antes-cerca-cuatro-mil-person-9-12-2026",
+        "https://www.theclinic.cl/2026/12/09/numeros-en-los-brazos-coordinadores-de-fila-y-turnos-para-ir-al-bano-como-los-propios-venezolanos-pusieron-orden-en-el-consulado-movil/",
+        "https://www.emol.com/noticias/Nacional/2026/12/09/1219451/bellolio-consulado-movil-venezuela-providencia.html",
+        "https://cooperativa.cl/noticias/pais/relaciones-exteriores/venezuela/asociacion-venezolana-en-chile-la-salida-del-pais-no-pasa-por-tener/2026-12-10/092835.html",
+        "https://www.soychile.cl/Santiago/Sociedad/2026/12/10/975762/consulado-movil-venezolano-aglomeraciones-problemas.html"
+      ]
+    },
+    "what_worked": [
+      "The opening reaches a current consequence before background, addressing the delayed-consequence pattern in the preceding review.",
+      "Several host follow-ups test an inference rather than invite another thesis; the closing callback follows new reporting and retains one qualified ending.",
+      "Current-master evidence verifies the intended developed beds, deliberate exits and lifts in existing native spaces. Source windows and encoded measurements match; this establishes timing and continuity, not musical taste.",
+      "Validated audio and alignment were preserved through targeted repairs. Current release metadata, public files and seek ranges remain consistent with reviewed artifacts."
+    ],
+    "remaining_craft_issues": [
+      {
+        "turns": [
+          "dec10-en-017",
+          "dec10-en-018",
+          "dec10-en-019",
+          "dec10-en-020"
+        ],
+        "seconds": [
+          174.804,
+          221.984
+        ],
+        "finding": "The host asks for broader knowledge than the following observer account establishes. Narrow the question to available evidence, then let the reported discrepancy create the next question."
+      },
+      {
+        "turns": [
+          "dec10-en-scale-1",
+          "dec10-en-scale-2",
+          "dec10-en-025",
+          "dec10-en-026"
+        ],
+        "seconds": [
+          343.218,
+          404.918
+        ],
+        "finding": "A chain of scale and institutional context interrupts the practical problem. Keep the context that changes the current inference and place it at that need."
+      },
+      {
+        "turns": [
+          "dec10-en-efe-4",
+          "dec10-en-afp-4"
+        ],
+        "seconds": [
+          [
+            287.524,
+            313.358
+          ],
+          [
+            620.366,
+            639.8
+          ]
+        ],
+        "finding": "Attribution and conditional language already do some work that subsequent explanatory caveats repeat. Remove redundant method explanations while retaining consequential scope limits."
+      }
+    ],
+    "voice_music_and_pacing_limits": "No new subjective audition, pronunciation certificate, listener metrics or human feedback. Keep approved voice settings and the accepted palette; this review does not justify another render, a mix change or a cue/answer/silence quota.",
+    "focused_reference_review": {
+      "url": "https://transom.org/2017/lessons-learned-making-daily/",
+      "passage": "Odds And Ends",
+      "application": "Reread the first-person warnings about contrived scripted exchanges and burdensome explanation, then applied them to the identified host/guest passages. Reporting and decisions should supply movement and emotional information. No copied recording, voice, theme or signature language.",
+      "completed_hour_study_repeated": false
+    },
+    "production_failure_learning": {
+      "observed_today": "Insufficient disk space caused failed writes and interrupted production earlier today. The initial technical preflight did not record volume capacity.",
+      "current_state": "Actual evening check shows available headroom and successful receipt writes; the earlier shortage is not treated as current.",
+      "implemented_change": "Added a pre-paid-generation storage and write/read preflight to podcasts/README.md. Stop dispatching on failed writes or inadequate headroom, preserve validated outputs and resume from them after recovery.",
+      "no_automatic_cleanup_performed": true
+    },
+    "next_run_actions": [
+      "Match each host question to what its answer can establish; use017–020 as the check for an all-arrivals comprehension question answered only by observed arrangements.",
+      "Place context where a reported action needs it; use scale1–026 as the check for background that delays the practical problem without changing an inference.",
+      "Read the guest alone and remove redundant sourcing-method caveats or denials of unstated claims; EFE4 and AFP4 are the examples. Keep material dates, uncertainty and conditional outcomes once.",
+      "Before paid generation, follow the new space and write/read preflight. Recheck during a tight-capacity run; retain recordings, requests and reviewed alignment.",
+      "Use the representative contextual performance to budget enough reported substance before full generation, leaving room for necessary cuts without padding or time stretching.",
+      "Check native boundaries and caption fragments early. Treat ASR flags as prompts to compare the same mixed passage, uncut recording and adjacent crops before paying for a retake.",
+      "Rotate the next actual guest away from Roger; keep Chris and the permanent retirement rule. Preserve voice and music parameters pending actual performance evidence or new listener feedback."
+    ],
+    "new_voice_or_music_generation_calls": 0,
+    "application_code_or_audio_changed": false,
+    "optional_tooling_work_performed": false,
+    "notification_decision": "Notify the concrete storage/write preflight improvement; no new user action or publication correction required."
   }
 }

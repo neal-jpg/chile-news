@@ -30,6 +30,14 @@ silently fall back to Matilda, a stiff voice, or unsuitable music.
 
 ## Daily editorial and audio workflow
 
+Before the first paid request, record available space on the project volume and
+confirm it covers the expected raw responses, decoded clips, masters and retained
+review evidence. Write and re-read a small run receipt. Recheck if headroom becomes
+tight. If space is insufficient or a write fails, stop dispatching paid requests
+and preserve validated caches, recordings, requests and reviewed alignment. Resume
+from validated outputs after space is available; remove only identified disposable
+caches when cleanup is needed.
+
 1. Research the day’s most important Chilean story from current, attributable
    sources. Frame it for an American living in Chile. Build one story with human
    stakes, discoveries and complications, rather than a list of facts.
