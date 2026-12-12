@@ -2,6 +2,444 @@
   "show": "Today in Chile",
   "episodes": [
     {
+      "id": "2026-12-12-the-work-after-the-visit",
+      "title": "The Work After the Visit",
+      "date": "2026-12-12",
+      "revision": 1,
+      "language": "en",
+      "duration_seconds": 903.152041,
+      "audio": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-12/today-in-chile-2026-12-12.mp3",
+      "description": "Chris and Eric follow a reconstruction promise in Lirquén.",
+      "host": "Chris",
+      "host_voice_id": "iP95p4xoKVk53GoZ742B",
+      "guest": "Eric",
+      "guest_voice_id": "cjVigY5qzO86Huf0OWal",
+      "chapters": [
+        {
+          "title": "The message back home",
+          "segment_id": "dec12-en-001",
+          "start": 0,
+          "end": 113.06
+        },
+        {
+          "title": "A neighbor’s warning",
+          "segment_id": "dec12-en-safety-1",
+          "start": 113.06,
+          "end": 216.524
+        },
+        {
+          "title": "Choosing a neighborhood",
+          "segment_id": "dec12-en-016",
+          "start": 216.524,
+          "end": 570.1040416666666
+        },
+        {
+          "title": "A different way to build",
+          "segment_id": "dec12-en-032",
+          "start": 570.1040416666666,
+          "end": 663.9640416666666
+        },
+        {
+          "title": "The work already paid for",
+          "segment_id": "dec12-en-040",
+          "start": 663.9640416666666,
+          "end": 840.4620416666666
+        },
+        {
+          "title": "After the visit",
+          "segment_id": "dec12-en-054",
+          "start": 840.4620416666666,
+          "end": 903.1520416666666
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Chris",
+          "text": "I'm Chris. This is Today in Chile.",
+          "start": 3.5
+        },
+        {
+          "speaker": "Chris",
+          "text": "Yesterday, Alexandra Acuña left a meeting with Chile's new housing minister ready to reassure her neighbors: reconstruction would continue. They're in Lirquén, where January's fires left homes uninhabitable. Almost a year later, a different minister is asking people to trust the next steps. What survives when the person making the promise changes? It's Saturday, December twelfth. Eric joins me.",
+          "start": 7.27
+        },
+        {
+          "speaker": "Chris",
+          "text": "Eric, good morning.",
+          "start": 33.82
+        },
+        {
+          "speaker": "Eric",
+          "text": "Morning, Chris. Good to be with you.",
+          "start": 35.08
+        },
+        {
+          "speaker": "Chris",
+          "text": "Thanks for making the time.",
+          "start": 37.42
+        },
+        {
+          "speaker": "Chris",
+          "text": "Alexandra's going back to her neighbors with that message. What did she hear?",
+          "start": 39.120000000000005
+        },
+        {
+          "speaker": "Eric",
+          "text": "Guillermo Rolando told the people he met in Penco that the government's commitments would continue. This was his first regional visit as housing minister. Acuña leads the Ríos de Chile neighborhood association.",
+          "start": 43.540000000000006
+        },
+        {
+          "speaker": "Chris",
+          "text": "Did everyone come away reassured?",
+          "start": 55.56
+        },
+        {
+          "speaker": "Eric",
+          "text": "No. In today's Diario Concepción report, Pamela Beltrán, a leader of the Lonquimay committee, welcomes getting answers but is much more cautious about deadlines. She wants concrete dates. The report describes demolition dates that had already moved, from late October or early November into December. So these women can hear the same announcement and attach different weight to it. Acuña wants the promised date kept, too.",
+          "start": 57.7
+        },
+        {
+          "speaker": "Chris",
+          "text": "Before this visit, what were they worried the change of minister would undo?",
+          "start": 84.4
+        },
+        {
+          "speaker": "Eric",
+          "text": "In an interview published yesterday before the meeting, Acuña told Diario Concepción that trust had to be established again. She remembered Rolando from his connection with a children's foundation that had worked with the neighborhood. Her request was for closeness: contact with the new minister, as well as continuity in the work. She wasn't meeting an entirely unknown name. She was waiting to see how that connection would work now.",
+          "start": 88.88000000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "What has being a neighborhood representative meant for her through this year?",
+          "start": 113.06
+        },
+        {
+          "speaker": "Eric",
+          "text": "She described one moment to Diario Concepción in September, looking back at January's fire. She said she'd sent an audio message to the neighborhood group telling people to evacuate immediately rather than wait for the official phone alert. She also described neighbors calling out and knocking on doors to warn one another. The paper also asked a regional emergency official, Margarita Friz, about the role of those phone alerts. Friz said they complement local information and evacuation actions, including warnings on the ground.",
+          "start": 116.92
+        },
+        {
+          "speaker": "Chris",
+          "text": "So the message from a neighbor was part of how people got a warning.",
+          "start": 147.18
+        },
+        {
+          "speaker": "Eric",
+          "text": "In Acuña's account, yes. Friz also described accessibility gaps found in regional evacuation drills, especially for people with reduced mobility trying to reach tsunami safety areas. That's a different hazard, but it puts the physical layout of a neighborhood into the discussion, alongside who receives a message and who can act on it.",
+          "start": 150.96
+        },
+        {
+          "speaker": "Chris",
+          "text": "What had the state committed to before this minister arrived?",
+          "start": 171.404
+        },
+        {
+          "speaker": "Eric",
+          "text": "In February, the Housing Ministry announced a resolution making resources available for Ríos de Chile: demolition, reconstruction and support for families. That came under Carlos Montes, before Iván Poduje and now Rolando. The regional housing secretary described an opportunity to rebuild to current social-housing standards, with better public space. Other officials described emergency homes and recovery support alongside the longer reconstruction. Those were different kinds of help for different stages of the wait. The announcement already linked the replacement neighborhood to the immediate needs of people who couldn't live there. Yesterday's new minister was taking over an undertaking that had been moving across administrations for months.",
+          "start": 175.064
+        },
+        {
+          "speaker": "Chris",
+          "text": "And before the demolition started, what was Alexandra saying about that undertaking?",
+          "start": 216.524
+        },
+        {
+          "speaker": "Eric",
+          "text": "She was prepared for a complicated project. In an April TVU interview, she talked about demolition, a soil study and checking the housing requirements: it had to happen step by step. But the government's reconstruction package also included proposed changes far beyond the burned neighborhoods. Acuña objected to the possibility of other people losing education benefits as part of funding reconstruction. She raised the position of people who wanted to study after thirty. That was the proposal she was responding to in April.",
+          "start": 221.344
+        },
+        {
+          "speaker": "Chris",
+          "text": "She could want the rebuilding to move and still challenge how it was being offered.",
+          "start": 252.60399999999998
+        },
+        {
+          "speaker": "Eric",
+          "text": "Yes. She said she didn't like taking something from people outside the emergency to pay for reconstruction that her community was owed. She also described the ambition of changing an entire neighborhood. Her support for that work didn't mean accepting every other proposal attached to it.",
+          "start": 257.424
+        },
+        {
+          "speaker": "Eric",
+          "text": "When demolition began on April fifteenth, the ministry described a replacement project that would be larger than the old complex. It was acquiring more land. Poduje said the design should include houses and apartments, room for households who'd been living with others, two accesses and a surrounding street. He was then projecting construction in June. Acuña described the occasion as painful because neighbors had died. She hoped it could close a painful cycle and open a beginning. The mayor spoke of birthdays, births and family history associated with the buildings being taken down. These were their words at the demolition launch, alongside the promise of what would replace the place.",
+          "start": 274.584
+        },
+        {
+          "speaker": "Chris",
+          "text": "Who were those extra households the project was supposed to include?",
+          "start": 314.54102083333333
+        },
+        {
+          "speaker": "Eric",
+          "text": "The ministry called them allegados: households who had been living with others. Its April plan made room for them alongside former owners. That expansion was one reason Poduje gave for acquiring more land. It meant the proposal would have to accommodate people beyond the households that owned the old apartments.",
+          "start": 318.3610208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "By May, what could they actually see?",
+          "start": 335.9410208333333
+        },
+        {
+          "speaker": "Eric",
+          "text": "The ministry reported that demolition of the forty-nine affected blocks was complete. Removing debris and old foundations, and preparing the site, were continuing. It also presented a preliminary design. There would be two evacuation routes, including access from the main road, and a fire-mitigation park with wetter areas intended to help protect the neighborhood. Public spaces and community facilities were part of the plan. Acuña said seeing a more grounded project gave her hope. Berta Melgarejo, another resident, valued the repeated visits and being heard. At that stage, the project they were reacting to was still a plan, but the cleared blocks were a physical change. The same representative who'd described the pain of demolition could now look at a drawing of what might follow it.",
+          "start": 338.7210208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "You mentioned land acquisition was still under way. Weren't these already people's homes?",
+          "start": 383.14302083333325
+        },
+        {
+          "speaker": "Eric",
+          "text": "The formal record describes a condominium with seven hundred and twenty units. Most were destroyed; the remaining units were also deemed uninhabitable because the site's services and functioning had collapsed. Rebuilding as a redesigned neighborhood required work on the land as well as the buildings. An official decree published in April approved an expropriation programme for Ríos de Chile. Each particular expropriation resolution still had to identify the property and its apparent owner. That is the distinction in the actual document: a programme and the individual property resolutions. It helps explain why a later announcement can still refer to land paperwork after a project is under way.",
+          "start": 388.45302083333326
+        },
+        {
+          "speaker": "Chris",
+          "text": "How did the residents get to choose what would replace their old neighborhood?",
+          "start": 428.62702083333323
+        },
+        {
+          "speaker": "Eric",
+          "text": "In July, property-owner families voted on proposals. They voted on July twelfth at Penco's municipal gym, with a public count. They chose the proposal from Credy Hogar and the builder Vanrom. Acuña said the families had chosen consciously, according to their preferences. She contrasted their old thirty-six-square-meter homes, without green space or evacuation routes, with what the selected project offered. She wanted the minister to keep accompanying them and to oversee the construction quality. Having a say in the choice hadn't ended the need for someone to check what would be built.",
+          "start": 432.54702083333325
+        },
+        {
+          "speaker": "Chris",
+          "text": "The evacuation routes weren't just a design detail to her.",
+          "start": 465.93702083333324
+        },
+        {
+          "speaker": "Eric",
+          "text": "No. They were part of the change she welcomed. The selected proposal included wider streets, public space and different escape arrangements. It then went into technical and engineering work. The families had made a choice about the neighborhood they wanted to return to. At that point, the mayor hoped the first phase of apartments would be ready in twenty twenty-eight. Later phases would take longer.",
+          "start": 469.4670208333332
+        },
+        {
+          "speaker": "Chris",
+          "text": "Why was another construction date still difficult for some neighbors to believe?",
+          "start": 491.81702083333323
+        },
+        {
+          "speaker": "Eric",
+          "text": "In November, a Canal Nine and Radio Bío Bío report followed residents of Vipla and GeoChile waiting for demolition. These are separate projects from Ríos de Chile. Blanca Valenzuela, the GeoChile neighborhood president, wanted a second deadline with more certainty after a commitment for late October or early November had slipped. At that point, site installation was reported at Vipla, not across all the sites. Carlos Riffo, the acting regional housing-service director, attributed the delay to administrative processes and adjustments with the company over the work. He was projecting a start from mid-December. So a date was arriving with an explanation of why the previous one hadn't held. For Valenzuela, the request was for a date she could rely on, rather than just a replacement for the old one.",
+          "start": 496.47702083333326
+        },
+        {
+          "speaker": "Chris",
+          "text": "Will Rolando keep up the same kind of personal contact?",
+          "start": 543.1370208333333
+        },
+        {
+          "speaker": "Eric",
+          "text": "Not exactly the same schedule. In today's Diario Concepción report, he says he intends to return with some frequency, but doesn't commit to the every-fifteen-days rhythm of Poduje's visits. He has all sixteen regions to visit and his team to finish putting together. He says this won't be his first and last visit. He's promising continued contact, while leaving the frequency open.",
+          "start": 546.4770208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "We've been talking about a neighborhood project. Were other families able to take a different route?",
+          "start": 570.1040416666666
+        },
+        {
+          "speaker": "Eric",
+          "text": "Some chose to build themselves. One of the clearest accounts of why comes from a Sabes report in March. Fernando Sánchez, in Vipla, said emergency housing didn't meet the needs of his son, who uses a wheelchair. He chose self-construction to create a home with the access his family needed. The report described them living in a tent on their land while work went on. Fernando had initially intended to stay there alone, looking after the site and construction. His wife and son chose to remain with him.",
+          "start": 575.0340416666666
+        },
+        {
+          "speaker": "Chris",
+          "text": "How did they pay for that choice?",
+          "start": 603.7640416666666
+        },
+        {
+          "speaker": "Eric",
+          "text": "Sabes reported that the family had chosen the emergency electronic-wallet support and were buying materials with his work and their own borrowing. He described water getting underneath the tarpaulin. At that time, he hoped the permanent house would be ready in weeks.",
+          "start": 605.9040416666666
+        },
+        {
+          "speaker": "Chris",
+          "text": "What happened when people had already started building before the technical review?",
+          "start": 620.5440416666665
+        },
+        {
+          "speaker": "Eric",
+          "text": "A May report in Diario Concepción followed Jorge Burdiles Pedreros. He said inspectors from Serviu, the regional housing service, and the sponsoring entity had already visited. They wanted changes, including closer structural spacing and insulation. He was still missing electrical work and cladding, and said he didn't have the money to finish. He'd built something, an inspection had identified changes, and the work couldn't simply stop at a list of instructions. He needed the subsidy to pay for the next stage. He also reported small window leaks from the first rains. A house could be standing while the work that made it ready for winter was still incomplete.",
+          "start": 624.9040416666666
+        },
+        {
+          "speaker": "Chris",
+          "text": "What was the regional housing service asking people who'd built themselves to do?",
+          "start": 663.9640416666666
+        },
+        {
+          "speaker": "Eric",
+          "text": "In June, the regional housing secretary, Luis Anselmo Villagra, described assisted self-construction as a new ministry approach. For homes already started, a sponsoring entity would check habitability and standards, especially structural stability and fire protection. For families not yet building, it would develop a project, while the family chose who would do the work. He described payment after certification and recognition of investment already made. The family could bring its own work into that process, but the technical review still mattered.",
+          "start": 668.2740416666666
+        },
+        {
+          "speaker": "Chris",
+          "text": "And the people who'd already spent their money?",
+          "start": 700.6540416666666
+        },
+        {
+          "speaker": "Eric",
+          "text": "In that same June reporting, community representative Alejandro Riffo said people didn't know whether they'd have to undo what they'd built. Serviu answered that it would be flexible, while still requiring homes to be without risks.",
+          "start": 703.4240416666665
+        },
+        {
+          "speaker": "Chris",
+          "text": "How were families covering the cost while those questions were unresolved?",
+          "start": 717.4940416666666
+        },
+        {
+          "speaker": "Eric",
+          "text": "An earlier Resumen account, framed five months after the fires, followed Belén Molinen on Cerro Rahue. She said the first emergency-wallet payment had gone on tents, covers, sleeping bags and mattresses. The next two helped begin construction. She described raising money through contributions, raffles and borrowing, including two loans her father had taken. She put the family's spending at around ten million pesos. They were staying in a house donated by the musician Pailita while continuing their own rebuilding. That gave them shelter, but the other work and the financing continued.",
+          "start": 721.8740416666666
+        },
+        {
+          "speaker": "Chris",
+          "text": "Did getting a roof make it possible to stop worrying about the permanent house?",
+          "start": 756.1340416666666
+        },
+        {
+          "speaker": "Eric",
+          "text": "It helped without settling every need. A June Diario Concepción field report found Elizabeth Salazar in a TECHO house after she'd been living in a tent with grandchildren. She praised its warmth. But she also said the permanent models she knew were too small for her seven-person household. She wanted more room or a way to expand. The same report described Carlos Dinamarca finishing a panel house obtained through his wife's church contacts. He said state emergency help had paid for cladding and floors; he reported being warm and having no trouble with rain. These were real improvements people could describe. Elizabeth's relief at a warm roof could sit alongside a new question about whether a future house would fit the people who needed to live in it.",
+          "start": 760.7340416666666
+        },
+        {
+          "speaker": "Chris",
+          "text": "What are the families building themselves asking the new minister to get moving?",
+          "start": 804.2180416666666
+        },
+        {
+          "speaker": "Eric",
+          "text": "Before yesterday's visit, Martina Fuentes, the Villa Miramar neighborhood president, told Diario Concepción that some people were still waiting for housing grants and others had problems with their disaster-registry records, holding up resources for assisted self-construction. She wanted the new minister to have a chance. But she also said the communities could mobilize if commitments didn't advance. Those were the problems she was bringing into this change of minister: getting specific families through the remaining steps, alongside the big projects and their dates.",
+          "start": 808.7680416666666
+        },
+        {
+          "speaker": "Chris",
+          "text": "What can Rolando point to after taking over?",
+          "start": 840.4620416666666
+        },
+        {
+          "speaker": "Eric",
+          "text": "The ministry says more than a thousand homes have been started across the reconstruction, less than a year after the fires. That's a regional figure for starts. At Ríos de Chile, the immediate commitment is still to get the next stage moving.",
+          "start": 843.3620416666665
+        },
+        {
+          "speaker": "Chris",
+          "text": "What is the next commitment for that neighborhood?",
+          "start": 857.0620416666666
+        },
+        {
+          "speaker": "Eric",
+          "text": "Sabes reports that the first stone at Ríos de Chile is projected for the last week of December, with an expropriation step expected before it. Further demolition at the other complexes is also projected for December.",
+          "start": 859.7220416666665
+        },
+        {
+          "speaker": "Chris",
+          "text": "And what is Alexandra asking for after taking the message back?",
+          "start": 872.0620416666666
+        },
+        {
+          "speaker": "Eric",
+          "text": "Today's Diario Concepción report says Acuña left calmer and would tell her neighbors that reconstruction continues. But she also wants the promised date kept.",
+          "start": 875.8720416666665
+        },
+        {
+          "speaker": "Chris",
+          "text": "Eric, thank you.",
+          "start": 886.1220416666665
+        },
+        {
+          "speaker": "Eric",
+          "text": "Thank you, Chris.",
+          "start": 888.0620416666666
+        },
+        {
+          "speaker": "Chris",
+          "text": "This is Today in Chile. I'm Chris. Our reporting and music credits are in Listen. Thanks for being here.",
+          "start": 889.5120416666666
+        }
+      ],
+      "sources": [
+        {
+          "title": "Residents after the visit",
+          "url": "https://www.diarioconcepcion.cl/politica/2026/12/12/reconstruccion-lirquen-vipla-rios-chile-ministro-rolando.html"
+        },
+        {
+          "title": "Prospective project milestones",
+          "url": "https://sabes.cl/2026/12/11/ministro-de-vivienda-compromete-inicio-de-obras-en-rios-de-chile-en-lirquen-para-diciembre/"
+        },
+        {
+          "title": "Ministry visit and progress statement",
+          "url": "https://www.minvu.gob.cl/noticia/ministro-rolando-encabeza-primera-visita-a-biobio-con-foco-en-reconstruccion-y-ratifica-que-los-compromisos-institucionales-se-mantienen/"
+        },
+        {
+          "title": "Demolition launch, April",
+          "url": "https://www.minvu.gob.cl/noticia/ministro-poduje-encabeza-inicio-de-demolicion-de-rios-de-chile-y-anuncia-proyecto-de-reconstruccion-para-850-familias/"
+        },
+        {
+          "title": "Owners choose a proposal, July",
+          "url": "https://www.minvu.gob.cl/noticia/ministro-poduje-anuncia-detalles-del-proyecto-elegido-por-las-familias-de-rios-de-chile-para-su-nuevo-conjunto-habitacional/"
+        },
+        {
+          "title": "Expropriation programme, April",
+          "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/14/44424/01/2794534.pdf"
+        },
+        {
+          "title": "Site preparation, May",
+          "url": "https://www.minvu.gob.cl/noticia/reconstruccion-ministro-poduje-presento-avance-de-rios-de-chile-y-acelera-plazos-para-iniciar-obras-este-ano/"
+        },
+        {
+          "title": "Funding announcement, February",
+          "url": "https://www.minvu.gob.cl/noticia/minvu-ratifica-asignacion-de-recursos-para-reconstruccion-de-sector-rios-de-chile-en-penco-tras-afectacion-por-incendios-forestales-2/"
+        },
+        {
+          "title": "Earlier delay and response",
+          "url": "https://www.canal9.cl/episodios/2026/11/16/vecinos-de-vipla-y-geochile-en-penco-denuncian-retrasos-en-demolicion-serviu-fija-nueva-fecha-para-diciembre"
+        },
+        {
+          "title": "Residents before the visit",
+          "url": "https://www.diarioconcepcion.cl/politica/2026/12/11/expectativas-nuevo-ministro-minvu-vecinos-lirquen.html"
+        },
+        {
+          "title": "Self-building and inspection, May",
+          "url": "https://www.diarioconcepcion.cl/ciudad/2026/05/07/autoconstrucciones-de-lirquen-enfrentan-nuevas-lluvias-mientras-esperan-evaluacion-del-serviu.html"
+        },
+        {
+          "title": "Household progress, June",
+          "url": "https://www.diarioconcepcion.cl/ciudad/2026/06/10/a-cinco-meses-del-incendio-como-enfrentan-el-invierno-los-damnificados-de-lirquen.html"
+        },
+        {
+          "title": "Assisted construction response, June",
+          "url": "https://www.diarioconcepcion.cl/ciudad/2026/06/04/subsidios-autoconstruccion-y-ep-las-dificultades-que-mantienen-en-incertidumbre-a-familias-de-lirquen.html"
+        },
+        {
+          "title": "Earlier household financing account",
+          "url": "https://resumen.cl/a/173460"
+        },
+        {
+          "title": "Accessible house choice, March",
+          "url": "https://sabes.cl/2026/03/17/familia-de-lirquen-lleva-2-meses-en-una-carpa-mientras-construyen-un-hogar-digno-para-su-hijo-en-silla-de-ruedas"
+        },
+        {
+          "title": "A neighborhood warning and evacuation access",
+          "url": "https://www.diarioconcepcion.cl/ciudad/2026/09/21/preparacion-comunitaria-programas-senapred-personas-mayores.html"
+        },
+        {
+          "title": "A resident’s reconstruction priorities, April",
+          "url": "https://www.tvu.cl/prensa/2026/04/11/dirigentes-de-sectores-damnificados-por-incendios-manifiestan-reparos-por-proyecto-de-reconstruccion-nacional.html"
+        },
+        {
+          "title": "July project horizon",
+          "url": "https://sabes.cl/2026/07/13/vecinos-de-rios-de-chile-eligieron-diseno-para-sus-nuevas-viviendas"
+        },
+        {
+          "title": "Music license terms",
+          "url": "https://help.elements.envato.com/hc/en-us/articles/50430113456793-Envato-AI-Product-Terms/"
+        }
+      ],
+      "credits": "Chris, host, and Eric, guest: ElevenLabs synthetic voices. Original scripted conversation based on linked reporting. No new interview by this show is implied. Original Envato music: Measured Dialogue, Silent Decision Flow and Unspoken Horizons. Incorporated within this episode; raw music is not distributed."
+    },
+    {
       "id": "2026-12-11-before-the-cash-disappears",
       "title": "Before the Cash Disappears",
       "date": "2026-12-11",
