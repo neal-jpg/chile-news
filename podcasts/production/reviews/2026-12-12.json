@@ -28,7 +28,7 @@
     "captions": "All 222 cues cover the 61 ordered turns with exact text, voice labels and positive bounded timings. Eight isolated trailing words were merged into preceding same-speaker cues, preserving words and endpoints. The initial findings and original VTT remain privately retained; this repair changed no audio.",
     "technical": "Actual encoded runtime 903.152041 seconds, 44.1 kHz stereo, 160 kbps. Complete native decode passes; measured −16.4 LUFS, 2.3 LU loudness range and −1.6 dBFS true peak. Mixer warnings: zero. These establish technical properties, not production taste.",
     "transport": "Fourteen distinct bounded contextual streaming requests completed. The verified representative was reused for the remaining thirteen requests. All payload, audio, metadata and native crop receipts pass. There were no failed requests or paid retakes; no billing amount is inferred and no credential was exported.",
-    "publication": "The public Release asset matches the approved master in GitHub digest/size, a complete public download and HTTP 206 Range response. Prepared publication preserves all seven older episode objects and 158 unaffected tracked files; only the two expected tracked files and two new metadata/caption files change. Successful Pages deployment, canonical public app/library/caption bytes and native Listen playback/seek/resume remain required before live delivery."
+    "publication": "Publication commit 03dce0cc50ef5a19046b2961b905e1ffaf65d20f deployed successfully in Pages run 48966456228. Canonical public app, library and captions match reviewed bytes; the full public audio matches the approved master and supports HTTP 206 seeking. A fresh native Listen tab shows the correct episode and cast, advances playback, seeks by chapter, replays and restores progress after reload. All 61 transcript turns and 19 source/credit links open correctly. The verified tab is paused at 0:00. All seven earlier episode objects and 158 unaffected tracked files remain unchanged."
   },
   "evidence_sha256": {
     "fact-review.json": "d1341a3db9dc74dc37991e03ab5aed1a1ea5750186f78cf67e243bb7b24b4a21",
@@ -54,7 +54,10 @@
     "signal-screen.log": "3e99059d077c0657cd7480470f5577e05dda0299d70fee7a186efbe29d0d98ec",
     "release-audio-verification.json": "11ef193411314a6a1e79766389bd2c6804d19b02fb180bc8c3d6ef0a23ca6034",
     "public-full-audio-verification.json": "bb571d5deca0237999f7ab4cccb4066d10b930d9c7d689d43c436c7eb370af80",
-    "local-publication-preservation-review.json": "d6e0cd9652e56feb644a01077acefafd5328cf10f7d1bae8e2fc191f95b70e2d"
+    "local-publication-preservation-review.json": "d6e0cd9652e56feb644a01077acefafd5328cf10f7d1bae8e2fc191f95b70e2d",
+    "native-live-verification.json": "db06ee2cae46f12539bdf56ec1d324d8824879f4749782b4b7a93f87b3ac77b2",
+    "public-app-http-verification.json": "baeeaf8041dc74608a95c746323ffd4a92d93763fc0dfdac5afbd65879de38a8",
+    "publication-ci-verification.json": "9a8649caaf7e38fdec034cc28997beb1b05de60d0f775519bf988015b1584a9f"
   },
   "next_episode_actions": [
     "Find reported agency and a genuine change early. Let new evidence create responsive questions, and retain one earned ending.",
@@ -64,12 +67,8 @@
     "Screen isolated caption fragments before final delivery. Diagnose full-ASR anomalies with fixed contextual and source evidence, preserving inconclusive results rather than repeating until a match.",
     "Rotate the next actual guest away from Eric, keep Chris and permanent voice exclusions, and use actual listener feedback for naturalness, tone and consequential pronunciation."
   ],
-  "publication_stage": "prepared",
-  "delivery_checks_remaining": [
-    "pages_deployment",
-    "canonical_public_bytes",
-    "native_listen_play_seek_resume"
-  ],
+  "publication_stage": "verified_live",
+  "delivery_checks_remaining": [],
   "audio_hosting_verification": {
     "url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-12/today-in-chile-2026-12-12.mp3",
     "tag": "today-in-chile-2026-12-12",
@@ -83,5 +82,25 @@
   "episode_id": "2026-12-12-the-work-after-the-visit",
   "guest": "Eric",
   "guest_voice_id": "cjVigY5qzO86Huf0OWal",
-  "revision": 1
+  "revision": 1,
+  "live_verification": {
+    "verified_at_utc": "2026-12-12T11:06:37.785314+00:00",
+    "url": "https://neal-jpg.github.io/chile-news/#listen",
+    "publication_commit": "03dce0cc50ef5a19046b2961b905e1ffaf65d20f",
+    "pages_run_id": 48966456228,
+    "pages_conclusion": "success",
+    "public_app_bytes_match": true,
+    "public_library_bytes_match": true,
+    "public_captions_bytes_match": true,
+    "full_public_audio_bytes_match": true,
+    "http_range_status": 206,
+    "native_playback_advanced": true,
+    "native_chapter_seek_verified": true,
+    "native_reload_resume_verified": true,
+    "transcript_turns": 61,
+    "reporting_links": 18,
+    "license_links": 1,
+    "left_paused_at_seconds": 0,
+    "subjective_audio_quality_claimed": false
+  }
 }
