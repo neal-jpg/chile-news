@@ -51,7 +51,12 @@
     "local-publication-preservation-review.json": "fa081b8e27754c4a25092e16d017963f5d2510e60e8d3ed3f4ace552d1ac5e2e",
     "native-live-verification.json": "76205d7d7d7c4559a06a0b332f8afcec5518cee56166f059c5c30f09d4fb7c24",
     "public-app-http-verification.json": "67552ca6230594534b189ce631a9c1b57abfe12545ea8855a34037cbc1aef804",
-    "publication-ci-verification.json": "d1cf63b88d4eaadcb33a3fe410c02245a3aa9c2ba2bb200e497a1c2f1be558df"
+    "publication-ci-verification.json": "d1cf63b88d4eaadcb33a3fe410c02245a3aa9c2ba2bb200e497a1c2f1be558df",
+    "evening/http-verification.json": "3f7e45858d5efbd29372cbb686c5239ebca2c1f7a38bed010bc67e6784af46b4",
+    "evening/release-audio-verification.json": "aa80992cbce3374c8a7d513cb68bd0b8eb3b194f86d73bf3479bb86c51d3a9c6",
+    "evening/native-verification.json": "5ee5903d515d03dc12801bda43340f7fdfd65a825b6f23209bfcee20947cb76b",
+    "evening/source-currency-review.json": "d188988c1b8b6092ffd2d6b7bd14b4005c31a2e88f579578b38677c0c18930f4",
+    "evening/producer-review.json": "614e720a61c8df13d040464287e3d98d1d53d8384f26b4084294cfef5e77ff11"
   },
   "next_episode_actions": [
     "Find a reported choice and a genuine change before filling out the middle; let those discoveries create the questions and keep one earned ending.",
@@ -96,5 +101,148 @@
     "license_links": 1,
     "left_paused_at_seconds": 0,
     "subjective_audio_quality_claimed": false
+  },
+  "evening_review": {
+    "automation_id": "today-in-chile-evening-review",
+    "trigger_utc": "2026-12-11T23:59:15.317Z",
+    "first_actual_clock_utc": "2026-12-11T23:59:22Z",
+    "trigger_age_seconds_approx": 7,
+    "recorded_at_utc": "2026-12-12T00:05:19.029016+00:00",
+    "review_date_santiago": "2026-12-11",
+    "mode": "Ordinary bounded review. Trigger, actual checks and recording times are separate; no exact21:00 execution or continuous listening is claimed.",
+    "new_user_feedback": false,
+    "episode_id": "2026-12-11-before-the-cash-disappears",
+    "audio_and_episode_publication_unchanged": true,
+    "current_http_verification": {
+      "checked_at_utc": "2026-12-12T00:00:42.100137+00:00",
+      "files": [
+        {
+          "path": "index.html",
+          "url": "https://neal-jpg.github.io/chile-news/",
+          "status": 200,
+          "bytes": 284346,
+          "sha256": "010266d77af3871baeff60a18502fec6ee84aec5e47d9efe886f80c40b102b93",
+          "matches_local": true
+        },
+        {
+          "path": "podcasts/episodes.json",
+          "url": "https://neal-jpg.github.io/chile-news/podcasts/episodes.json",
+          "status": 200,
+          "bytes": 211634,
+          "sha256": "784dcda7ccd4fa972870a805d566eeeb428a1394f1a8b9b69d77d33ec8639976",
+          "matches_local": true
+        },
+        {
+          "path": "podcasts/2026-12-11-before-the-cash-disappears.vtt",
+          "url": "https://neal-jpg.github.io/chile-news/podcasts/2026-12-11-before-the-cash-disappears.vtt",
+          "status": 200,
+          "bytes": 28324,
+          "sha256": "bf80270ed59793aa62fc015cd55830a230fe9bfea62fe3eae1b11345f0e053c3",
+          "matches_local": true
+        }
+      ],
+      "asset_digest": "sha256:fd29c76df251e8c1b6592a3a999266857c3c36fa86babbebc9aa002587b5897e",
+      "asset_bytes": 18964515,
+      "public_prefix_range_status": 206,
+      "end_range_checks": [
+        {
+          "requested": "bytes=18931747-18964514",
+          "status": 206,
+          "content_range": "bytes 18931747-18964514/18964515",
+          "bytes": 32768,
+          "matches_local": true
+        }
+      ]
+    },
+    "native_player_review": {
+      "checked_at_utc": "2026-12-12T00:02:00.586Z",
+      "correct_latest_date_title_cast": true,
+      "duration_seconds": 948.089229,
+      "transcript_turns": 73,
+      "reporting_links": 20,
+      "license_links": 1,
+      "playback_advanced": true,
+      "chapter_seek_and_replay_verified": true,
+      "media_error": null,
+      "ready_state": 4,
+      "left_paused_at_seconds": 0,
+      "temporary_tab_closed": true,
+      "existing_user_tabs_not_operated": true,
+      "subjective_listening_performed": false
+    },
+    "source_currency": {
+      "material_correction_verified": false,
+      "actual_check_start_utc": "2026-12-11T23:59:46Z",
+      "actual_check_end_utc": "2026-12-12T00:01:42Z",
+      "scope": "Bounded current original-source/primary-page rechecks and later-reporting triage found no verified material contradiction requiring correction. This does not establish that current operations are unchanged or that no later development exists.",
+      "access_limits": "A relevant dated original was available as a complete indexed body while its direct page failed. Another original was available only through returned listings/body passages. Publication clock and access gaps are retained in the private receipt; no headline-only operational inference is used.",
+      "checked_source_urls": [
+        "https://www.tvu.cl/prensa/2026/12/11/penquistas-evaluan-pago-electronico-marcha-blanca.html",
+        "https://www.biobiochile.cl/noticias/nacional/region-del-bio-bio/2026/12/10/ante-fallas-evaluan-extender-marcha-blanca-de-pago-electronico-en-micros-del-gran-concepcion.shtml",
+        "https://sabes.cl/2026/12/10/comunidades-de-hualqui-y-penco-piden-mantener-la-tarifa-urbana-en-tramos-internos-con-el-pago-electronico/",
+        "https://mibusapp.cl/medios-de-acceso/"
+      ],
+      "action": "Keep the explicitly dated episode. Independently verify any later change before treating it as a new operational rule or a correction. Do not add derived source prose to tight-budget episode copy without rechecking the whole-publication pools."
+    },
+    "what_worked": [
+      "The opening reaches a documented choice before necessary background; a follow-up lets the guest narrow the host’s inference.",
+      "The central change gives the host a genuine discovery to pursue. A later qualification prevents that progress from implying a broader resolution.",
+      "The closing request follows intervening reporting and remains one qualified ending, rather than a second explanatory moral.",
+      "Current file identity, source credits and native playback remain healthy. Existing encoded evidence supports deliberate musical development and exits; it does not establish subjective taste."
+    ],
+    "remaining_craft_issues": [
+      {
+        "turns": [
+          "dec11-en-025",
+          "dec11-en-026"
+        ],
+        "seconds": [
+          390.137,
+          444.987
+        ],
+        "finding": "An answer broadens beyond the host’s question and repeats a method catalog already supplied. Keep the direct answer together; move genuinely needed context to its point of need or ask for it explicitly. This is a scope issue, not an answer-length rule."
+      },
+      {
+        "turns": [
+          "dec11-en-045",
+          "dec11-en-052",
+          "dec11-en-student-1",
+          "dec11-en-student-4"
+        ],
+        "seconds": [
+          750.601,
+          901.499
+        ],
+        "finding": "The late sequence repeatedly resets its historical clock. Test cause, action and response within the beat, bringing earlier preparation in only at the question it answers. The whole episode need not be chronological."
+      }
+    ],
+    "music_and_voice_review": {
+      "basis": "Existing current-master native source/encoded-window evidence and transcript/receipt review; tonight adds native playback/function checks. No new performance generation or subjective audition.",
+      "normalization_observation": "The actual solo opening and later clear music spaces acquired different local gains through dynamic normalization. Compare the encoded opening with its first voice and a later clear passage before changing levels; the measurements do not establish that the current opening is too loud.",
+      "parameters_changed": false,
+      "no_cue_count_dry_ratio_answer_length_or_pause_quota": true,
+      "warmth_tone_and_pronunciation_uncertified": true
+    },
+    "focused_reference_review": {
+      "basis": "Relevant completed study notes and maintained guide centered on Andy Mills’s first-person production account.",
+      "url": "https://transom.org/2017/lessons-learned-making-daily/",
+      "application": "Apply the existing warnings about contrived exchanges and burdensome explanation to the specific question-scope and chronology findings. Let attributed decisions and changes supply movement. No copied recording, theme, voice or signature wording.",
+      "new_reference_hour_or_subjective_listening_claimed": false
+    },
+    "next_run_actions": [
+      "At the host/guest read, use025–026 as the concrete scope test: keep the answer on the driver’s task and remove methods already explained; place or explicitly ask any genuinely needed regional context.",
+      "Within a reported beat, test cause→action→response ordering before adding another dated rewind; use the lateDec3/Dec4/Octobersequence as the example, keeping necessary background at the question that needs it.",
+      "In the next audio preview, compare the actual encoded solo intro with the first spoken line and a later clear music space. Preserve the source-specific broad rides; do not infer encoded loudness from gain nodes or apply a global correction based on today’s startup amplification."
+    ],
+    "casting_for_next_date": "Keep Chris. Select a different actual approved guest voice ID from Sarah; the permanent Matilda/Mathilda voice ban remains in force.",
+    "guidance_and_tooling_decision": {
+      "code_or_guidance_changed": false,
+      "reason": "The maintained guide already covers responsive questions, context at need and actual rendered review. Apply these concrete examples at the next script read and encoded preview; another rule or untested processing change is not justified."
+    },
+    "new_voice_or_music_generation_calls": 0,
+    "extra_episode_generated": false,
+    "app_code_audio_library_captions_or_archives_changed": false,
+    "listener_metrics_or_human_feedback_invented": false,
+    "notification_decision": "DONT_NOTIFY: routine healthy checks and specific next-run editing actions; no material correction, new production capability, failure or user action."
   }
 }
