@@ -102,5 +102,140 @@
     "license_links": 1,
     "left_paused_at_seconds": 0,
     "subjective_audio_quality_claimed": false
+  },
+  "evening_review": {
+    "automation_id": "today-in-chile-evening-review",
+    "review_date_santiago": "2026-12-12",
+    "trigger_utc": "2026-12-13T00:00:16.840Z",
+    "first_actual_root_clock_utc": "2026-12-13T00:00:24Z",
+    "recorded_at_utc": "2026-12-13T08:49:14.704060+00:00",
+    "mode": "Compact catch-up. The initial root clock was on time, but subsequent actual checks extended beyond30minutes after the trigger. Optional tooling is deferred. No continuous-work duration, exact9p.m.completion or cause of delay is inferred.",
+    "actual_check_times": {
+      "source_child_first_utc": "2026-12-13T00:06:31Z",
+      "source_child_last_utc": "2026-12-13 00:43:30 UTC",
+      "canonical_http_completed_utc": "2026-12-13T01:19:39.814239+00:00",
+      "native_observations_utc": [
+        "2026-12-13T03:29:43.418Z",
+        "2026-12-13T03:45:57.786Z",
+        "2026-12-13T03:51:23.415Z"
+      ],
+      "tail_range_checked_utc": "2026-12-13T05:07:42.103877+00:00"
+    },
+    "new_user_feedback": false,
+    "episode_id": "2026-12-12-the-work-after-the-visit",
+    "audio_and_episode_publication_unchanged": true,
+    "current_http_verification": {
+      "app_library_captions_match_reviewed_bytes": true,
+      "checked_at_utc": "2026-12-13T01:19:39.814239+00:00",
+      "asset_digest": "sha256:c875e94ff36e2c0108cdbec3bd1f148a475de0610a978b9e8e12c61c687f05eb",
+      "asset_bytes": 18065380,
+      "public_prefix_range_status": 206,
+      "public_tail_range_status": 206,
+      "tail_range": "bytes=18032612-18065379",
+      "tail_bytes_match": true,
+      "scope": "Fresh canonical full HTML/library/VTT and current GitHub asset digest/size plus public prefix and near-end ranges. Complete public audio byte proof and full native decode remain the morning checks; neither is represented as freshly repeated."
+    },
+    "native_player_review": {
+      "correct_latest_date_title_cast": true,
+      "duration_seconds": 903.152041,
+      "transcript_turns": 61,
+      "reporting_links": 18,
+      "license_links": 1,
+      "transcript_and_credit_disclosures_expanded": true,
+      "chapter_target_seconds": 840.462,
+      "chapter_seek_observed_seconds": 840.462,
+      "play_toggled_to_paused_false": true,
+      "ready_state": 4,
+      "media_error": null,
+      "playback_clock_advancement_verified": false,
+      "finding": "The native in-app player showed ready media and no error, but its clock remained at the chapter target across current observations. This is an inconclusive playback check, not a verified public audio defect or successful playback claim. Fresh HTTP bytes and range delivery passed. Retest actual clock advancement before the next publication.",
+      "left_paused_at_seconds": 0,
+      "temporary_tab_closed": true,
+      "existing_user_tabs_not_operated": true,
+      "subjective_listening_performed": false
+    },
+    "source_currency": {
+      "material_correction_verified": false,
+      "release_hold_required": false,
+      "scope": "Bounded later original/primary reporting checks found no verified achieved milestone, approved revised calendar or correction requiring an episode change. Conflicting later carrier labels and headline/deck wording were compared with stronger primary attribution and actual quoted scope; they were not silently harmonized. Access/indexing limits remain explicit. This does not establish that no later development exists.",
+      "checked_source_urls": [
+        "https://www.cooperativa.cl/noticias/pais/vivienda/en-su-debut-como-ministro-rolando-visito-penco-y-prometio-mantener-los/2026-12-12/134305.html",
+        "https://www.t13.cl/amp/noticia/politica/ministro-rolando-destaca-avances-poduje-vivienda-avion-punto-caer-12-12-2026s"
+      ],
+      "action": "Keep the explicitly dated episode. Independently verify later changes before publishing a correction; do not add derived news prose to tight source pools without rechecking the whole-publication budgets."
+    },
+    "what_worked": [
+      "The opening tests a reported response against contrasting evidence, giving later questions a real unresolved purpose.",
+      "A central person’s documented actions and choices develop the story; household reporting supplies consequences instead of a roster of illustrative anecdotes.",
+      "The ending returns once to an attributed request, with prospective commitments and observed progress kept distinct.",
+      "Existing current-master evidence supports complete native handoffs, developed music passages, dry exits, locally measured opening balance and an intentional return. These are technical/editorial observations, not subjective musical or voice judgments."
+    ],
+    "remaining_craft_issues": [
+      {
+        "turns": [
+          "dec12-en-026",
+          "dec12-en-027"
+        ],
+        "seconds": [
+          465.937,
+          491.637
+        ],
+        "finding": "The host supplies an interpretation that the guest confirms and partly restates before the next new consequence. Keep the callback but elicit what is still unknown."
+      },
+      {
+        "turns": [
+          "dec12-en-037",
+          "dec12-en-040",
+          "dec12-en-041",
+          "dec12-en-042",
+          "dec12-en-043"
+        ],
+        "seconds": [
+          624.9,
+          716.744
+        ],
+        "finding": "A case-to-process bridge partly retraces what the case already established. Ask the unresolved practical question sooner and remove repeated explanatory tails."
+      }
+    ],
+    "music_and_voice_review": {
+      "basis": "Existing exact-current-master source, encoded music, speech, caption and signal receipts; no new full decode, ASR, performance generation or subjective audition tonight.",
+      "findings": "Broad rides, meaningful dry exits and music lifts respect actual native speech endings. No evidence justifies a global level, cue-count or fixed-pause change. Body performance was faster than the opening sample, so representative pace alone is a weak runtime forecast.",
+      "parameters_changed": false,
+      "warmth_tone_and_pronunciation_uncertified": true
+    },
+    "focused_reference_review": {
+      "basis": "Relevant completed study notes and maintained guide centered on Andy Mills’s Producer’s Account.",
+      "url": "https://transom.org/2017/lessons-learned-making-daily/",
+      "application": "Use the warnings about contrived two-ways and burdensome explanation at026–027 and the later case-to-process bridge. Let the next reported unknown create the question. No copied recording, theme, journalist voice or signature wording.",
+      "new_reference_hour_or_subjective_listening_claimed": false
+    },
+    "next_run_actions": [
+      "Use026–027 as the callback test: ask the next unresolved concrete consequence instead of handing the guest a completed interpretation to confirm; preserve genuine host observations and guest corrections.",
+      "Use037→040–043 as the case-to-process test: state what the case has already established, then ask only the unresolved practical obstacle. Remove explanatory tails that repeat the reported action.",
+      "Re-estimate runtime from substantive body performance or an uncertainty range while text is still editable. Retain enough original reporting; do not recover a short episode with repeated explanation, padding or stretching.",
+      "Before applying any native repairs, prevalidate the complete composed word-time maps for both paired shifts and independent tail trims/restores against final quiet bounds. Preserve source evidence and reviewed alignment; never zero-clamp a late provider onset.",
+      "Verify fresh native playback-clock advancement before the next publication. If a browser observation is inconclusive, compare actual public byte/range delivery and a normal playback surface before diagnosing or changing the app."
+    ],
+    "casting_for_next_date": "Keep Chris. Select a different actual approved guest voice ID from Eric; the permanent retired-voice exclusions remain.",
+    "guidance_and_tooling_decision": {
+      "code_or_guidance_changed": false,
+      "reason": "Existing guidance already covers these principles. Concrete next-run editing and repair-order examples are sufficient; optional tooling and new processing changes are not justified during this delayed catch-up."
+    },
+    "new_voice_or_music_generation_calls": 0,
+    "extra_episode_generated": false,
+    "app_code_audio_library_captions_or_archives_changed": false,
+    "listener_metrics_or_human_feedback_invented": false,
+    "requires_user_action": false,
+    "notification_decision": "DONT_NOTIFY: no verified material correction or public asset failure; specific next-run actions and the inconclusive native clock are recorded without claiming successful evening playback.",
+    "evidence_sha256": {
+      "run-state.json": "73afe65152ce7b317f732009faf1e3fd93c8b6fe53707d9c65197bb45befef64",
+      "source-currency-review.json": "c604fa9246a847785dd299338cf977266cedb5916f379e9fa977ef25a91a78c3",
+      "story-review.json": "5bb46bb5c0583cdd98b1bb8442abfc33c6f6749ef197b32ceb988904567bccd1",
+      "sound-review.json": "6ad1a5bb3ecb06deb6dd9103060c00382c3cb648381dab0d29e31cd191ff5277",
+      "http-verification.json": "b7da36841bbe7f4846903e0f3ee78605f347b3a238c590e6fa135b74ad5c737b",
+      "release-audio-verification.json": "11ef193411314a6a1e79766389bd2c6804d19b02fb180bc8c3d6ef0a23ca6034",
+      "tail-range-verification.json": "a241b26079c0133251fc7782bffe4f80760b2fc906ce3b927c787183e0644f8a",
+      "native-verification.json": "0e817e0e39f46bb09113f6ae75bc1ea434efc7a1b413e668f6c57b941d8b7cf8"
+    }
   }
 }
