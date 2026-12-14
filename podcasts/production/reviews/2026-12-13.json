@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-13",
+  "show": "Today in Chile",
+  "automation_id": "today-in-chile-evening-review",
+  "trigger_utc": "2026-12-13T23:58:05.090Z",
+  "first_actual_clock_utc": "2026-12-14T00:04:38Z",
+  "recorded_at_utc": "2026-12-14T07:29:02.558021+00:00",
+  "mode": "Compactcatch-up on an unpublished production; actualchecks crossedmidnight. No on-time completion, continuouswork duration or delaycause inferred. Optionaltoolingdeferred.",
+  "status": "NOT_PUBLISHED_REQUIRED_PLAYBACK_VERIFICATION_UNRESOLVED",
+  "approved": false,
+  "publication_stage": "not_published",
+  "episode_id": null,
+  "script_sha256": "2443c36810267e45f3e6076b92cdb705795ff306e362e3b29686afea321ba57d",
+  "new_audio_exists": false,
+  "new_voice_generation_calls": 0,
+  "new_music_generation_calls": 0,
+  "new_user_feedback": false,
+  "latest_published_episode_date": "2026-12-12",
+  "checks": {
+    "current_public_app_and_library_bytes_match_reviewed_files": true,
+    "latest_audio_tail_http_status": 206,
+    "latest_audio_tail_bytes_match": true,
+    "current_native_playback_clock_advancement_verified": false,
+    "native_ready_state": 4,
+    "native_media_error": null,
+    "native_observed_clock_seconds": 0,
+    "native_observation_utc": "2026-12-14T03:00:05.571Z",
+    "written_fact_and_source_budget_review_pass": true,
+    "written_story_review_pass_with_limited_final_rebind": true,
+    "rendered_runtime_speech_captions_music_or_performance_approved": false
+  },
+  "findings": {
+    "publication": "No December13 episode was generated or published. Existing public app/library bytes and the latest published audio range match the reviewed assets. Native Play changed state with ready media and no error, but its clock did not advance across current observations. That leaves required preview verification unresolved; it is not proof of a public application or audio defect and no cause is inferred.",
+    "writing": "Independent editing moved the archive explanation next to its concrete application, shortened an access detour and removed repeated methodological framing. A new attributed planning question advances the existing inquiry. Final written facts and whole-publication source budgets pass; these do not approve a performance or measured runtime.",
+    "source_currency": "The planned script is tied to its December13 reporting date. It requires a date/currency check before later use. A bounded re-read of the latest published episode’s original ministry account found no verified correction in that inspected source; this is not an exhaustive later-news search.",
+    "voices_and_music": "Cast selection, local technical readiness and existing palette rights were checked. No new voice or music was generated, no subjective audition occurred and no extra episode was created for this review.",
+    "preservation": "Private reporting, six text drafts, earlier HOLDs, current written approvals and diagnostic readiness remain outside the public repository. The public episode library, audio, captions, application code, dated news editions and storage keys are unchanged."
+  },
+  "next_episode_actions": [
+    "Test native playback-clock advancement and basic service readiness before spending on production. Compare actual public byte/range delivery with a normal playback surface before diagnosing or changing the app when a browser observation is inconclusive.",
+    "Resume from the preserved reviewed text only after refreshing its reporting date, relative time words, current claims and source budgets. Do not present an old daily setup as today’s news.",
+    "Keep the concrete discovery and its explanatory mechanism together; ask the next unresolved question instead of delaying an answer behind a tour of background.",
+    "Prevalidate composed word-time maps for both paired and cross-request repairs before mutating any WAVs, preserve completed caches, and measure actual runtime without padding or stretching.",
+    "Select the next actual guest relative to the last published production date. An unused planned guest is not a completed production and must not distort rotation. Keep Chris and all permanent voice exclusions."
+  ],
+  "guidance_and_tooling_changes": false,
+  "reason": "Concrete review and preserved work are sufficient. No application fix or processing change is justified by the current browser evidence.",
+  "evidence_sha256": {
+    "script.draft6.json": "2443c36810267e45f3e6076b92cdb705795ff306e362e3b29686afea321ba57d",
+    "fact-review.json": "7c77afc40adc7e9a7d027847e5189909ac683ec5b1b1c91d385750049702bbed",
+    "producer-story-review.json": "605149adaab15cb601588b1ff2f54b501b46b42a201c0d97bdd093ff44a0cab3",
+    "evening/written-story-final-rebind.json": "c49f822e45eb6b36e1da87cbfe061ab8c0c81bf8ce091fa40374eab770ba5da3",
+    "native-preview-hold.json": "e52fb8edc1c148dab18cefd2368843eb457e1234b4d7841f479216f92d1f0965",
+    "evening/http-verification.json": "1946d360c6e0f4a7149de76df5cde63f220b6a021f1b0e30bdc394cc7c340da4",
+    "technical-preflight.json": "1808bd91a0f1eeee210006b173ca13fde213b85d51978246f33c0bf66d0e7f9f",
+    "rights-preflight.json": "10bde8e0fc546bc4c72990bb2c5abb0eb7f1c9ca549dc9c8c46d8abebc0b0436"
+  },
+  "notification_decision": "NOTIFY: the authorized daily episode was not published and required playback verification remains unresolved; no new generation credits were used."
+}
