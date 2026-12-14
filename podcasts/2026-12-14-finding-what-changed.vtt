@@ -1,0 +1,933 @@
+WEBVTT
+
+dec14-en-001-1
+00:00:03.660 --> 00:00:05.980
+<v Chris>I'm Chris. This is Today in Chile.
+
+dec14-en-002-1
+00:00:06.640 --> 00:00:11.360
+<v Chris>On Friday, December eleventh, an observatory on a Chilean mountaintop was formally
+
+dec14-en-002-2
+00:00:11.480 --> 00:00:16.800
+<v Chris>inaugurated. But Rubin Observatory was already watching the sky, collecting the pictures
+
+dec14-en-002-3
+00:00:16.920 --> 00:00:21.360
+<v Chris>that scientists use to find what has changed. Today, the work between
+
+dec14-en-002-4
+00:00:21.440 --> 00:00:25.520
+<v Chris>seeing something and knowing what you've found. One researcher is asking for
+
+dec14-en-002-5
+00:00:25.560 --> 00:00:30.400
+<v Chris>a comparison before the December fifteenth response deadline she cited. That's tomorrow.
+
+dec14-en-002-6
+00:00:31.000 --> 00:00:33.840
+<v Chris>It's Monday, December fourteenth. Roger joins me.
+
+dec14-en-003-1
+00:00:34.420 --> 00:00:35.500
+<v Chris>Roger, good morning.
+
+dec14-en-004-1
+00:00:35.960 --> 00:00:37.820
+<v Roger>Morning, Chris. Good to be with you.
+
+dec14-en-005-1
+00:00:38.390 --> 00:00:39.820
+<v Chris>Thanks for making the time.
+
+dec14-en-006-1
+00:00:40.040 --> 00:00:43.040
+<v Chris>Take us to one of those discoveries. Where did it begin?
+
+dec14-en-007-1
+00:00:43.700 --> 00:00:48.740
+<v Roger>In October, Matthew Holman was running earlier Rubin observations through search code
+
+dec14-en-007-2
+00:00:48.780 --> 00:00:54.260
+<v Roger>he'd developed with Kevin Napier. His code linked detections of moving objects.
+
+dec14-en-007-3
+00:00:54.420 --> 00:00:59.700
+<v Roger>Something bright and distant looked unusually large. In the observatory's October
+
+dec14-en-007-4
+00:00:59.780 --> 00:01:05.700
+<v Roger>account, Holman described his excited disbelief. And he immediately began checking whether
+
+dec14-en-007-5
+00:01:05.780 --> 00:01:08.370
+<v Roger>he, or the code, had done something wrong.
+
+dec14-en-008-1
+00:01:08.990 --> 00:01:11.480
+<v Chris>How did the camera get up the mountain in the first place?
+
+dec14-en-009-1
+00:01:12.047 --> 00:01:16.840
+<v Roger>There was a rehearsal. SLAC's account from May twenty twenty-four describes
+
+dec14-en-009-2
+00:01:17.000 --> 00:01:21.240
+<v Roger>Margaux Lopez planning the shipment. Three years earlier, the team had sent
+
+dec14-en-009-3
+00:01:21.320 --> 00:01:24.680
+<v Roger>a stand-in with the camera's mass through the journey, recording what
+
+dec14-en-009-4
+00:01:24.840 --> 00:01:28.680
+<v Roger>happened to it. They used that information to prepare the real shipment,
+
+dec14-en-009-5
+00:01:28.733 --> 00:01:34.280
+<v Roger>with a custom frame and container. Instruments would record temperature, humidity, vibration
+
+dec14-en-009-6
+00:01:34.360 --> 00:01:38.840
+<v Roger>and acceleration. They wanted evidence about the trip, rather than simply hope
+
+dec14-en-009-7
+00:01:38.880 --> 00:01:40.120
+<v Roger>the camera had traveled well.
+
+dec14-en-010-1
+00:01:40.780 --> 00:01:42.460
+<v Chris>And what happened on the real trip?
+
+dec14-en-011-1
+00:01:42.960 --> 00:01:47.040
+<v Roger>It flew to Santiago in May twenty twenty-four, then traveled north
+
+dec14-en-011-2
+00:01:47.080 --> 00:01:52.320
+<v Roger>toward Cerro Pachón. The final winding mountain road was taken very slowly.
+
+dec14-en-011-3
+00:01:52.427 --> 00:01:56.320
+<v Roger>At the summit, the camera was unloaded into a controlled room. The
+
+dec14-en-011-4
+00:01:56.440 --> 00:02:00.720
+<v Roger>first visual inspection found it intact, and the downloaded recorders showed no
+
+dec14-en-011-5
+00:02:00.800 --> 00:02:05.040
+<v Roger>unexpected stresses, according to the team's initial assessment. That was a good
+
+dec14-en-011-6
+00:02:05.120 --> 00:02:09.200
+<v Roger>arrival. It still wasn't proof that every part of the observatory would
+
+dec14-en-011-7
+00:02:09.280 --> 00:02:09.930
+<v Roger>work together.
+
+dec14-en-012-1
+00:02:10.550 --> 00:02:12.840
+<v Chris>What still went wrong once they were trying to use it?
+
+dec14-en-013-1
+00:02:13.580 --> 00:02:19.420
+<v Roger>A very small connection became a very persistent problem. In IEEE Spectrum's
+
+dec14-en-013-2
+00:02:19.500 --> 00:02:24.140
+<v Roger>report from a visit in April twenty twenty-five, camera operations scientist
+
+dec14-en-013-3
+00:02:24.300 --> 00:02:29.020
+<v Roger>Yousuke Utsumi described a cooling fault that had recurred for weeks. It
+
+dec14-en-013-4
+00:02:29.100 --> 00:02:33.180
+<v Roger>seemed to happen only when the telescope moved. Alerts kept reaching his
+
+dec14-en-013-5
+00:02:33.300 --> 00:02:37.420
+<v Roger>phone overnight. The team eventually traced the fault to a cable with
+
+dec14-en-013-6
+00:02:37.500 --> 00:02:41.980
+<v Roger>pins that were slightly too small. A loose connection. This was an
+
+dec14-en-013-7
+00:02:42.060 --> 00:02:45.740
+<v Roger>intermittent problem in a moving instrument, rather than a part that simply
+
+dec14-en-013-8
+00:02:45.900 --> 00:02:47.050
+<v Roger>refused to switch on.
+
+dec14-en-014-1
+00:02:47.660 --> 00:02:49.740
+<v Chris>He had been waiting a long time for this.
+
+dec14-en-015-1
+00:02:50.260 --> 00:02:54.340
+<v Roger>Yes. Utsumi began what was supposed to be a three-year contract
+
+dec14-en-015-2
+00:02:54.420 --> 00:02:58.980
+<v Roger>in twenty seventeen. He was still there in April twenty twenty-five.
+
+dec14-en-015-3
+00:02:59.060 --> 00:03:03.140
+<v Roger>He told the reporter he wanted to see first photon. Ackerman left
+
+dec14-en-015-4
+00:03:03.220 --> 00:03:07.060
+<v Roger>the summit on April fourteenth. His account of the first image, the
+
+dec14-en-015-5
+00:03:07.260 --> 00:03:10.740
+<v Roger>following day, came from a later conversation with a scientist who had
+
+dec14-en-015-6
+00:03:10.820 --> 00:03:11.190
+<v Roger>been there.
+
+dec14-en-016-1
+00:03:11.900 --> 00:03:14.890
+<v Chris>When did the observatory become ready for the actual survey?
+
+dec14-en-017-1
+00:03:15.580 --> 00:03:19.750
+<v Roger>The ten-year survey officially began on June thirtieth this year. That
+
+dec14-en-017-2
+00:03:19.870 --> 00:03:23.590
+<v Roger>came after the first public images in twenty twenty-five and further
+
+dec14-en-017-3
+00:03:23.670 --> 00:03:29.190
+<v Roger>commissioning. The June announcement describes technical and scientific readiness reviews. The
+
+dec14-en-017-4
+00:03:29.270 --> 00:03:34.470
+<v Roger>decision depended on image quality, observing speed, uptime, reliability and
+
+dec14-en-017-5
+00:03:34.550 --> 00:03:39.510
+<v Roger>calibration, along with the data systems. A beautiful image was one milestone.
+
+dec14-en-017-6
+00:03:39.990 --> 00:03:44.950
+<v Roger>Running a useful, repeatable survey required the whole operation to meet its requirements.
+
+dec14-en-018-1
+00:03:45.610 --> 00:03:49.570
+<v Chris>So Friday was a dedication, after that work had already begun.
+
+dec14-en-019-1
+00:03:50.080 --> 00:03:54.590
+<v Roger>Right. The December ceremony celebrated a working partnership between Chile and the
+
+dec14-en-019-2
+00:03:54.790 --> 00:03:59.630
+<v Roger>United States. Rubin sits on Cerro Pachón. It is jointly supported by
+
+dec14-en-019-3
+00:03:59.710 --> 00:04:04.030
+<v Roger>the US National Science Foundation and Department of Energy, and operated by
+
+dec14-en-019-4
+00:04:04.190 --> 00:04:09.070
+<v Roger>NOIRLab and SLAC. The site, infrastructure and people in Chile are part
+
+dec14-en-019-5
+00:04:09.110 --> 00:04:12.910
+<v Roger>of the undertaking. The observatory is building a repeated record of the
+
+dec14-en-019-6
+00:04:12.990 --> 00:04:18.090
+<v Roger>southern sky, rather than taking one final portrait and declaring the job finished.
+
+dec14-en-020-1
+00:04:18.600 --> 00:04:20.590
+<v Chris>How does the camera help make that possible?
+
+dec14-en-021-1
+00:04:21.386 --> 00:04:25.026
+<v Roger>Its job combines a wide view with a great deal of detail,
+
+dec14-en-021-2
+00:04:25.133 --> 00:04:29.266
+<v Roger>and the ability to move quickly to the next observation. Rubin's official
+
+dec14-en-021-3
+00:04:29.586 --> 00:04:34.386
+<v Roger>technology guide describes a compact telescope design: two of its mirror surfaces
+
+dec14-en-021-4
+00:04:34.466 --> 00:04:38.466
+<v Roger>are combined in one large piece. That helps make the instrument easier
+
+dec14-en-021-5
+00:04:38.546 --> 00:04:42.946
+<v Roger>to move. The mount must accelerate, stop and settle with very little
+
+dec14-en-021-6
+00:04:43.026 --> 00:04:47.986
+<v Roger>vibration, so movement doesn't spoil the next image. Light collection, a wide
+
+dec14-en-021-7
+00:04:48.066 --> 00:04:51.986
+<v Roger>field and that rapid settling work together. The point is to keep
+
+dec14-en-021-8
+00:04:52.066 --> 00:04:57.106
+<v Roger>recording faint things over a large area, then return and compare. Making
+
+dec14-en-021-9
+00:04:57.266 --> 00:05:00.866
+<v Roger>a bigger camera without being able to move the telescope efficiently would
+
+dec14-en-021-10
+00:05:00.946 --> 00:05:03.026
+<v Roger>not provide that same repeated record.
+
+dec14-en-022-1
+00:05:03.606 --> 00:05:06.406
+<v Chris>But someone still chooses where and when to look.
+
+dec14-en-023-1
+00:05:06.986 --> 00:05:11.866
+<v Roger>Yes. A survey has an observing plan. The June announcement describes returning
+
+dec14-en-023-2
+00:05:11.946 --> 00:05:15.706
+<v Roger>to fields many times over the decade, building a record that grows
+
+dec14-en-023-3
+00:05:15.826 --> 00:05:18.906
+<v Roger>with each visit. That isn't a promise that every part of the
+
+dec14-en-023-4
+00:05:18.986 --> 00:05:24.266
+<v Roger>sky is photographed every night. The scientific value comes from accumulating observations
+
+dec14-en-023-5
+00:05:24.346 --> 00:05:28.666
+<v Roger>over time. Readiness includes being able to keep doing it, rather than
+
+dec14-en-023-6
+00:05:28.746 --> 00:05:33.466
+<v Roger>obtaining one exceptional exposure. The formal start was a decision about that
+
+dec14-en-023-7
+00:05:33.573 --> 00:05:34.776
+<v Roger>sustained operation.
+
+dec14-en-024-1
+00:05:35.386 --> 00:05:38.206
+<v Chris>What does that change for the astronomer using the pictures?
+
+dec14-en-025-1
+00:05:39.026 --> 00:05:42.906
+<v Roger>Bob Blum described the reversal in an interview published by La Tercera
+
+dec14-en-025-2
+00:05:42.986 --> 00:05:47.226
+<v Roger>on Saturday. A familiar approach is to have a particular question and
+
+dec14-en-025-3
+00:05:47.346 --> 00:05:51.466
+<v Roger>point a telescope at a small patch of sky. Here, researchers are
+
+dec14-en-025-4
+00:05:51.546 --> 00:05:55.306
+<v Roger>also building a repeated record that can help answer questions they haven't
+
+dec14-en-025-5
+00:05:55.426 --> 00:06:00.106
+<v Roger>formulated yet. An observation can become useful later, after something else tells
+
+dec14-en-025-6
+00:06:00.186 --> 00:06:04.826
+<v Roger>you where to look. The survey creates possibilities for other people's investigations;
+
+dec14-en-025-7
+00:06:05.226 --> 00:06:07.786
+<v Roger>it doesn't dictate every discovery in advance.
+
+dec14-en-026-1
+00:06:08.446 --> 00:06:11.566
+<v Chris>How do you get a reliable measurement out of all those images?
+
+dec14-en-027-1
+00:06:12.146 --> 00:06:15.666
+<v Roger>Eli Rykoff described part of that work in a SLAC report in
+
+dec14-en-027-2
+00:06:15.746 --> 00:06:19.986
+<v Roger>May twenty twenty-five. Many images can be combined into a deeper
+
+dec14-en-027-3
+00:06:20.386 --> 00:06:24.786
+<v Roger>picture. Then researchers can go back to individual exposures and measure the
+
+dec14-en-027-4
+00:06:25.026 --> 00:06:28.866
+<v Roger>brightness at a position at different times. That produces a history of
+
+dec14-en-027-5
+00:06:28.946 --> 00:06:33.746
+<v Roger>the light, rather than just a particularly impressive photograph. Combining images and
+
+dec14-en-027-6
+00:06:33.946 --> 00:06:38.546
+<v Roger>returning to individual ones serve different purposes. You need the record, and
+
+dec14-en-027-7
+00:06:38.626 --> 00:06:40.686
+<v Roger>you need to be able to examine its parts.
+
+dec14-en-028-1
+00:06:41.316 --> 00:06:44.396
+<v Chris>And if something unexpected appears, you can rewind?
+
+dec14-en-029-1
+00:06:44.926 --> 00:06:49.566
+<v Roger>That's how image-processing researcher Yusra AlSayyad described the value of the
+
+dec14-en-029-2
+00:06:49.646 --> 00:06:53.766
+<v Roger>data in that report: go back when an unexpected change raises a
+
+dec14-en-029-3
+00:06:53.806 --> 00:06:58.126
+<v Roger>question. The same account describes testing the processing from end to end
+
+dec14-en-029-4
+00:06:58.206 --> 00:07:02.926
+<v Roger>with real earlier and commissioning data. Software has to move the observations
+
+dec14-en-029-5
+00:07:03.006 --> 00:07:06.766
+<v Roger>through a chain of systems. Now consider what that ability to go
+
+dec14-en-029-6
+00:07:06.846 --> 00:07:08.546
+<v Roger>back meant for Holman's search.
+
+dec14-en-048-1
+00:07:09.096 --> 00:07:11.746
+<v Chris>What earlier evidence did they find for Holman's object?
+
+dec14-en-049-1
+00:07:12.246 --> 00:07:29.386
+<v Roger>They found more observations. Mario Jurić searched Rubin's records, and the team extended the sequence back to March. Then older images from DECam at Cerro Tololo, found through the ADAM Precovery service, took the record back to twenty sixteen. Those weren't Rubin pictures.
+
+dec14-en-050-1
+00:07:29.746 --> 00:07:32.666
+<v Chris>How can you find something in an old picture when nobody knew
+
+dec14-en-050-2
+00:07:32.746 --> 00:07:33.376
+<v Chris>it was there?
+
+dec14-en-051-1
+00:07:33.956 --> 00:07:38.286
+<v Roger>The new orbit tells you where to search. ADAM's description of precovery
+
+dec14-en-051-2
+00:07:38.366 --> 00:07:42.926
+<v Roger>starts with an orbit and its uncertainty, projects that across earlier dates,
+
+dec14-en-051-3
+00:07:43.033 --> 00:07:47.646
+<v Roger>and asks which archived exposures might include the location. It can return
+
+dec14-en-051-4
+00:07:47.726 --> 00:07:52.366
+<v Roger>possible matching detections and images for review. You aren't asking a person
+
+dec14-en-051-5
+00:07:52.406 --> 00:07:55.886
+<v Roger>to look at every pixel in every photograph. You are using what
+
+dec14-en-051-6
+00:07:55.966 --> 00:07:59.876
+<v Roger>you now know to narrow the places where earlier evidence might be waiting.
+
+dec14-en-052-1
+00:08:00.336 --> 00:08:03.026
+<v Chris>And a match on that list isn't the final word either?
+
+dec14-en-053-1
+00:08:03.766 --> 00:08:08.406
+<v Roger>The service explicitly warns that candidate rows need expert review and should
+
+dec14-en-053-2
+00:08:08.526 --> 00:08:12.646
+<v Roger>not be submitted automatically to the Minor Planet Center. The results provide
+
+dec14-en-053-3
+00:08:12.966 --> 00:08:18.486
+<v Roger>information to check the proposed matches: positions, times, images when available, and
+
+dec14-en-053-4
+00:08:18.566 --> 00:08:22.246
+<v Roger>the history of the orbit used in the search. That's the service's
+
+dec14-en-053-5
+00:08:22.406 --> 00:08:26.166
+<v Roger>general procedure, rather than a claim that we have rerun this particular
+
+dec14-en-053-6
+00:08:26.246 --> 00:08:30.646
+<v Roger>discovery. It explains why an archive can change the evidence available for
+
+dec14-en-053-7
+00:08:30.686 --> 00:08:32.046
+<v Roger>a newly noticed object.
+
+dec14-en-030-1
+00:08:32.786 --> 00:08:35.356
+<v Chris>What happens when the system notices a change tonight?
+
+dec14-en-031-1
+00:08:35.956 --> 00:08:39.406
+<v Roger>It can send an alert. A reference image is made from earlier
+
+dec14-en-031-2
+00:08:39.486 --> 00:08:43.406
+<v Roger>observations of an area in a particular band. Compare that with a
+
+dec14-en-031-3
+00:08:43.486 --> 00:08:47.406
+<v Roger>new image and look for differences. An alert records a change in
+
+dec14-en-031-4
+00:08:47.486 --> 00:08:51.966
+<v Roger>something's brightness or position. It isn't automatically a declaration of a new
+
+dec14-en-031-5
+00:08:52.126 --> 00:08:57.006
+<v Roger>planet or an exploding star. When Rubin's first scientific alerts were distributed
+
+dec14-en-031-6
+00:08:57.086 --> 00:09:01.646
+<v Roger>in February, the announcement reported eight hundred thousand alerts from that night.
+
+dec14-en-031-7
+00:09:02.206 --> 00:09:07.196
+<v Roger>That number described alerts, rather than eight hundred thousand newly discovered objects.
+
+dec14-en-032-1
+00:09:07.906 --> 00:09:11.026
+<v Chris>Who makes that stream useful to someone with a particular question?
+
+dec14-en-033-1
+00:09:11.762 --> 00:09:16.916
+<v Roger>Community services called brokers sort, filter and classify the stream, and compare
+
+dec14-en-033-2
+00:09:16.996 --> 00:09:20.756
+<v Roger>it with other catalogs. Astronomers can look for the things relevant to
+
+dec14-en-033-3
+00:09:20.836 --> 00:09:25.156
+<v Roger>their work and arrange follow-up with other telescopes. The February account
+
+dec14-en-033-4
+00:09:25.276 --> 00:09:29.796
+<v Roger>describes years of work on image processing, databases and the systems that
+
+dec14-en-033-5
+00:09:29.876 --> 00:09:34.036
+<v Roger>deliver the alerts. The public notification is the beginning of a possible
+
+dec14-en-033-6
+00:09:34.116 --> 00:09:39.236
+<v Roger>investigation. It still needs interpretation and, often, more evidence.
+
+dec14-en-044-1
+00:09:39.496 --> 00:09:43.016
+<v Chris>If the alerts are public, are all the pictures and tools public too?
+
+dec14-en-045-1
+00:09:43.676 --> 00:09:49.036
+<v Roger>The official policy gives different products different rules. Alerts have no proprietary
+
+dec14-en-045-2
+00:09:49.196 --> 00:09:53.436
+<v Roger>waiting period and can reach people through community brokers. Some images and
+
+dec14-en-045-3
+00:09:53.556 --> 00:09:58.076
+<v Roger>data releases are initially restricted. Accounts and computing on the Rubin Science
+
+dec14-en-045-4
+00:09:58.156 --> 00:10:03.036
+<v Roger>Platform are limited to data-rights holders, including defined research communities in
+
+dec14-en-045-5
+00:10:03.076 --> 00:10:07.916
+<v Roger>Chile and the United States, and international contributors. So the public alert
+
+dec14-en-045-6
+00:10:07.996 --> 00:10:11.596
+<v Roger>is one route into the science. It isn't a promise that every
+
+dec14-en-045-7
+00:10:11.796 --> 00:10:15.916
+<v Roger>person instantly gets every underlying image and a computing account.
+
+dec14-en-034-1
+00:10:16.176 --> 00:10:19.456
+<v Chris>One of those services is based here in Chile. What did its
+
+dec14-en-034-2
+00:10:19.576 --> 00:10:20.976
+<v Chris>team have to change?
+
+dec14-en-035-1
+00:10:21.310 --> 00:10:26.270
+<v Roger>ALeRCE had to deal with the cost of handling the larger flow.
+
+dec14-en-035-2
+00:10:26.350 --> 00:10:30.110
+<v Roger>In a July interview with the University of Chile's Center for Mathematical
+
+dec14-en-035-3
+00:10:30.270 --> 00:10:35.870
+<v Roger>Modeling, Francisco Förster described moving from commercial cloud services to servers managed
+
+dec14-en-035-4
+00:10:35.950 --> 00:10:41.150
+<v Roger>by the project. The team also changed how it screened potential supernovae.
+
+dec14-en-035-5
+00:10:41.363 --> 00:10:46.270
+<v Roger>Before the survey, people visually checked AI-selected candidates. With the larger
+
+dec14-en-035-6
+00:10:46.510 --> 00:10:51.310
+<v Roger>flow, that became too costly. They trained another classifier to reproduce that
+
+dec14-en-035-7
+00:10:51.390 --> 00:10:56.970
+<v Roger>visual screening. A scientific opportunity had become a computing and staffing problem, too.
+
+dec14-en-036-1
+00:10:57.560 --> 00:10:59.640
+<v Chris>Did that remove the person from the decision?
+
+dec14-en-037-1
+00:11:00.200 --> 00:11:04.790
+<v Roger>No. Förster said official reports to the community still require a human
+
+dec14-en-037-2
+00:11:04.870 --> 00:11:09.590
+<v Roger>in the loop. His reason was practical: don't waste other telescopes' valuable
+
+dec14-en-037-3
+00:11:09.670 --> 00:11:13.830
+<v Roger>follow-up time. So there are different stages here. A machine can
+
+dec14-en-037-4
+00:11:13.910 --> 00:11:18.710
+<v Roger>help narrow the stream; making an official report carries responsibility for what
+
+dec14-en-037-5
+00:11:18.790 --> 00:11:23.270
+<v Roger>other people may spend time investigating. This was his account in July,
+
+dec14-en-037-6
+00:11:23.350 --> 00:11:27.590
+<v Roger>not a claim that every automated classification was correct or that every
+
+dec14-en-037-7
+00:11:27.670 --> 00:11:29.880
+<v Roger>candidate had become a confirmed supernova.
+
+dec14-en-038-1
+00:11:30.450 --> 00:11:33.650
+<v Chris>Can a stricter filter also hide something worth investigating?
+
+dec14-en-039-1
+00:11:34.254 --> 00:11:38.214
+<v Roger>That question came up in a public exchange among Rubin scientists earlier
+
+dec14-en-039-2
+00:11:38.334 --> 00:11:42.694
+<v Roger>this month. The team was bringing in reference images from DECam, another
+
+dec14-en-039-3
+00:11:42.854 --> 00:11:47.894
+<v Roger>camera, while Rubin built its own references. Using another instrument introduces
+
+dec14-en-039-4
+00:11:47.974 --> 00:11:53.094
+<v Roger>mismatches. To keep false detections manageable, the team used a stricter filter
+
+dec14-en-039-5
+00:11:53.174 --> 00:11:57.814
+<v Roger>for those comparisons. This helped expand where the alert system could work.
+
+dec14-en-039-6
+00:11:57.894 --> 00:12:01.654
+<v Roger>It also made the choice of filtering a scientific issue, rather than
+
+dec14-en-039-7
+00:12:01.734 --> 00:12:03.254
+<v Roger>just a way to keep a computer running.
+
+dec14-en-040-1
+00:12:03.834 --> 00:12:05.914
+<v Chris>What did another researcher ask them to check?
+
+dec14-en-041-1
+00:12:06.574 --> 00:12:11.134
+<v Roger>Meg Schwamb raised the possibility that the stricter threshold could miss comets,
+
+dec14-en-041-2
+00:12:11.534 --> 00:12:15.214
+<v Roger>and offered to help compare the alert stream with known objects. Eric
+
+dec14-en-041-3
+00:12:15.374 --> 00:12:19.214
+<v Roger>Bellm replied that the examples he had checked looked complete for comets,
+
+dec14-en-041-4
+00:12:19.574 --> 00:12:24.494
+<v Roger>with further examples being prepared for retraining. That exchange doesn't prove comets
+
+dec14-en-041-5
+00:12:24.574 --> 00:12:29.534
+<v Roger>were missed. It does show a choice being questioned, answered and tested.
+
+dec14-en-041-6
+00:12:29.614 --> 00:12:33.374
+<v Roger>The team was dealing with both kinds of mistake: too much spurious
+
+dec14-en-041-7
+00:12:33.454 --> 00:12:37.614
+<v Roger>activity, and the possibility that real activity might not make it through.
+
+dec14-en-maps-q-1
+00:12:38.354 --> 00:12:41.554
+<v Chris>Can researchers assume those reference images are ready everywhere?
+
+dec14-en-maps-a-1
+00:12:42.694 --> 00:12:47.654
+<v Roger>On Saturday, December twelfth, Meg Schwamb asked Rubin’s forum for maps. She
+
+dec14-en-maps-a-2
+00:12:47.734 --> 00:12:50.934
+<v Roger>wanted to see whether different regions had six visits by the end
+
+dec14-en-maps-a-3
+00:12:51.014 --> 00:12:55.414
+<v Roger>of years one, two and three. She asked for different survey simulations
+
+dec14-en-maps-a-4
+00:12:55.454 --> 00:13:00.214
+<v Roger>to be compared, with and without observations taken before the formal survey.
+
+dec14-en-maps-a-5
+00:13:00.321 --> 00:13:04.694
+<v Roger>The measures for changing objects, she wrote, assumed reference images were available
+
+dec14-en-maps-a-6
+00:13:04.774 --> 00:13:10.054
+<v Roger>immediately. Cumulative maps only partly answered when enough observations might exist to
+
+dec14-en-maps-a-7
+00:13:10.174 --> 00:13:13.574
+<v Roger>build them. She was trying to get that comparison before a December
+
+dec14-en-maps-a-8
+00:13:13.654 --> 00:13:17.414
+<v Roger>fifteenth response deadline, and acknowledged there might not be time.
+
+dec14-en-042-1
+00:13:18.044 --> 00:13:21.574
+<v Chris>How certain is the observatory about where all this automation leads?
+
+dec14-en-043-1
+00:13:22.174 --> 00:13:25.854
+<v Roger>Blum was quite open about that in the same La Tercera interview.
+
+dec14-en-043-2
+00:13:25.934 --> 00:13:30.014
+<v Roger>Automation was expected, but its speed and form were not, and he
+
+dec14-en-043-3
+00:13:30.094 --> 00:13:33.614
+<v Roger>didn't claim to know exactly where the transformation would lead. He was
+
+dec14-en-043-4
+00:13:33.694 --> 00:13:38.734
+<v Roger>also measured about satellite trails: the current situation could probably be managed,
+
+dec14-en-043-5
+00:13:38.814 --> 00:13:42.654
+<v Roger>while a vastly larger population would be a problem requiring work with
+
+dec14-en-043-6
+00:13:43.134 --> 00:13:47.294
+<v Roger>operators. Those are conditions people have to keep assessing. A new instrument
+
+dec14-en-043-7
+00:13:47.374 --> 00:13:51.084
+<v Roger>doesn't give them control over every future condition in which it will operate.
+
+dec14-en-054-1
+00:13:51.704 --> 00:13:55.734
+<v Chris>Holman's object was announced as a dwarf planet candidate. What does that
+
+dec14-en-054-2
+00:13:55.734 --> 00:13:56.914
+<v Chris>category require?
+
+dec14-en-055-1
+00:13:57.408 --> 00:14:03.008
+<v Roger>Under the International Astronomical Union's definition, summarized by NASA, it orbits the
+
+dec14-en-055-2
+00:14:03.088 --> 00:14:06.768
+<v Roger>Sun and has enough gravity to pull itself into a nearly round
+
+dec14-en-055-3
+00:14:06.928 --> 00:14:11.328
+<v Roger>shape. Unlike a planet under that definition, it hasn't cleared its orbital
+
+dec14-en-055-4
+00:14:11.488 --> 00:14:16.208
+<v Roger>neighborhood. It isn't a moon. A well-traced orbit therefore doesn't settle
+
+dec14-en-055-5
+00:14:16.288 --> 00:14:20.208
+<v Roger>every part of the classification. You also need to understand the body
+
+dec14-en-055-6
+00:14:20.288 --> 00:14:20.968
+<v Roger>you are seeing.
+
+dec14-en-056-1
+00:14:21.548 --> 00:14:23.428
+<v Chris>What size did the announcement suggest?
+
+dec14-en-057-1
+00:14:24.008 --> 00:14:28.488
+<v Roger>The October estimate was roughly six hundred to fifteen hundred kilometers across.
+
+dec14-en-057-2
+00:14:28.968 --> 00:14:32.968
+<v Roger>The team said infrared observations were needed to constrain its size and
+
+dec14-en-057-3
+00:14:33.208 --> 00:14:34.098
+<v Roger>confirm its nature.
+
+dec14-en-058-1
+00:14:34.638 --> 00:14:38.508
+<v Chris>That's a very wide range. Why can't brightness settle the size?
+
+dec14-en-059-1
+00:14:39.088 --> 00:14:43.008
+<v Roger>Because the light reaching us depends on how much the surface reflects
+
+dec14-en-059-2
+00:14:43.088 --> 00:14:47.328
+<v Roger>as well as how large the object is. NASA's Jet Propulsion Laboratory
+
+dec14-en-059-3
+00:14:47.408 --> 00:14:51.248
+<v Roger>illustrates the problem with bodies of different sizes that can look similarly
+
+dec14-en-059-4
+00:14:51.448 --> 00:14:55.728
+<v Roger>bright in visible light. A larger, darker surface can return a similar
+
+dec14-en-059-5
+00:14:55.808 --> 00:14:59.488
+<v Roger>amount of sunlight to a smaller, more reflective one. If you don't
+
+dec14-en-059-6
+00:14:59.568 --> 00:15:03.728
+<v Roger>know the reflectivity well enough, a brightness measurement can correspond to quite
+
+dec14-en-059-7
+00:15:03.808 --> 00:15:09.198
+<v Roger>different sizes. More precise visible measurements don't automatically remove that ambiguity.
+
+dec14-en-060-1
+00:15:09.788 --> 00:15:11.428
+<v Chris>What does thermal infrared add?
+
+dec14-en-061-1
+00:15:12.288 --> 00:15:16.128
+<v Roger>It measures heat radiation, giving a different kind of information about the
+
+dec14-en-061-2
+00:15:16.208 --> 00:15:21.328
+<v Roger>object. Combined with visible-light observations, it can help separate size from
+
+dec14-en-061-3
+00:15:21.528 --> 00:15:26.368
+<v Roger>reflectivity. That is a general measurement principle. It doesn't turn an estimate
+
+dec14-en-061-4
+00:15:26.448 --> 00:15:30.928
+<v Roger>for this candidate into a confirmed measurement. You choose another observation to
+
+dec14-en-061-5
+00:15:31.008 --> 00:15:33.408
+<v Roger>answer the particular uncertainty that remains.
+
+dec14-en-062-1
+00:15:33.908 --> 00:15:37.268
+<v Chris>There's also a different follow-up question on the record now: could
+
+dec14-en-062-2
+00:15:37.348 --> 00:15:38.758
+<v Chris>this object have a moon?
+
+dec14-en-063-1
+00:15:39.368 --> 00:15:43.688
+<v Roger>The current Space Telescope Science Institute record lists a Hubble program led
+
+dec14-en-063-2
+00:15:43.808 --> 00:15:47.608
+<v Roger>by Holman, titled as a satellite search for this new dwarf planet
+
+dec14-en-063-3
+00:15:47.848 --> 00:15:51.688
+<v Roger>candidate. It lists an allocation of three orbits, and a status of
+
+dec14-en-063-4
+00:15:51.848 --> 00:15:56.701
+<v Roger>pending submission, due December eighteenth. That is a program record, not a
+
+dec14-en-063-5
+00:15:56.728 --> 00:16:00.488
+<v Roger>result: it doesn't show that the observations have happened or a moon
+
+dec14-en-063-6
+00:16:00.568 --> 00:16:01.288
+<v Roger>has been found.
+
+dec14-en-064-1
+00:16:01.788 --> 00:16:02.828
+<v Chris>Roger, thank you.
+
+dec14-en-065-1
+00:16:03.328 --> 00:16:03.968
+<v Roger>Thank you, Chris.
+
+dec14-en-066-1
+00:16:04.628 --> 00:16:08.628
+<v Chris>This is Today in Chile. I'm Chris. Our reporting and music credits
+
+dec14-en-066-2
+00:16:08.708 --> 00:16:10.524
+<v Chris>are in Listen. Thanks for being here.

@@ -2,6 +2,465 @@
   "show": "Today in Chile",
   "episodes": [
     {
+      "id": "2026-12-14-finding-what-changed",
+      "title": "Finding What Changed",
+      "date": "2026-12-14",
+      "revision": 1,
+      "language": "en",
+      "duration_seconds": 977.668027,
+      "audio": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-14/today-in-chile-2026-12-14.mp3",
+      "description": "Chris and Roger follow the work behind a discovery at Rubin Observatory.",
+      "host": "Chris",
+      "host_voice_id": "iP95p4xoKVk53GoZ742B",
+      "guest": "Roger",
+      "guest_voice_id": "CwhRBWXzGAHq8TQ4Fs17",
+      "chapters": [
+        {
+          "title": "A result worth checking",
+          "segment_id": "dec14-en-001",
+          "start": 0,
+          "end": 68.76
+        },
+        {
+          "title": "Getting the camera there",
+          "segment_id": "dec14-en-008",
+          "start": 68.76,
+          "end": 191.63000000000002
+        },
+        {
+          "title": "A record that changes",
+          "segment_id": "dec14-en-016",
+          "start": 191.63000000000002,
+          "end": 428.9060208333334
+        },
+        {
+          "title": "Finding the earlier evidence",
+          "segment_id": "dec14-en-048",
+          "start": 428.9060208333334,
+          "end": 616.1760208333334
+        },
+        {
+          "title": "Choosing what to investigate",
+          "segment_id": "dec14-en-034",
+          "start": 616.1760208333334,
+          "end": 831.4840208333333
+        },
+        {
+          "title": "What is still unknown",
+          "segment_id": "dec14-en-054",
+          "start": 831.4840208333333,
+          "end": 977.6680208333331
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "Chris",
+          "text": "I'm Chris. This is Today in Chile.",
+          "start": 3.5
+        },
+        {
+          "speaker": "Chris",
+          "text": "On Friday, December eleventh, an observatory on a Chilean mountaintop was formally inaugurated. But Rubin Observatory was already watching the sky, collecting the pictures that scientists use to find what has changed. Today, the work between seeing something and knowing what you've found. One researcher is asking for a comparison before the December fifteenth response deadline she cited. That's tomorrow. It's Monday, December fourteenth. Roger joins me.",
+          "start": 6.640000000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "Roger, good morning.",
+          "start": 34.42
+        },
+        {
+          "speaker": "Roger",
+          "text": "Morning, Chris. Good to be with you.",
+          "start": 35.82
+        },
+        {
+          "speaker": "Chris",
+          "text": "Thanks for making the time.",
+          "start": 38.2
+        },
+        {
+          "speaker": "Chris",
+          "text": "Take us to one of those discoveries. Where did it begin?",
+          "start": 40.040000000000006
+        },
+        {
+          "speaker": "Roger",
+          "text": "In October, Matthew Holman was running earlier Rubin observations through search code he'd developed with Kevin Napier. His code linked detections of moving objects. Something bright and distant looked unusually large. In the observatory's October account, Holman described his excited disbelief. And he immediately began checking whether he, or the code, had done something wrong.",
+          "start": 43.7
+        },
+        {
+          "speaker": "Chris",
+          "text": "How did the camera get up the mountain in the first place?",
+          "start": 68.76
+        },
+        {
+          "speaker": "Roger",
+          "text": "There was a rehearsal. SLAC's account from May twenty twenty-four describes Margaux Lopez planning the shipment. Three years earlier, the team had sent a stand-in with the camera's mass through the journey, recording what happened to it. They used that information to prepare the real shipment, with a custom frame and container. Instruments would record temperature, humidity, vibration and acceleration. They wanted evidence about the trip, rather than simply hope the camera had traveled well.",
+          "start": 71.84
+        },
+        {
+          "speaker": "Chris",
+          "text": "And what happened on the real trip?",
+          "start": 100.78
+        },
+        {
+          "speaker": "Roger",
+          "text": "It flew to Santiago in May twenty twenty-four, then traveled north toward Cerro Pachón. The final winding mountain road was taken very slowly. At the summit, the camera was unloaded into a controlled room. The first visual inspection found it intact, and the downloaded recorders showed no unexpected stresses, according to the team's initial assessment. That was a good arrival. It still wasn't proof that every part of the observatory would work together.",
+          "start": 102.96000000000001
+        },
+        {
+          "speaker": "Chris",
+          "text": "What still went wrong once they were trying to use it?",
+          "start": 130.33
+        },
+        {
+          "speaker": "Roger",
+          "text": "A very small connection became a very persistent problem. In IEEE Spectrum's report from a visit in April twenty twenty-five, camera operations scientist Yousuke Utsumi described a cooling fault that had recurred for weeks. It seemed to happen only when the telescope moved. Alerts kept reaching his phone overnight. The team eventually traced the fault to a cable with pins that were slightly too small. A loose connection. This was an intermittent problem in a moving instrument, rather than a part that simply refused to switch on.",
+          "start": 133.26000000000002
+        },
+        {
+          "speaker": "Chris",
+          "text": "He had been waiting a long time for this.",
+          "start": 167.44000000000003
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. Utsumi began what was supposed to be a three-year contract in twenty seventeen. He was still there in April twenty twenty-five. He told the reporter he wanted to see first photon. Ackerman left the summit on April fourteenth. His account of the first image, the following day, came from a later conversation with a scientist who had been there.",
+          "start": 170.08
+        },
+        {
+          "speaker": "Chris",
+          "text": "When did the observatory become ready for the actual survey?",
+          "start": 191.63000000000002
+        },
+        {
+          "speaker": "Roger",
+          "text": "The ten-year survey officially began on June thirtieth this year. That came after the first public images in twenty twenty-five and further commissioning. The June announcement describes technical and scientific readiness reviews. The decision depended on image quality, observing speed, uptime, reliability and calibration, along with the data systems. A beautiful image was one milestone. Running a useful, repeatable survey required the whole operation to meet its requirements.",
+          "start": 195.36
+        },
+        {
+          "speaker": "Chris",
+          "text": "So Friday was a dedication, after that work had already begun.",
+          "start": 225.61
+        },
+        {
+          "speaker": "Roger",
+          "text": "Right. The December ceremony celebrated a working partnership between Chile and the United States. Rubin sits on Cerro Pachón. It is jointly supported by the US National Science Foundation and Department of Energy, and operated by NOIRLab and SLAC. The site, infrastructure and people in Chile are part of the undertaking. The observatory is building a repeated record of the southern sky, rather than taking one final portrait and declaring the job finished.",
+          "start": 229.92000000000002
+        },
+        {
+          "speaker": "Chris",
+          "text": "How does the camera help make that possible?",
+          "start": 258.43
+        },
+        {
+          "speaker": "Roger",
+          "text": "Its job combines a wide view with a great deal of detail, and the ability to move quickly to the next observation. Rubin's official technology guide describes a compact telescope design: two of its mirror surfaces are combined in one large piece. That helps make the instrument easier to move. The mount must accelerate, stop and settle with very little vibration, so movement doesn't spoil the next image. Light collection, a wide field and that rapid settling work together. The point is to keep recording faint things over a large area, then return and compare. Making a bigger camera without being able to move the telescope efficiently would not provide that same repeated record.",
+          "start": 260.93
+        },
+        {
+          "speaker": "Chris",
+          "text": "But someone still chooses where and when to look.",
+          "start": 303.60602083333333
+        },
+        {
+          "speaker": "Roger",
+          "text": "Yes. A survey has an observing plan. The June announcement describes returning to fields many times over the decade, building a record that grows with each visit. That isn't a promise that every part of the sky is photographed every night. The scientific value comes from accumulating observations over time. Readiness includes being able to keep doing it, rather than obtaining one exceptional exposure. The formal start was a decision about that sustained operation.",
+          "start": 306.9860208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "What does that change for the astronomer using the pictures?",
+          "start": 335.16602083333333
+        },
+        {
+          "speaker": "Roger",
+          "text": "Bob Blum described the reversal in an interview published by La Tercera on Saturday. A familiar approach is to have a particular question and point a telescope at a small patch of sky. Here, researchers are also building a repeated record that can help answer questions they haven't formulated yet. An observation can become useful later, after something else tells you where to look. The survey creates possibilities for other people's investigations; it doesn't dictate every discovery in advance.",
+          "start": 338.58602083333335
+        },
+        {
+          "speaker": "Chris",
+          "text": "How do you get a reliable measurement out of all those images?",
+          "start": 368.44602083333336
+        },
+        {
+          "speaker": "Roger",
+          "text": "Eli Rykoff described part of that work in a SLAC report in May twenty twenty-five. Many images can be combined into a deeper picture. Then researchers can go back to individual exposures and measure the brightness at a position at different times. That produces a history of the light, rather than just a particularly impressive photograph. Combining images and returning to individual ones serve different purposes. You need the record, and you need to be able to examine its parts.",
+          "start": 372.14602083333335
+        },
+        {
+          "speaker": "Chris",
+          "text": "And if something unexpected appears, you can rewind?",
+          "start": 401.08602083333335
+        },
+        {
+          "speaker": "Roger",
+          "text": "That's how image-processing researcher Yusra AlSayyad described the value of the data in that report: go back when an unexpected change raises a question. The same account describes testing the processing from end to end with real earlier and commissioning data. Software has to move the observations through a chain of systems. Now consider what that ability to go back meant for Holman's search.",
+          "start": 404.8060208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "What earlier evidence did they find for Holman's object?",
+          "start": 428.9060208333334
+        },
+        {
+          "speaker": "Roger",
+          "text": "They found more observations. Mario Jurić searched Rubin's records, and the team extended the sequence back to March. Then older images from DECam at Cerro Tololo, found through the ADAM Precovery service, took the record back to twenty sixteen. Those weren't Rubin pictures.",
+          "start": 432.2460208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "How can you find something in an old picture when nobody knew it was there?",
+          "start": 449.56602083333337
+        },
+        {
+          "speaker": "Roger",
+          "text": "The new orbit tells you where to search. ADAM's description of precovery starts with an orbit and its uncertainty, projects that across earlier dates, and asks which archived exposures might include the location. It can return possible matching detections and images for review. You aren't asking a person to look at every pixel in every photograph. You are using what you now know to narrow the places where earlier evidence might be waiting.",
+          "start": 453.7460208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "And a match on that list isn't the final word either?",
+          "start": 480.1860208333334
+        },
+        {
+          "speaker": "Roger",
+          "text": "The service explicitly warns that candidate rows need expert review and should not be submitted automatically to the Minor Planet Center. The results provide information to check the proposed matches: positions, times, images when available, and the history of the orbit used in the search. That's the service's general procedure, rather than a claim that we have rerun this particular discovery. It explains why an archive can change the evidence available for a newly noticed object.",
+          "start": 483.4060208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "What happens when the system notices a change tonight?",
+          "start": 512.5060208333334
+        },
+        {
+          "speaker": "Roger",
+          "text": "It can send an alert. A reference image is made from earlier observations of an area in a particular band. Compare that with a new image and look for differences. An alert records a change in something's brightness or position. It isn't automatically a declaration of a new planet or an exploding star. When Rubin's first scientific alerts were distributed in February, the announcement reported eight hundred thousand alerts from that night. That number described alerts, rather than eight hundred thousand newly discovered objects.",
+          "start": 515.7360208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "Who makes that stream useful to someone with a particular question?",
+          "start": 547.6460208333334
+        },
+        {
+          "speaker": "Roger",
+          "text": "Community services called brokers sort, filter and classify the stream, and compare it with other catalogs. Astronomers can look for the things relevant to their work and arrange follow-up with other telescopes. The February account describes years of work on image processing, databases and the systems that deliver the alerts. The public notification is the beginning of a possible investigation. It still needs interpretation and, often, more evidence.",
+          "start": 551.5260208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "If the alerts are public, are all the pictures and tools public too?",
+          "start": 579.4960208333334
+        },
+        {
+          "speaker": "Roger",
+          "text": "The official policy gives different products different rules. Alerts have no proprietary waiting period and can reach people through community brokers. Some images and data releases are initially restricted. Accounts and computing on the Rubin Science Platform are limited to data-rights holders, including defined research communities in Chile and the United States, and international contributors. So the public alert is one route into the science. It isn't a promise that every person instantly gets every underlying image and a computing account.",
+          "start": 583.6760208333334
+        },
+        {
+          "speaker": "Chris",
+          "text": "One of those services is based here in Chile. What did its team have to change?",
+          "start": 616.1760208333334
+        },
+        {
+          "speaker": "Roger",
+          "text": "ALeRCE had to deal with the cost of handling the larger flow. In a July interview with the University of Chile's Center for Mathematical Modeling, Francisco Förster described moving from commercial cloud services to servers managed by the project. The team also changed how it screened potential supernovae. Before the survey, people visually checked AI-selected candidates. With the larger flow, that became too costly. They trained another classifier to reproduce that visual screening. A scientific opportunity had become a computing and staffing problem, too.",
+          "start": 621.2360208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "Did that remove the person from the decision?",
+          "start": 657.3500208333334
+        },
+        {
+          "speaker": "Roger",
+          "text": "No. Förster said official reports to the community still require a human in the loop. His reason was practical: don't waste other telescopes' valuable follow-up time. So there are different stages here. A machine can help narrow the stream; making an official report carries responsibility for what other people may spend time investigating. This was his account in July, not a claim that every automated classification was correct or that every candidate had become a confirmed supernova.",
+          "start": 660.0000208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "Can a stricter filter also hide something worth investigating?",
+          "start": 690.2500208333333
+        },
+        {
+          "speaker": "Roger",
+          "text": "That question came up in a public exchange among Rubin scientists earlier this month. The team was bringing in reference images from DECam, another camera, while Rubin built its own references. Using another instrument introduces mismatches. To keep false detections manageable, the team used a stricter filter for those comparisons. This helped expand where the alert system could work. It also made the choice of filtering a scientific issue, rather than just a way to keep a computer running.",
+          "start": 694.0600208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "What did another researcher ask them to check?",
+          "start": 723.8340208333333
+        },
+        {
+          "speaker": "Roger",
+          "text": "Meg Schwamb raised the possibility that the stricter threshold could miss comets, and offered to help compare the alert stream with known objects. Eric Bellm replied that the examples he had checked looked complete for comets, with further examples being prepared for retraining. That exchange doesn't prove comets were missed. It does show a choice being questioned, answered and tested. The team was dealing with both kinds of mistake: too much spurious activity, and the possibility that real activity might not make it through.",
+          "start": 726.5740208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "Can researchers assume those reference images are ready everywhere?",
+          "start": 758.3540208333333
+        },
+        {
+          "speaker": "Roger",
+          "text": "On Saturday, December twelfth, Meg Schwamb asked Rubin’s forum for maps. She wanted to see whether different regions had six visits by the end of years one, two and three. She asked for different survey simulations to be compared, with and without observations taken before the formal survey. The measures for changing objects, she wrote, assumed reference images were available immediately. Cumulative maps only partly answered when enough observations might exist to build them. She was trying to get that comparison before a December fifteenth response deadline, and acknowledged there might not be time.",
+          "start": 762.2940208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "How certain is the observatory about where all this automation leads?",
+          "start": 797.8140208333333
+        },
+        {
+          "speaker": "Roger",
+          "text": "Blum was quite open about that in the same La Tercera interview. Automation was expected, but its speed and form were not, and he didn't claim to know exactly where the transformation would lead. He was also measured about satellite trails: the current situation could probably be managed, while a vastly larger population would be a problem requiring work with operators. Those are conditions people have to keep assessing. A new instrument doesn't give them control over every future condition in which it will operate.",
+          "start": 801.9640208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "Holman's object was announced as a dwarf planet candidate. What does that category require?",
+          "start": 831.4840208333333
+        },
+        {
+          "speaker": "Roger",
+          "text": "Under the International Astronomical Union's definition, summarized by NASA, it orbits the Sun and has enough gravity to pull itself into a nearly round shape. Unlike a planet under that definition, it hasn't cleared its orbital neighborhood. It isn't a moon. A well-traced orbit therefore doesn't settle every part of the classification. You also need to understand the body you are seeing.",
+          "start": 837.3340208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "What size did the announcement suggest?",
+          "start": 861.3480208333333
+        },
+        {
+          "speaker": "Roger",
+          "text": "The October estimate was roughly six hundred to fifteen hundred kilometers across. The team said infrared observations were needed to constrain its size and confirm its nature.",
+          "start": 864.0080208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "That's a very wide range. Why can't brightness settle the size?",
+          "start": 874.4580208333333
+        },
+        {
+          "speaker": "Roger",
+          "text": "Because the light reaching us depends on how much the surface reflects as well as how large the object is. NASA's Jet Propulsion Laboratory illustrates the problem with bodies of different sizes that can look similarly bright in visible light. A larger, darker surface can return a similar amount of sunlight to a smaller, more reflective one. If you don't know the reflectivity well enough, a brightness measurement can correspond to quite different sizes. More precise visible measurements don't automatically remove that ambiguity.",
+          "start": 879.0880208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "What does thermal infrared add?",
+          "start": 909.5880208333333
+        },
+        {
+          "speaker": "Roger",
+          "text": "It measures heat radiation, giving a different kind of information about the object. Combined with visible-light observations, it can help separate size from reflectivity. That is a general measurement principle. It doesn't turn an estimate for this candidate into a confirmed measurement. You choose another observation to answer the particular uncertainty that remains.",
+          "start": 912.0080208333333
+        },
+        {
+          "speaker": "Chris",
+          "text": "There's also a different follow-up question on the record now: could this object have a moon?",
+          "start": 933.9080208333332
+        },
+        {
+          "speaker": "Roger",
+          "text": "The current Space Telescope Science Institute record lists a Hubble program led by Holman, titled as a satellite search for this new dwarf planet candidate. It lists an allocation of three orbits, and a status of pending submission, due December eighteenth. That is a program record, not a result: it doesn't show that the observations have happened or a moon has been found.",
+          "start": 939.1580208333332
+        },
+        {
+          "speaker": "Chris",
+          "text": "Roger, thank you.",
+          "start": 961.7880208333332
+        },
+        {
+          "speaker": "Roger",
+          "text": "Thank you, Chris.",
+          "start": 963.3280208333332
+        },
+        {
+          "speaker": "Chris",
+          "text": "This is Today in Chile. I'm Chris. Our reporting and music credits are in Listen. Thanks for being here.",
+          "start": 964.6280208333332
+        }
+      ],
+      "sources": [
+        {
+          "title": "Director interview, December12",
+          "url": "https://www.latercera.com/nacional/noticia/bob-blum-en-un-ano-habremos-observado-mas-objetos-que-toda-la-humanidad-en-su-historia/"
+        },
+        {
+          "title": "ALeRCE interview, July",
+          "url": "https://www.cmm.uchile.cl/en/noticias/alerce-reporta-el-76-de-los-candidatos-a-supernova-del-observatorio-vera-c-rubin-registrados-en-el-transient-name-server/"
+        },
+        {
+          "title": "Reported commissioning visit, 2025",
+          "url": "https://spectrum.ieee.org/vera-rubin-observatory-first-images"
+        },
+        {
+          "title": "Data access policy",
+          "url": "https://rubinobservatory.org/es/for-scientists/data-policy"
+        },
+        {
+          "title": "First science alerts, February",
+          "url": "https://www6.slac.stanford.edu/news/2026-02-25-nsf-doe-vera-c-rubin-observatory-launches-real-time-discovery-machine-monitoring"
+        },
+        {
+          "title": "Archival observation search",
+          "url": "https://b612.ai/adam-platform/precovery/"
+        },
+        {
+          "title": "Formal inauguration, December11",
+          "url": "https://www6.slac.stanford.edu/news/2026-12-11-doe-and-nsf-mark-inauguration-vera-c-rubin-observatory-chile"
+        },
+        {
+          "title": "October discovery account",
+          "url": "https://rubinobservatory.org/news/rubin-first-dwarf-planet-candidate"
+        },
+        {
+          "title": "IAU classification explained",
+          "url": "https://science.nasa.gov/solar-system/planets/what-is-a-planet/"
+        },
+        {
+          "title": "Hubble program record",
+          "url": "https://www.stsci.edu/hst-program-info/program/?program=18501"
+        },
+        {
+          "title": "Processing and calibration, 2025",
+          "url": "https://www6.slac.stanford.edu/news/2025-05-15-ready-set-process-preparing-rubin-observatorys-data-deluge"
+        },
+        {
+          "title": "Camera shipment, 2024",
+          "url": "https://www6.slac.stanford.edu/news/2024-05-22-lsst-camera-arrives-rubin-observatory-chile-paving-way-cosmic-exploration"
+        },
+        {
+          "title": "Brightness, reflectivity and size",
+          "url": "https://www.jpl.nasa.gov/images/pia14733-how-to-tell-the-size-of-an-asteroid/"
+        },
+        {
+          "title": "Survey launch and readiness",
+          "url": "https://rubinobservatory.org/news/action-rubin-lsst-begins"
+        },
+        {
+          "title": "Telescope design",
+          "url": "https://rubinobservatory.org/explore/how-rubin-works/technology"
+        },
+        {
+          "title": "Reference-image discussion, December",
+          "url": "https://www.rubin.community/t/deploying-initial-decam-templates-in-alert-production/13047"
+        },
+        {
+          "title": "Template-map question, December12",
+          "url": "https://www.rubin.community/t/maps-of-possible-template-generation/13114"
+        },
+        {
+          "title": "Music license terms",
+          "url": "https://help.elements.envato.com/hc/en-us/articles/50430113456793-Envato-AI-Product-Terms/"
+        }
+      ],
+      "credits": "Chris, host, and Roger, guest: ElevenLabs synthetic voices. Original scripted conversation based on linked reporting. No new interview by this show is implied. Original Envato music: Measured Dialogue, Silent Decision Flow and Unspoken Horizons. Incorporated within this episode; raw music is not distributed."
+    },
+    {
       "id": "2026-12-12-the-work-after-the-visit",
       "title": "The Work After the Visit",
       "date": "2026-12-12",
