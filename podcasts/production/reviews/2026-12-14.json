@@ -14,7 +14,7 @@
   "review_scope": {
     "performed": "Written source and story review; representative performance/transport; all65native joins and all66final crops; protected composed word maps; complete unprompted final-master ASR with all55differences and217critical clauses individually assessed; native stereo signal review; encoded local music/source/envelope checks; exact captions and identity checks.",
     "not_certified": "No human listening panel, subjective warmth/naturalness/music-taste certificate, or guarantee of every phoneme/proper-name pronunciation. Two nonmaterial recognition ambiguities remain explicitly recorded in the factual receipt.",
-    "browser": "Early IAB preview clock did not advance despite ready media and no reported media error. HTTP/source checks do not certify native clock advancement; actual deployment/UI observations remain separately scoped."
+    "browser": "Current published master verified through native IAB controls: initial playback clock advanced8.68seconds; chapter seeking succeeded and playback then advanced20.41seconds. Transcript and18source/credit links expanded correctly. Early frozen-clock observation did not reproduce; no reload-resume or subjective-listening certificate."
   },
   "findings": {
     "reporting": "Seventeen shared source pools remain within their written budgets, including public copy. All59source-backed turns and34checks/217clauses reviewed. No substantiated material factual speech error remains. No invented interview, field sound or newsroom credential.",
@@ -32,7 +32,8 @@
       "mixer_warnings": []
     },
     "scope": "English only. No news-app or archived-edition changes; Spanish remains paused.",
-    "learning": "Complete paired and independent crop composition and word-map prevalidation before any WAV mutation prevents a half-applied repair. Native endings determine gain rides; source nodes alone do not predict encoded startup balance."
+    "learning": "Complete paired and independent crop composition and word-map prevalidation before any WAV mutation prevents a half-applied repair. Native endings determine gain rides; source nodes alone do not predict encoded startup balance.",
+    "delivery": "Current master is live. Native playback and chapter seeking advanced normally in this verification. Early preview behavior did not recur; no unsupported cause or app-code fix is claimed."
   },
   "evidence_sha256": {
     "source-currency.json": "52625f092815e5b93e8b7e54cf4a008a54962deb268fccc192d0f815628049ec",
@@ -63,7 +64,13 @@
     "tail-extra-token-review.json": "8822f87e0c571f9fa1823577976d4a5bbe64b93e7e6b3f65a95b293b46253287",
     "caption-fragment-merge.json": "d0a9978b0ebffa7dbef77b52b96db219249e97d89991c0145091c2ac935ac4d1",
     "final-artifact-audit.json": "20ddf7cdb0376d5e041f12a2f92ee3e027f3b0de1f547df09fc05db490a19fdb",
-    "recurring-schedule-verification.json": "9d75aad387b4c391ec79e97254d9498dcd5e6e7640155b965f1dc6f342a7d2e0"
+    "recurring-schedule-verification.json": "9d75aad387b4c391ec79e97254d9498dcd5e6e7640155b965f1dc6f342a7d2e0",
+    "release-audio-verification.json": "29f3eb35419c81b8456748ae62719715c47eee168c07135a2b93e78bc2436ae2",
+    "public-full-audio-verification.json": "317f3044feb3304dca2c73c11142cd8f77b895341c55052605171b826f137e6d",
+    "publication-preservation-audit.json": "dafa11887c535b22068dda3b0799b68df7485f8d1c7f690ebca09cbb0d2858d9",
+    "publication-ci-verification.json": "8d07cf6a4844948378a052f492c76466e2af7a2a73568b42ba1281130cee0149",
+    "publication-deployment-verification.json": "cc752ee0fa0dc923203c00c4b11dff2d3304764fda47ecc74118ae70f9f360c8",
+    "native-live-verification.json": "5917eed7bf80c4e2b47a7945754c4755415295e4392f145106566b133cba5598"
   },
   "next_episode_actions": [
     "Read this review and user feedback before selecting the next story and actual guest voice ID; keep retired voices excluded.",
@@ -71,13 +78,10 @@
     "Author broad music rides from complete native endings and existing quiet; verify encoded intro and local levels instead of assuming one global normalization gain.",
     "Compare full same-value quantities and actual contextual evidence before classifying an ASR difference or spending retake credits; preserve unresolved phoneme limits honestly.",
     "Keep reporting budgets shared across all mirrors and public copy; use generic release notes when a pool has little remaining room.",
-    "Check native media readiness early and record its actual limits without inferring an app fault or abandoning independent authorized production; retain full public byte/range verification."
+    "Check native media readiness early and record actual observations. Early preview failure can differ from the published current master; confirm both independent public byte/range delivery and native clock advancement without inferring a cause."
   ],
-  "publication_stage": "prepared",
-  "delivery_checks_remaining": [
-    "Release asset digest, full public bytes and Range verification",
-    "Prepared app preservation checks, exact Pages deployment and scoped live UI/HTTP verification"
-  ],
+  "publication_stage": "verified_live",
+  "delivery_checks_remaining": [],
   "date": "2026-12-14",
   "episode_id": "2026-12-14-finding-what-changed",
   "guest": "Roger",
@@ -91,5 +95,25 @@
     "digest": "sha256:b2ac44005d4858e418e5847a8a72ad8d9654dc1411b29804a807a6487e034658",
     "range_status": 206,
     "content_type": "application/octet-stream"
+  },
+  "live_verification": {
+    "verified_at_utc": "2026-12-14T14:29:19.093118+00:00",
+    "publication_commit": "fa8d84ca690f2cbdaff79387eab26fb890575d32",
+    "pages_run": 49308675254,
+    "pages_conclusion": "success",
+    "listen_url": "https://neal-jpg.github.io/chile-news/#listen",
+    "audio_url": "https://github.com/neal-jpg/chile-news/releases/download/today-in-chile-2026-12-14/today-in-chile-2026-12-14.mp3",
+    "duration_seconds": 977.668027,
+    "public_full_audio_bytes_verified": true,
+    "public_audio_range_status": 206,
+    "canonical_html_library_captions_review_bytes_verified": true,
+    "native_clock_advancement_verified": true,
+    "native_chapter_seek_verified": true,
+    "transcript_and_credits_expansion_verified": true,
+    "reload_resume_tested": false,
+    "early_preview_clock_limit_reproduced_on_current_master": false,
+    "all_eight_previous_episodes_preserved": true,
+    "all_161_unaffected_baseline_files_preserved": true,
+    "scope": "Exact publication commit/Pages success; complete canonical bytes and full public MP3 digest/size plus HTTP206; actual native controls and advancing current-master clock. Only this dated review will change after these checks."
   }
 }
