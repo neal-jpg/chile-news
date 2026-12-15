@@ -73,6 +73,8 @@
     "native-live-verification.json": "5917eed7bf80c4e2b47a7945754c4755415295e4392f145106566b133cba5598"
   },
   "next_episode_actions": [
+    "Before voice generation, read the host alone and the guest alone; make each prompt match the actual supported answer and remove repeated principles while retaining the useful mechanism.",
+    "Test each late source/topic against the next unresolved question. Cut a branch or explanatory tail that merely adds another general caution; keep one earned ending.",
     "Read this review and user feedback before selecting the next story and actual guest voice ID; keep retired voices excluded.",
     "Compose all paired and independent word-map/crop changes before repair; stage and validate every output before one protected manifest install.",
     "Author broad music rides from complete native endings and existing quiet; verify encoded intro and local levels instead of assuming one global normalization gain.",
@@ -115,5 +117,77 @@
     "all_eight_previous_episodes_preserved": true,
     "all_161_unaffected_baseline_files_preserved": true,
     "scope": "Exact publication commit/Pages success; complete canonical bytes and full public MP3 digest/size plus HTTP206; actual native controls and advancing current-master clock. Only this dated review will change after these checks."
+  },
+  "evening_review": {
+    "automation_id": "today-in-chile-evening-review",
+    "review_date_santiago": "2026-12-14",
+    "trigger_utc": "2026-12-15T00:00:21.948Z",
+    "first_actual_root_clock_utc": "2026-12-15T00:00:28Z",
+    "recorded_at_utc": "2026-12-15T01:36:29.812129+00:00",
+    "mode": "Compact catch-up: first root clock was near the trigger; subsequent actual checks occurred more than30minutes later. Actual timestamps are separate. No cause, continuous-work duration or exact21:00completion is inferred. Optional tooling deferred.",
+    "actual_check_times": {
+      "source_first_child_utc": "2026-12-15T01:14:34Z",
+      "source_last_check_utc": "2026-12-15T01:26:36Z",
+      "craft_first_child_utc": "2026-12-15T01:14:37Z",
+      "craft_completed_utc": "2026-12-15T01:27:45.645513+00:00",
+      "canonical_http_completed_utc": "2026-12-15T01:14:57.515859+00:00",
+      "near_end_range_completed_utc": "2026-12-15T01:35:00.895677+00:00"
+    },
+    "new_user_feedback": false,
+    "episode_audio_library_captions_and_app_unchanged": true,
+    "material_correction_identified": false,
+    "current_delivery": {
+      "canonical_app_library_captions_review_match_local": true,
+      "github_asset_digest": "sha256:b2ac44005d4858e418e5847a8a72ad8d9654dc1411b29804a807a6487e034658",
+      "asset_bytes": 19555940,
+      "prefix_range_status": 206,
+      "near_end_range_status": 206,
+      "near_end_bytes_match_reviewed_master": true,
+      "scope": "Fresh complete canonical document bytes and current Release digest/size plus prefix and near-end ranges. The morning complete public MP3 download/native playback checks are retained, not freshly repeated. No fresh subjective audition, ASR or native clock claim."
+    },
+    "source_currency": {
+      "material_correction_verified": false,
+      "scope": "Bounded current original/primary records and one related original discussion reveal no substantiated contradiction requiring a change to the explicitly dated episode. Access and caching limits remain in the private receipt; no exhaustive no-update/no-reply claim.",
+      "checked_primary_urls": [
+        "https://www.stsci.edu/hst-program-info/program/?program=18501",
+        "https://www.rubin.community/t/maps-of-possible-template-generation/13114",
+        "https://www.rubin.community/t/is-there-a-reason-why-there-cant-be-a-better-template-tier-impletation-in-the-rubin-scheduler/13123"
+      ],
+      "public_news_prose_added": false,
+      "action": "Keep the dated edition. Recheck actual milestones and absolute dates before any later follow-up; do not promote a request or possible option into a result."
+    },
+    "what_worked": [
+      "Reported actions and a guest correction give the host real unresolved questions. The concrete application makes an earlier explanation consequential.",
+      "Developed music passages carry several exchanges and use existing native air; the foreground closing rise follows the complete sign-off. These are editorial/source observations from existing exact-master evidence, not new taste or naturalness judgments.",
+      "One qualified ending and clear attribution preserve the distinction between evidence and inference."
+    ],
+    "craft_to_improve": [
+      "Technical passages sometimes restate a principle after the action has established it. In022→023 the prompt asks for a chooser but the available answer supplies a different explanation; align the question and answer before rendering.",
+      "The late042→043 branch delays the return without a new reported action changing the next question. Keep a new topic only when it advances the same inquiry."
+    ],
+    "next_run_actions": [
+      "Before voice generation, read the host alone and the guest alone; make each prompt match the actual supported answer and remove repeated principles while retaining the useful mechanism.",
+      "Test each late source/topic against the next unresolved question. Cut a branch or explanatory tail that merely adds another general caution; keep one earned ending."
+    ],
+    "workflow_decision": "The existing guide already requires responsive questions, background at need and cuts to repetitive claim/caution/lesson patterns. Improve execution at the text gate; no new quota, code or rule is justified.",
+    "retained_limits": "Two nonmaterial morning recognition uncertainties remain explicit. Existing signal and transcript checks do not certify every pronunciation, warmth or musical mood. No new human listening feedback or audience metrics exist.",
+    "production_actions": {
+      "extra_episode_generated": false,
+      "paid_voice_or_music_calls": 0,
+      "new_full_ASR_or_decode": false,
+      "new_reference_hour": false,
+      "raw_music_published": false,
+      "app_or_archived_edition_edits": false,
+      "optional_native_ui_retest_and_tooling_deferred": true
+    },
+    "evidence_sha256": {
+      "start.json": "97f0ba459b94a9fcfa8dd34c142ec65b26ba4bc6d3a11ed9f67d4ff3fe8af25e",
+      "canonical-http-verification.json": "b9a0a478459fcd693423e8d5968319bac5baee5554586638a7b458399a43e28e",
+      "release-audio-verification.json": "29f3eb35419c81b8456748ae62719715c47eee168c07135a2b93e78bc2436ae2",
+      "tail-range-verification.json": "d3f0e61185221c19fa6ca159cd507d54b85cef79535bc48924812af83184cc69",
+      "source-review.json": "dbae2ba82223b011e0c204d5a41e845c069182bb541d6cc72e5a5d5cedfc15c2",
+      "producer-review.json": "b2a8487b2c0594f3ca7a04c1323d3050d794439308697dac33a0417a59138c6a",
+      "review-before-evening.json": "31d099591ed91167c9ee78df20c49057e4162be81d22080cadf3c0e6868091c6"
+    }
   }
 }
